@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAADAAAABgAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFmZmYFQEBADDAwMBAqKioSMDBAEEZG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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==">
+<title>RD Communication Form – Template v1.1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2E6DA6;--blue-bg:#E1EFFA;--purple:#7C4FA0;--purple-bg:#EFE8F9;--teal:#2FB98D;--ink:#111827;--muted:#6b7280;--line:#cbd5e1;--red:#b91c1c;--red-bg:#fee2e2;--green:#15803d;--green-bg:#dcfce7}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--teal);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.topbar{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.topbar h1{font-size:16px;margin:0 auto 0 0;font-weight:700}
+.nav{background:rgba(255,255,255,.18);color:#fff;border:none;border-radius:6px;padding:8px 12px;font-weight:600;font-size:13px}
+.nav.on{background:#fff;color:var(--blue)}
+.btn{background:var(--purple);color:#fff;border:none;border-radius:6px;padding:8px 14px;font-weight:700;font-size:13px}
+.btn.ghost{background:#fff;color:var(--blue);border:1px solid #5B9BD5}
+.btn.danger{background:#fff;color:var(--red);border:1px solid #fca5a5}
+.btn.sm{padding:4px 10px;font-size:12px;font-weight:600}
+.wrap{max-width:960px;margin:18px auto;padding:0 12px 40px}
+.wrap.wide{max-width:1280px}
+.paper{background:#fff;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:22px 26px}
+.ttl{text-align:center;color:var(--blue);font-weight:800;font-size:20px;margin:0}
+.sub{text-align:center;color:var(--purple);font-weight:600;margin:2px 0 14px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:10px}
+.fld{display:flex;align-items:flex-end;gap:6px;flex:1;min-width:160px}
+.fld label,.lbl{font-weight:700;white-space:nowrap}
+input[type=text],input[type=date],textarea,select.line{font:inherit;font-size:15px;color:var(--purple);background:transparent;border:none;border-bottom:1px solid #9ca3af;outline:none;padding:2px 4px;flex:1;min-width:0;width:100%}
+select{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+select.line{border:none;border-bottom:1px solid #9ca3af;border-radius:0;padding:2px 0}
+textarea{border:1px solid #CDBBE8;border-radius:4px;padding:8px;min-height:64px;resize:vertical}
+.sec{border:1px solid #d6e4f0;border-radius:8px;margin:12px 0;overflow:hidden}
+.sech{background:var(--blue-bg);color:var(--blue);font-weight:800;padding:6px 10px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sech .cu{display:flex}
+label.sech,label.colh{cursor:pointer;user-select:none}
+.tog{width:17px;height:17px;margin:0;accent-color:var(--purple);cursor:pointer}
+.secb{padding:8px 10px}
+.grid{display:grid;gap:2px 14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:700px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cols3{grid-template-columns:1fr!important}}
+.ck{display:flex;align-items:flex-start;gap:7px;padding:3px 6px;border-radius:4px;cursor:pointer;min-width:0}
+.ck input{width:16px;height:16px;margin-top:2px;accent-color:var(--blue);flex:none}
+.ck.on{background:var(--blue-bg)}.ck.on span{font-weight:700;color:var(--blue)}
+.ck.v-npo.on{background:var(--red-bg)}.ck.v-npo.on span{color:var(--red)}
+.ck.nkfa span{color:var(--red);font-weight:700}.ck.nkfa input{accent-color:var(--red)}
+.ck.v-nectar.on{background:#fbe4f3}.ck.v-nectar.on span{color:#a3157a}
+.ck.v-honey.on{background:#fef3c7}.ck.v-honey.on span{color:#92400e}
+.ck.v-pudding.on{background:var(--green-bg)}.ck.v-pudding.on span{color:var(--green)}
+.cols3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:0}
+.cols3>div{border-right:1px solid #d6e4f0}.cols3>div:last-child{border-right:none}
+.colh{display:flex;justify-content:flex-start;align-items:center;background:#f5f9fd;padding:5px 8px;font-weight:800;color:var(--blue);gap:6px;flex-wrap:wrap}
+.colh .cu{display:flex;gap:6px;font-weight:600;color:var(--ink);font-size:12px}
+.mini{display:flex;align-items:center;gap:4px;cursor:pointer;font-size:13px}
+.mini input{accent-color:var(--purple)}
+.restr{font-size:12px;color:#374151;background:#fafafa;border-left:3px solid var(--blue);padding:4px 8px;margin:6px 0 0}
+.facnote{background:#FFF8E6;border:1px solid #F3D78A;border-radius:6px;padding:6px 10px;font-size:13px;margin:4px 0 10px;display:none}
+.dose{margin:0 0 4px 29px;font-size:13px!important;width:calc(100% - 29px)!important}
+.sig{font-family:'Caveat',cursive;font-size:30px;color:var(--ink)!important;border-bottom:1px solid #000!important}
+.resp{background:#F6F2FB;border-color:#CDBBE8}.resp .sech{background:var(--purple-bg);color:var(--purple)}
+.hint{color:var(--muted);font-size:12px}
+.pill{display:inline-block;font-weight:700;font-size:12px;padding:3px 10px;border-radius:12px;white-space:nowrap}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:9px 16px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.show{opacity:1}
+.banner{background:#fff3cd;color:#664d03;border-radius:6px;padding:6px 10px;font-size:12px;margin:0 0 10px}
+/* tracker */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-bottom:14px}
+.card{background:#fff;border-radius:10px;padding:10px 12px;cursor:pointer;border:2px solid transparent;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card.on{border-color:var(--purple)}
+.card .n{font-weight:800;color:var(--blue)}
+.card .k{display:flex;justify-content:space-between;font-size:12px;color:#374151;margin-top:3px}
+.card .k b{color:var(--ink)}
+.card .k b.warn{color:var(--red)}
+.tbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.tbar input[type=date]{font:inherit;padding:5px 6px;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+.tbar input[type=search]{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:6px;min-width:220px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th[data-sort]{cursor:pointer;user-select:none;white-space:nowrap}th[data-sort]:hover{background:#245a8a}
+th{background:var(--blue);color:#fff;text-align:left;padding:8px;font-weight:700;position:sticky;top:0}
+td{padding:7px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+tr:hover td{background:#f8fafc}
+td select,td input{font-size:12px;padding:4px 5px;border:1px solid var(--line);border-radius:4px;width:100%;color:var(--ink);background:#fff}
+.tablewrap{background:#fff;border-radius:10px;overflow:auto;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+/* setup */
+.fac{border:1px solid #d6e4f0;border-radius:8px;padding:10px 12px;margin-bottom:10px}
+.fac h3{margin:0 0 6px;color:var(--blue);font-size:14px}
+.fac .row{margin-bottom:6px}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:40;padding:16px}
+.modal.show{display:flex}
+.mbox{background:#fff;border-radius:10px;max-width:640px;width:100%;max-height:90vh;display:flex;flex-direction:column}
+.mbox header{padding:12px 16px;font-weight:800;color:var(--blue);border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between}
+.mbox pre{margin:0;padding:14px 16px;overflow:auto;white-space:pre-wrap;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;flex:1}
+.mbox footer{padding:10px 16px;border-top:1px solid #e5e7eb;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#printArea{display:none}
+.todo{border:1px solid #CDBBE8;border-radius:8px;margin:12px 0;overflow:hidden}
+.todo>.sech{background:var(--purple-bg);color:var(--purple)}
+.bk{padding:6px 10px;border-top:1px solid #eee}
+.bk:first-of-type{border-top:none}
+.bk h4{margin:2px 0 4px;font-size:13px;display:flex;align-items:center;gap:8px}
+.bk h4 .cnt{font-weight:600;color:var(--muted);font-size:12px}
+.tk{display:flex;gap:8px;align-items:flex-start;padding:3px 6px;border-radius:4px;cursor:pointer}
+.tk input{width:16px;height:16px;margin-top:2px;accent-color:var(--green)}
+.tk.done span{text-decoration:line-through;color:var(--muted)}
+.b-pcc h4{color:#2E6DA6}.b-mt h4{color:#8a5a00}.b-nur h4{color:#b91c1c}
+.tdwrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.tdwrap{grid-template-columns:1fr}}
+.tdcol{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.08);overflow:hidden}
+.tdcol h3{margin:0;padding:9px 12px;font-size:14px;color:#fff}
+.tdcol.b-pcc h3{background:#2E6DA6}.tdcol.b-mt h3{background:#b07a12}.tdcol.b-nur h3{background:#b91c1c}
+.tdcol .sub2{font-weight:400;font-size:12px;opacity:.9}
+.tdres{padding:7px 12px;border-bottom:1px solid #f0f0f0}
+.tdres .who{font-weight:700;font-size:13px}.tdres .who small{font-weight:400;color:var(--muted)}
+.tdempty{padding:16px 12px;color:var(--muted);font-size:13px}
+@media print{
+  @page{size:letter;margin:.4in}
+  body{background:#fff}
+  .topbar,.view,.toast,.modal{display:none!important}
+  #printArea{display:block!important}
+}
+/* static print layout */
+.pf{font:11px/1.3 -apple-system,"Segoe UI",sans-serif;color:#111}
+.pf h2{color:#2E6DA6;text-align:center;margin:0;font-size:16px}
+.pf .s{color:#7C4FA0;text-align:center;font-weight:600;margin:0 0 6px}
+.pf table{font-size:11px}.pf td,.pf th{border:1px solid #c9d6e3;padding:3px 6px;background:#fff!important;color:#111;position:static}
+.pf th{background:#E1EFFA!important;color:#2E6DA6;width:24%}
+.pf .v{color:#5b2d82;font-weight:600}
+</style>
+<style>
+html.locked body>*:not(#gate){display:none!important}
+#gate{display:none;min-height:100vh;align-items:center;justify-content:center;padding:16px}
+html.locked #gate{display:flex}
+#gate .gbox{background:#fff;border-radius:14px;max-width:420px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.25);overflow:hidden;border:2px solid var(--blue)}
+#gate .ghead{background:var(--blue);color:#fff;padding:18px 22px}
+#gate .ghead small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em}
+#gate .ghead b{display:block;font-size:19px;margin-top:2px}
+#gate .ghead span{display:block;font-size:12px;opacity:.9;margin-top:2px}
+#gate form{padding:20px 22px}
+#gate label{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+#gate input{width:100%;font:16px/1.3 inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#f8fafc;outline:none;color:var(--ink)}
+#gate input:focus{box-shadow:0 0 0 2px var(--teal)}
+#gate .gerr{color:var(--red);font-size:12px;font-weight:700;margin:8px 0 0;min-height:1em}
+#gate button{width:100%;margin-top:12px;background:var(--purple);color:#fff;border:none;border-radius:10px;padding:12px;font-weight:700;font-size:14px}
+#gate button:disabled{opacity:.5}
+#gate .gfoot{text-align:center;font-size:11px;color:var(--muted);font-style:italic;margin:12px 0 0}
+</style>
+<script>
+(function(){var ok=false;try{ok=sessionStorage.getItem("rd_audit_unlocked_v2")==="67dbf83c589cd0a8"}catch(e){}if(!ok)document.documentElement.classList.add("locked")})();
+</script>
+</head>
+<body>
+<div id="gate"><div class="gbox">
+  <div class="ghead"><small>HTSRDN · CLINICAL NUTRITION</small><b>RD Communication Form</b><span>Nutrition Plan of Care Update</span></div>
+  <form id="gateForm" autocomplete="off">
+    <label for="gateIn">Communication Tool is Currently Locked</label>
+    <input id="gateIn" type="password" placeholder="Enter Passcode to Proceed" autocomplete="current-password">
+    <p class="gerr" id="gateErr"></p>
+    <button type="submit" id="gateBtn">Click Here to Unlock</button>
+    <p class="gfoot">Authorized Access Only<br>© 2026 HTSRDN</p>
+  </form>
+</div></div>
+<script>
+(function(){
+  "use strict";
+  var SALT="d157a37c7c437aebb29a43cf095973c4",HASH="67dbf83c589cd0a8ade9af14eecdd0660119d23d83bb15ac487039ce26a34af7",KEY="rd_audit_unlocked_v2",ATT="rd_audit_gate_attempts";
+  var f=document.getElementById("gateForm"),inp=document.getElementById("gateIn"),err=document.getElementById("gateErr"),btn=document.getElementById("gateBtn");
+  if(document.documentElement.classList.contains("locked"))setTimeout(function(){inp.focus()},50);
+  function readA(){try{var a=JSON.parse(localStorage.getItem(ATT)||"{}");return {count:a.count||0,until:a.until||0}}catch(e){return {count:0,until:0}}}
+  function writeA(a){try{localStorage.setItem(ATT,JSON.stringify(a))}catch(e){}}
+  inp.addEventListener("input",function(){err.textContent=""});
+  f.addEventListener("submit",async function(e){
+    e.preventDefault();if(!inp.value.trim())return;
+    var a=readA();if(a.until>Date.now()){var m=Math.ceil((a.until-Date.now())/60000);err.textContent="Too many attempts. Please wait "+m+" minute"+(m===1?"":"s")+" and try again.";return}
+    btn.disabled=true;btn.textContent="Verifying...";
+    try{
+      var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(SALT+"|"+inp.value));
+      var hex=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0")}).join("");
+      if(hex===HASH){writeA({count:0,until:0});try{sessionStorage.setItem(KEY,HASH.slice(0,16))}catch(x){}inp.value="";document.documentElement.classList.remove("locked");scrollTo(0,0)}
+      else{var c=a.count+1;writeA(c>=5?{count:0,until:Date.now()+15*60000}:{count:c,until:0});err.textContent=c>=5?"Too many attempts. Please wait 15 minutes and try again.":"Incorrect passcode. Please try again."}
+    }catch(x){err.textContent="This browser can't check the passcode. Make sure the address starts with https:// and try again."}
+    btn.disabled=false;btn.textContent="Click Here to Unlock";
+  });
+  window.__htsLock=function(){try{sessionStorage.removeItem(KEY)}catch(e){}document.documentElement.classList.add("locked");inp.value="";err.textContent="";setTimeout(function(){inp.focus()},50)};
+})();
+</script>
+<div class="topbar">
+  <h1>RD Communication Form <span style="font-weight:400;font-size:12px;opacity:.8">v1.1</span></h1>
+  <button class="nav on" data-view="form">Form</button>
+  <button class="nav" data-view="todo">To-Do (<span id="todoCount">0</span>)</button>
+  <button class="nav" data-view="tracker">Tracker (<span id="recCount">0</span>)</button>
+  <button class="nav" data-view="setup">Setup</button>
+  <button class="nav" data-view="help">Help</button>
+  <button class="btn ghost" id="newBtn">New Form</button>
+  <button class="btn" id="saveBtn">Save (Send Later)</button>
+  <button class="btn ghost" type="button" onclick="window.__htsLock&&window.__htsLock()" title="Lock the tool and require the passcode again">Lock</button>
+</div>
+
+<!-- ============ FORM ============ -->
+<section class="view" id="v-form">
+<div class="wrap">
+<div id="storeBanner" class="banner" style="display:none"></div>
+<div id="todoBanner" class="banner" style="display:none;background:#fff;color:#111827;border-left:4px solid #b91c1c"></div>
+<form class="paper" id="theForm" autocomplete="off" onsubmit="return false">
+  <p class="ttl">RD Communication Form</p>
+  <p class="sub">Nutrition Plan of Care Update · Covering RD ⇄ Facility CNM / IDT</p>
+
+  <div class="row">
+    <div class="fld"><label>Facility:</label>
+      <select class="line" name="facilityId" id="facSel"></select></div>
+  </div>
+  <div class="facnote" id="facNote"></div>
+  <div class="row">
+    <div class="fld"><label>Resident:</label><input type="text" name="name"></div>
+    <div class="fld" style="max-width:270px"><label>Admit/Review Date:</label><input type="text" name="date" placeholder="mm/dd/yyyy"></div>
+    <div class="fld" style="max-width:220px"><label>MRN:</label><input type="text" name="pccId"></div>
+    <div class="fld" style="max-width:160px"><label>Room:</label><input type="text" name="room"></div>
+  </div>
+
+  <div id="copyLastBox" style="display:none;margin:-4px 0 10px"><button type="button" class="btn ghost sm" id="copyLastBtn"></button> <span class="hint">pulls in diet, supplements, nourishments, vitamins &amp; allergies from their last form</span></div>
+  <details class="sec" id="planBox" style="border-color:#CDBBE8"><summary class="sech" style="background:var(--purple-bg);color:var(--purple);cursor:pointer;list-style:none">📋 Paste PLAN to fill the form <span class="hint" style="font-weight:400">copy the PLAN lines from your assessment and paste here</span></summary>
+    <div class="secb">
+      <textarea id="planText" rows="5" placeholder="PLAN:&#10;++ TwoCal 120mL PO BID (240kcal/10g PRO per serv)&#10;REC MVI/Mineral supplementation&#10;++ Weekly wt x4&#10;Monitor skin, hydration, bowel function"></textarea>
+      <div class="row" style="gap:8px;margin:8px 0 0"><button type="button" class="btn" id="planRead">Read PLAN</button><button type="button" class="btn ghost" id="planClear">Clear box</button><span class="hint">Nothing changes on the form until you click Apply.</span></div>
+      <div id="planPreview"></div>
+    </div></details>
+  <div class="sec"><div class="sech">Reason for Communication</div>
+    <div class="secb"><div class="grid g4" id="trgBox"></div>
+      <div class="row" style="margin:6px 0 0"><div class="fld"><label>Other:</label><input type="text" name="trg_otherText"></div></div>
+    </div></div>
+
+  <div class="row" style="align-items:center"><div class="fld"><label style="color:var(--red)">Food Allergies:</label><input type="text" name="allergies" style="border-bottom-color:var(--red)"></div><label class="ck v-npo nkfa"><input type="checkbox" name="nkfa"><span>NKFA</span></label></div>
+
+  <div class="sec"><div class="cols3" id="dietCols"></div><div class="secb" id="restrBox"></div></div>
+
+  <div class="sec"><label class="sech"><span class="cu" data-pair="nour"></span>Add Nourishment</label>
+    <div class="secb hint" data-optmsg="nour"></div><div class="secb" data-opts="nour"><div class="hint facitemnote" style="margin:0 0 4px"></div><div class="grid g4" id="nourBox"></div>
+      <div class="row" style="margin:6px 0 0"><div class="fld"><label>Comments:</label><input type="text" name="nour_comments"></div></div></div></div>
+
+  <div class="sec"><label class="sech"><span class="cu" data-pair="int"></span>Add Supplements<span class="hint" style="font-weight:400;margin-left:auto">type dose &amp; frequency under each</span></label>
+    <div class="secb hint" data-optmsg="int"></div><div class="secb" data-opts="int"><div class="hint facitemnote" style="margin:0 0 4px"></div><div class="grid g4" id="intBox"></div>
+      <div class="row" style="margin:6px 0 0"><div class="fld"><label>Other supplement:</label><input type="text" name="int_otherText"></div></div></div></div>
+
+  <div class="sec"><label class="sech"><span class="cu" data-pair="ent"></span>Update Enteral / Tube Feeding<span class="hint" style="font-weight:400;margin-left:auto">one order per line – formula/rate, flushes, bolus</span></label>
+    <div class="secb hint" data-optmsg="ent"></div><div class="secb" data-opts="ent"><textarea name="ent_lines" rows="3" placeholder="e.g. Jevity 1.5 @ 55mL/hr x 20hrs via PEG&#10;Free water flush 150mL BID via G-tube"></textarea></div></div>
+
+  <div class="sec"><label class="sech"><span class="cu" data-pair="vit"></span>REC: Vitamins / Minerals</label>
+    <div class="secb hint" data-optmsg="vit"></div><div class="secb" data-opts="vit"><div class="grid g4" id="vitBox"></div></div></div>
+
+  <div class="sec"><label class="sech"><span class="cu" data-pair="lab"></span>Labs / Other Recommendations</label>
+    <div class="secb hint" data-optmsg="lab"></div><div class="secb" data-opts="lab"><div class="grid g4" id="labBox"></div></div></div>
+
+  <div style="margin:12px 0"><div class="lbl" style="margin-bottom:4px">RD Notes / Recommendations:</div>
+    <textarea name="notes" rows="3" placeholder="Use ++ for RD-direct orders, REC for provider-routed items"></textarea></div>
+
+  <div class="todo"><div class="sech">Close the Loop – Action Checklist <span class="hint" style="font-weight:400">builds itself from what's checked above · tick off as you go</span></div>
+    <div id="formTodo"></div></div>
+
+  <div class="row">
+    <div class="fld"><label>Covering RD:</label><input type="text" name="dietitianName"></div>
+    <div class="fld" style="max-width:180px"><label>Date:</label><input type="text" name="sigDate"></div>
+  </div>
+
+  <div class="row" style="align-items:center">
+    <span class="lbl">Sent to:</span>
+    <label class="ck" id="toRdLbl"><input type="checkbox" name="sentTo_rd"><span>Facility CNM</span></label>
+    <label class="ck"><input type="checkbox" name="sentTo_don"><span>DON/Nursing</span></label>
+    <label class="ck"><input type="checkbox" name="sentTo_cdm"><span>CDM/Food Service</span></label>
+    <label class="ck"><input type="checkbox" name="sentTo_provider"><span>Provider</span></label>
+    <label class="ck"><input type="checkbox" name="sentTo_other"><span>Other</span></label>
+    <input type="text" name="sentTo_otherText" style="max-width:160px">
+  </div>
+  <div class="row" style="margin-top:14px;align-items:center"><span class="hint" id="editInfo"></span></div>
+  <div class="row" style="gap:8px;margin-top:6px">
+    <button type="button" class="btn" data-act="send">Send Now to Facility</button>
+    <button type="button" class="btn ghost" data-act="later">Save Now (Send Later)</button>
+    <button type="button" class="btn danger" data-act="clear" id="clearBtn">Clear</button>
+    <span style="flex:1"></span>
+    <button type="button" class="btn ghost" data-act="print">Print</button>
+    <button type="button" class="btn ghost" data-act="dlprint">Download printable copy</button>
+  </div>
+</form>
+</div>
+</section>
+
+<!-- ============ TO-DO ============ -->
+<section class="view" id="v-todo" hidden>
+<div class="wrap wide">
+  <div class="cards" id="todoCards"></div>
+  <div class="tbar"><label class="mini" style="color:#fff;font-weight:600"><input type="checkbox" id="tdShowDone"> Show completed tasks</label><span style="flex:1"></span><button class="btn" id="tdCsvMail">Email running list (CSV)</button></div>
+  <div class="tdwrap" id="todoCols"></div>
+</div>
+</section>
+
+<!-- ============ TRACKER ============ -->
+<section class="view" id="v-tracker" hidden>
+<div class="wrap wide">
+  <div class="cards" id="facCards"></div>
+  <div class="tbar">
+    <input type="search" id="search" placeholder="Search resident, room, notes…">
+    <select id="fStatus"><option value="">All statuses</option></select>
+    <label class="mini" style="color:#fff;font-weight:600"><input type="checkbox" id="fOpen"> Send later only</label>
+    <span class="mini" style="color:#fff;font-weight:600">From <input type="date" id="fFrom" style="min-width:0"> to <input type="date" id="fTo" style="min-width:0"></span>
+    <button class="btn ghost sm" id="thisWeek">This week</button><button class="btn ghost sm" id="lastWeek">Last week</button><button class="btn ghost sm" id="allDates">All dates</button>
+    <span style="flex:1"></span>
+    <button class="btn" id="copyLog">Copy for Productivity Log</button><button class="btn ghost" id="csvBtn">Download CSV</button><button class="btn" id="csvMail">Email CSV</button>
+  </div>
+  <div class="tablewrap"><table>
+    <thead id="tHead"><tr><th data-sort="date">Date</th><th data-sort="fac">Facility</th><th data-sort="name">Resident / MRN / Rm</th><th data-sort="reason">Reason</th><th>Recommendations</th><th data-sort="tasks" style="width:110px">Tasks</th><th data-sort="status" style="width:150px">Status</th><th style="width:120px"></th></tr></thead>
+    <tbody id="tBody"></tbody>
+  </table><div class="empty" id="tEmpty">No saved forms yet.</div></div>
+</div>
+</section>
+
+<!-- ============ HELP ============ -->
+<section class="view" id="v-help" hidden>
+<div class="wrap"><div class="paper" style="line-height:1.55">
+<p class="ttl">How to use the RD Communication Form</p>
+<p class="sub">v1.1 · Dec 2026</p>
+<h3 style="color:var(--blue)">1. First-time setup (5 minutes)</h3>
+<ol>
+<li>Save this file somewhere on <b>work storage</b> (work OneDrive or Documents) and always open it in the <b>same browser</b> (Chrome or Edge). Your forms live in that browser.</li>
+<li>Go to <b>Setup</b>. Under <b>Your settings</b>, enter your name and credentials. The email subject lines default to the CareRite format, <i>Facility*QAPI Confidential: MRN 123456 - Nutrition POC Update</i>. Change them if your facility or client wants a different format, then click <b>Save settings</b>.</li>
+<li>For each building you cover, fill in the facility name, the CNM and CNM email (or the DON/administrator for consulting clients), CC emails, and notes such as supplement kcal/protein. Under <b>Supplements carried</b> and <b>Nourishments carried</b>, check what that building stocks so the form only shows those items. Leave them all unchecked to show everything. Click <b>Save facilities</b>.</li>
+</ol>
+<h3 style="color:var(--blue)">2. For each resident</h3>
+<ol>
+<li><b>Form</b> tab: pick the facility, then enter the resident, admit/review date, MRN and room, and check the reason.</li>
+<li>Open <b>📋 Paste PLAN</b>, paste the PLAN from your assessment, click <b>Read PLAN</b>, check the preview, then click <b>Apply to form</b>. It checks the matching items, fills in doses and copies your PLAN into RD Notes. Review it and fix anything it missed.
+<br><span class="hint">Works best with ++ for your orders and REC for provider requests. Lines it doesn't recognize just go to RD Notes.</span></li>
+<li>Click <b>Send Now to Facility</b>. Tick off any PCC or MealTracker orders you've already entered, then click <b>Continue</b>, then <b>Open in email</b>. Or click <b>Save Now (Send Later)</b> to batch it.</li>
+</ol>
+<h3 style="color:var(--blue)">3. Close the loop: To-Do tab</h3>
+<p>Every order sorts itself into <b>Enter in PCC</b>, <b>MealTracker</b> or <b>Ask Nursing/Provider</b>. Tick items as you enter them. Nursing and provider requests clear automatically when you send. Anything open 2+ days turns the To-Do tab <span style="color:#b91c1c;font-weight:700">red</span>.</p>
+<h3 style="color:var(--blue)">4. Weekly</h3>
+<ul>
+<li><b>Tracker</b> → click the facility card → <b>This week</b> → <b>Email CSV</b>. The CSV downloads and a table of your recommendations appears (REC lines highlighted). Click <b>Copy table</b>, then <b>Open in email</b>, paste with Ctrl/Cmd+V, attach the CSV and send.</li>
+<li>For your productivity log: use <b>Copy for Productivity Log</b>, then paste into your log.</li>
+<li><b>Setup → Download backup</b>, and save it to work OneDrive. This is your safety net if the browser is cleared or you switch computers. To move to a new computer, open the file there and use <b>Restore backup</b> or <b>Paste backup text</b>.</li>
+</ul>
+<h3 style="color:var(--blue)">Good to know</h3>
+<ul>
+<li>Your forms are stored only in this browser on this computer. Nobody else can see them, and clearing browser data erases them, so keep your weekly backup.</li>
+<li>This file contains resident names and MRNs once you use it. Keep it and its backups on work storage only.</li>
+<li>New version of the form? Download a backup from your old copy, open the new file, and restore.</li>
+</ul>
+</div></div>
+</section>
+
+<!-- ============ SETUP ============ -->
+<section class="view" id="v-setup" hidden>
+<div class="wrap">
+  <div class="paper">
+    <p class="ttl">Facility Setup</p>
+    <p class="sub">Your settings, then up to 6 facilities</p>
+    <div class="fac" style="background:#F6F2FB;border-color:#CDBBE8"><h3 style="color:var(--purple)">Your settings</h3>
+      <div class="row"><div class="fld"><label>Your name &amp; credentials:</label><input type="text" id="setName" placeholder="e.g. Jane Smith, RDN/LDN"></div></div>
+      <div class="row"><div class="fld"><label>Email subject – one resident:</label><input type="text" id="setSubj"></div></div>
+      <div class="row"><div class="fld"><label>Email subject – CSV log:</label><input type="text" id="setSubjLog"></div></div>
+      <p class="hint" style="margin:0">Fill-ins: <b>{facility}</b> = facility's email subject name · <b>{mrn}</b> = resident MRN · <b>{date}</b> = today. <a href="#" id="setReset">Reset to CareRite default</a></p>
+      <div class="row" style="margin-top:8px"><button class="btn sm" id="setSave">Save settings</button></div>
+    </div>
+    <p class="hint" id="setupHint"></p>
+    <div id="facEdit"></div>
+    <div class="row" style="gap:8px;align-items:center"><button class="btn" id="facSave">Save facilities</button><span style="flex:1"></span><button class="btn ghost" id="bkCopy">Copy backup text</button><button class="btn ghost" id="bkPaste">Paste backup text</button><button class="btn ghost" id="bkOut">Download backup</button><label class="btn ghost" style="display:inline-block">Restore backup<input type="file" id="bkIn" accept=".json,application/json" hidden></label></div>
+    <p class="hint">Backup saves facilities and all forms to a file. Use Restore to load them into a downloaded copy, or to move them to another computer.</p>
+  </div>
+</div>
+</section>
+
+<div class="modal" id="pasteModal"><div class="mbox">
+  <header><span>Paste backup text</span><button class="btn ghost sm" id="pasteClose">Close</button></header>
+  <div style="padding:12px 16px;flex:1"><textarea id="pasteBk" rows="10" style="width:100%;font:12px ui-monospace,monospace;color:#111" placeholder="Paste the backup text here"></textarea></div>
+  <footer><button class="btn" id="pasteGo">Import forms</button><span class="hint">Forms already here with the same ID are updated, not duplicated.</span></footer>
+</div></div>
+<div class="modal" id="chk"><div class="mbox">
+  <header><span id="cTitle">Before you send – orders check</span><button class="btn ghost sm" id="cBack">Back</button></header>
+  <div id="cBody" style="overflow:auto;flex:1;padding:4px 6px"></div>
+  <footer><button class="btn" id="cGo">Continue</button><span class="hint" id="cNote"></span></footer>
+</div></div>
+<div class="modal" id="modal"><div class="mbox">
+  <header><span id="mTitle">Message to Facility CNM</span><button class="btn ghost sm" id="mClose">Close</button></header>
+  <pre id="mText"></pre>
+  <div id="mHtml" style="display:none;overflow:auto;flex:1;padding:12px 16px;background:#fff"></div>
+  <footer><button class="btn" id="mCopy">Copy message</button><a class="btn ghost" id="mMail" href="#" style="text-decoration:none">Open in email</a><button class="btn ghost" id="mMark" style="display:none"></button><span class="hint" id="mTo"></span></footer>
+</div></div>
+<div id="printArea"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+/* ---------- option lists ---------- */
+const TRIGGERS=[["trg_admission","Admission"],["trg_readmit","Readmission"],["trg_sigChange","Annual/Sig Change"],["trg_quarterly","Quarterly"],["trg_weightChange","Weight Change"],["trg_highRisk","High Risk Monthly"],["trg_other","Other"]];
+const DIET=[["diet_npo","NPO","npo"],["diet_regular","Regular"],["diet_ccho","CCHO"],["diet_nas","NAS"],["diet_heartHealthy","Heart-Healthy"],["diet_renal","Renal/Dialysis"],["diet_renalNonDial","Renal/Non-Dialysis"],["diet_veg","Vegetarian"]];
+const TEX=[["tex_npo","NPO","npo"],["tex_regular","Regular"],["tex_mechChopped","Mechanical Chopped"],["tex_mechGround","Mechanical Ground"],["tex_pureed","Pureed"]];
+const LIQ=[["liq_npo","NPO","npo"],["liq_thin","Thin"],["liq_nectar","Nectar Thick","nectar"],["liq_honey","Honey Thick","honey"],["liq_pudding","Pudding Thick","pudding"]];
+const RESTR={diet_ccho:["CCHO","Restrict regular sugar, regular soda, and syrups. Provide diet alternatives."],diet_nas:["NAS","No added salt packets. Limit high-sodium foods to help manage blood pressure and fluid balance."],diet_heartHealthy:["Heart-Healthy","Low saturated fat, low sodium, and cholesterol-conscious choices to support cardiovascular health."],diet_renal:["Renal/Dialysis","Do not serve bananas, oranges, potatoes, or tomatoes. No added salt packets."],diet_renalNonDial:["Renal/Non-Dialysis","Controlled protein, potassium, phosphorus, and sodium. Not on dialysis, so protein is more limited than for dialysis patients."]};
+const NOUR=[["nour_fortCereal","Fortified Cereal"],["nour_fortMash","Fortified Mash"],["nour_fortPudding","Fortified Pudding"],["nour_mightyShake","Mighty Shake"],["nour_mightyShakeRS","Mighty Shake RS"],["nour_largePortions","Large Portions"],["nour_doubleProtein","Double Protein"],["nour_noSalt","No Salt Packet"],["nour_fingerFoods","Finger Foods"],["nour_hs","HS Snack"],["nour_adaptive","Adaptive Equipment"],["nour_assist","Feeding Assist / Cueing"]];
+const INT=[["int_medPass","Med Pass 2.0"],["int_medPassRS","Med Pass Red. Sugar"],["int_twoCalHN","TwoCal HN"],["int_lpsCC","LPS Critical Care"],["int_lpsSF","LPS Sugar Free"],["int_juven","Juven"],["int_thrive","Thrive Gelato"],["int_nepro","Nepro"],["int_suplena","Suplena"],["int_ensureClear","Ensure Clear"],["int_cranbpac","Cran-B-PAC, 30ml"],["int_eldertonic","Eldertonic, 15ml"]];
+const VIT=[["vit_mvi","MVI w/ Mineral daily"],["vit_ascorbic","Ascorbic Acid 500mg BID"],["vit_zinc","Zinc Sulfate 220mg daily x 14days"],["vit_probiotic","Probiotic x 14days"],["vit_renavite","Rena-vite (ESRD)"],["vit_iron","Ferrous Sulfate / Gluconate"],["vit_calVitD","Calcium + Vit D"],["vit_vitD","Vitamin D3"]];
+const LABS=[["lab_cbc","REC CBC"],["lab_bmp","REC BMP"],["lab_cmp","REC CMP"],["lab_a1c","REC HbA1c"],["lab_prealb","REC Prealbumin/CRP"],["lab_mg","REC Mg/Phos"],["lab_slp","REC SLP eval"],["lab_wts","++ Weekly wt x4"],["lab_reweigh","++ Reweigh"],["lab_fluids","Encourage fluids"],["lab_goc","GOC discussion"],["lab_medrev","Provider med review"]];
+const STATUS=["Send later","Sent"];
+const STATUS_C={"Send later":["#FFF3D6","#8a5a00"],"Sent":["#dcfce7","#15803d"]};
+function st(r){const v=r&&r.status;return v==="Sent"||v==="Sent to facility CNM"||v==="Completed"?"Sent":"Send later"}
+const RESP=["Pending","Acknowledged","Implemented","Partially implemented","Declined"];
+const RESP_C={"Pending":["#f3f4f6","#4b5563"],"Acknowledged":["#E1EFFA","#2E6DA6"],"Implemented":["#dcfce7","#15803d"],"Partially implemented":["#FFF3D6","#8a5a00"],"Declined":["#fee2e2","#b91c1c"]};
+const PAIRS={diet:"Update Diet Type",tex:"Update Texture",liq:"Update Liquids",nour:"",int:"",vit:""};
+const NFAC=6;
+/* built-in facility list: used when this page is opened as a downloaded file or shared storage is unavailable */
+const BUILTIN_FAC=[{"id": "f1", "name": "", "rd": "", "rdEmail": "", "don": "", "cdm": "", "cc": "", "shortName": "", "notes": "", "sup": [], "nour": []}, {"id": "f2", "name": "", "rd": "", "rdEmail": "", "don": "", "cdm": "", "cc": "", "shortName": "", "notes": "", "sup": [], "nour": []}, {"id": "f3", "name": "", "rd": "", "rdEmail": "", "don": "", "cdm": "", "cc": "", "shortName": "", "notes": "", "sup": [], "nour": []}, {"id": "f4", "name": "", "rd": "", "rdEmail": "", "don": "", "cdm": "", "cc": "", "shortName": "", "notes": "", "sup": [], "nour": []}, {"id": "f5", "name": "", "rd": "", "rdEmail": "", "don": "", "cdm": "", "cc": "", "shortName": "", "notes": "", "sup": [], "nour": []}, {"id": "f6", "name": "", "rd": "", "rdEmail": "", "don": "", "cdm": "", "cc": "", "shortName": "", "notes": "", "sup": [], "nour": []}];
+
+/* ---------- state ---------- */
+let db=null,userCap=null,canEdit=false,canWrite=true;
+let facilities=blankFacilities();
+let records=[];
+let editingId=null;
+let filterFac="";
+const LS_REC="rdCommForms_multi_v1",LS_FAC="rdCommFacilities_v1";
+const $=s=>document.querySelector(s);
+const form=$("#theForm");
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400)}
+function today(){return new Date().toLocaleDateString("en-US")}
+function blankFacilities(){return Array.from({length:NFAC},(_,i)=>({id:"f"+(i+1),name:"",rd:"",rdEmail:"",don:"",cdm:"",cc:"",notes:""}))}
+function facById(id){return facilities.find(f=>f.id===id)}
+function facName(id){const f=facById(id);return f&&f.name?f.name:(id?"(unnamed)":"—")}
+function lsGet(k){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+
+/* ---------- build form ---------- */
+function ck(name,label,variant){return `<label class="ck${variant?" v-"+variant:""}"><input type="checkbox" name="${name}"><span>${esc(label)}</span></label>`}
+function pairHTML(key){return `<input type="checkbox" class="tog" name="${key}_update" title="Check to show options">`}
+function build(){
+  $("#trgBox").innerHTML=TRIGGERS.map(([n,l])=>ck(n,l)).join("");
+  const col=(key,items,style)=>`<div><label class="colh">${pairHTML(key)}${PAIRS[key]}</label><div class="secb grid" data-opts="${key}" style="${style}">${items.map(([n,l,v])=>ck(n,l,v)).join("")}</div><div class="secb hint" data-optmsg="${key}"></div></div>`;
+  $("#dietCols").innerHTML=col("diet",DIET,"grid-template-columns:1fr 1fr")+col("tex",TEX,"")+col("liq",LIQ,"");
+  $("#nourBox").innerHTML=NOUR.map(([n,l])=>`<div data-item="${n}">${ck(n,l)}</div>`).join("");
+  $("#intBox").innerHTML=INT.map(([n,l])=>`<div data-item="${n}">${ck(n,l)}<input type="text" class="dose" name="${n}Dose" placeholder="dose / freq"></div>`).join("");
+  $("#vitBox").innerHTML=VIT.map(([n,l])=>ck(n,l)).join("");
+  $("#labBox").innerHTML=LABS.map(([n,l])=>ck(n,l)).join("");
+  document.querySelectorAll("[data-pair]").forEach(el=>el.innerHTML=pairHTML(el.dataset.pair));
+  $("#fStatus").innerHTML+=STATUS.map(s=>`<option>${s}</option>`).join("");
+  
+}
+
+/* ---------- form <-> object ---------- */
+function cleanMrn(v){return String(v||"").replace(/^\s*(mrn|pcc\s*id)\s*[:#-]?\s*/i,"").trim()}
+function readForm(){
+  const o={};
+  form.querySelectorAll("input,select,textarea").forEach(el=>{
+    if(!el.name)return;
+    if(el.type==="checkbox")o[el.name]=el.checked;
+    else if(el.type==="radio"){if(el.checked)o[el.name]=el.value;else if(!(el.name in o))o[el.name]="";}
+    else o[el.name]=el.value;
+  });
+  o.pccId=cleanMrn(o.pccId);
+  return o;
+}
+function fillForm(o){
+  form.querySelectorAll("input,select,textarea").forEach(el=>{
+    if(!el.name)return;
+    const v=o[el.name];
+    if(el.type==="checkbox")el.checked=!!v;
+    else if(el.type==="radio")el.checked=(v||"Pending")===el.value;
+    else el.value=v==null?"":v;
+  });
+  curDone={...(o.done||{})};
+  refreshChecks();refreshRestr();refreshFac();refreshNkfa();renderFormTodo();refreshCopyLast();snap();
+}
+let savedSnap="";
+function snapOf(){return JSON.stringify(readForm())}
+function snap(){savedSnap=snapOf()}
+function isDirty(){return snapOf()!==savedSnap}
+function defaults(){
+  const lastFac=lsGet("rdComm_lastFac")||"";
+  const me=lsGet("rdComm_me")||settings.name||"";
+  return {facilityId:lastFac,date:today(),sigDate:today(),dietitianName:me,sentTo_rd:true};
+}
+function refreshNkfa(){const a=form.allergies,on=form.nkfa.checked;if(on)a.value="";a.disabled=on;a.placeholder=on?"No known food allergies":""}
+function refreshChecks(){form.querySelectorAll(".ck").forEach(l=>{const i=l.querySelector("input");l.classList.toggle("on",!!(i&&i.checked))})}
+function refreshDietOpts(o){
+  ["diet","tex","liq","nour","int","ent","vit","lab"].forEach(k=>{
+    const up=!!o[k+"_update"];
+    form.querySelector(`[data-opts="${k}"]`).style.display=up?"":"none";
+    const m=form.querySelector(`[data-optmsg="${k}"]`);m.style.display="none";
+  });
+}
+function refreshRestr(){
+  const o=readForm();refreshDietOpts(o);
+  $("#restrBox").innerHTML=Object.keys(RESTR).filter(k=>o.diet_update&&o[k]).map(k=>`<div class="restr"><b>${RESTR[k][0]} Restrictions:</b> ${RESTR[k][1]}</div>`).join("");
+  $("#restrBox").style.display=$("#restrBox").innerHTML?"":"none";
+}
+function refreshFac(){
+  const f=facById($("#facSel").value);
+  const n=$("#facNote");
+  if(f&&(f.rd||f.notes)){
+    n.innerHTML=(f.rd?`<b>Facility CNM:</b> ${esc(f.rd)}${f.rdEmail?" · "+esc(f.rdEmail):""}`:"")+(f.notes?`${f.rd?"<br>":""}<b>Facility notes:</b> ${esc(f.notes)}`:"");
+    n.style.display="block";
+  } else n.style.display="none";
+  $("#toRdLbl span").textContent=f&&f.rd?"Facility CNM ("+f.rd+")":"Facility CNM";
+  refreshFacItems();
+}
+function refreshFacItems(){
+  const f=facById($("#facSel").value);
+  [["sup","#intBox"],["nour","#nourBox"]].forEach(([k,box])=>{
+    const list=f&&Array.isArray(f[k])&&f[k].length?f[k]:null;let hidden=0;
+    document.querySelectorAll(box+" [data-item]").forEach(el=>{const n=el.dataset.item;const on=form.querySelector(`[name="${n}"]`).checked;const show=!list||list.includes(n)||on;el.style.display=show?"":"none";if(!show)hidden++});
+    const note=$(box).parentElement.querySelector(".facitemnote");if(note)note.textContent=list?("Showing "+(f.name||"this facility")+"'s items only · edit under Facilities"):"";
+  });
+}
+function renderFacSelect(){
+  const cur=$("#facSel").value;
+  $("#facSel").innerHTML=`<option value="">— select —</option>`+facilities.map(f=>`<option value="${f.id}">${esc(f.name||"("+f.id.replace("f","Facility ")+" – not set up)")}</option>`).join("");
+  $("#facSel").value=cur;
+}
+
+form.addEventListener("change",e=>{
+  const t=e.target,n=t.name||"";
+  const m=n.match(/^(\w+)_(continue|update)$/);
+  if(m&&t.checked){const other=form.querySelector(`[name="${m[1]}_${m[2]==="continue"?"update":"continue"}"]`);if(other)other.checked=false;}
+  if(n==="facilityId"){refreshFac();lsSet("rdComm_lastFac",t.value);}
+  if(n==="dietitianName")lsSet("rdComm_me",t.value);
+  refreshChecks();refreshRestr();refreshNkfa();renderFormTodo();refreshCopyLast();
+});
+$("#formTodo").addEventListener("change",e=>{const k=e.target.dataset.task;if(!k)return;const v=e.target.checked;curDone={...curDone,[k]:v};if(editingId)setDone(editingId,k,v);else renderFormTodo();});
+form.addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]");if(!b)return;
+  ({send:sendWithCheck,later:()=>saveRecord("later"),clear:clearForm,print:doPrint,dlprint:downloadPrintable})[b.dataset.act]();
+});
+
+/* ---------- summary text ---------- */
+const BUCKETS=[["pcc","Enter in PCC (RD)","ONS · diet changes · enteral/flushes · weekly weights"],["mt","MealTracker","Nourishments / snacks"],["nur","Ask Nursing / Provider","REC vitamins · minerals · labs · cleared when sent"]];
+const PCC_LABS=["lab_wts","lab_reweigh"];
+function tasksFor(o){
+  const T=[];
+  if(["diet","tex","liq"].some(k=>o[k+"_update"]&&picked(o,DIETKEY[k]).length)){
+    const d=["diet","tex","liq"].filter(k=>o[k+"_update"]).map(k=>picked(o,DIETKEY[k]).join("/")).filter(Boolean).join(", ");
+    T.push({k:"pcc_diet",b:"pcc",t:"++ Diet order: "+d});
+  }
+  if(o.int_update){INT.forEach(([n,l])=>{if(o[n])T.push({k:n,b:"pcc",t:"++ "+l+(o[n+"Dose"]?" "+o[n+"Dose"]:"")})});if(o.int_otherText)T.push({k:"int_other",b:"pcc",t:"++ "+o.int_otherText});}
+  if(o.ent_update)entLines(o).forEach(l=>T.push({k:"ent_"+hashK(l.toLowerCase()),b:"pcc",t:"++ "+l}));
+  if(o.lab_update)LABS.forEach(([n,l])=>{if(o[n]&&PCC_LABS.includes(n))T.push({k:n,b:"pcc",t:l})});
+  if(o.nour_update){NOUR.forEach(([n,l])=>{if(o[n])T.push({k:n,b:"mt",t:l})});if(o.nour_comments)T.push({k:"nour_other",b:"mt",t:o.nour_comments});}
+  if(o.vit_update)VIT.forEach(([n,l])=>{if(o[n])T.push({k:n,b:"nur",t:"REC "+l})});
+  if(o.lab_update)LABS.forEach(([n,l])=>{if(o[n]&&!PCC_LABS.includes(n))T.push({k:n,b:"nur",t:/^(REC|\+\+)\s/.test(l)?l:"REC "+l})});
+  return T;
+}
+function taskPill(r){const a=tasksFor(r).length,o=openTasks(r).length;if(!a)return '<span class="hint">none</span>';const c=o?["#FFF3D6","#8a5a00"]:["#dcfce7","#15803d"];return `<span class="pill" style="background:${c[0]};color:${c[1]}">${a-o}/${a} done</span>`}
+function ageDays(r){const t=r.createdAt?new Date(r.createdAt):null;if(!t)return 0;const a=new Date();a.setHours(0,0,0,0);const b=new Date(t);b.setHours(0,0,0,0);return Math.round((a-b)/864e5)}
+function openTasks(r){const d=r.done||{};return tasksFor(r).filter(t=>!d[t.k])}
+function bucketTxt(r,b,sep){return tasksFor(r).filter(t=>t.b===b).map(t=>t.t).join(sep||"; ")}
+let curDone={};
+function nurDone(o,base){const d={...(base||{})};tasksFor(o).filter(t=>t.b==="nur").forEach(t=>d[t.k]=true);return d}
+async function markNurSent(r){const add={};tasksFor(r).filter(t=>t.b==="nur"&&!(r.done||{})[t.k]).forEach(t=>add[t.k]=true);if(!Object.keys(add).length)return;r.done={...(r.done||{}),...add};
+  if(db){try{await db.doc("forms/"+r.id).update({done:add})}catch(e){}}else lsSet(LS_REC,records);}
+function renderFormTodo(){
+  const o=readForm();const T=tasksFor(o);
+  $("#formTodo").innerHTML=T.length?BUCKETS.map(([b,h,sub])=>{const L=T.filter(t=>t.b===b);if(!L.length)return"";const n=L.filter(t=>curDone[t.k]).length;
+    return `<div class="bk b-${b}"><h4>${h}<span class="cnt">${n}/${L.length} done</span></h4>${L.map(t=>`<label class="tk${curDone[t.k]?" done":""}"><input type="checkbox" data-task="${t.k}" ${curDone[t.k]?"checked":""}><span>${esc(t.t)}</span></label>`).join("")}</div>`}).join("")
+    :`<div class="bk hint">Check a section above (Diet, Supplements, Nourishment, Vitamins, Labs) and pick items – your to-dos will appear here.</div>`;
+}
+async function setDone(id,key,val){
+  const r=records.find(x=>x.id===id);if(!r)return;
+  r.done={...(r.done||{}),[key]:val};r.updatedAt=new Date().toISOString();
+  if(db){try{await db.doc("forms/"+id).update({done:{[key]:val},updatedAt:r.updatedAt})}catch(e){toast("Couldn't update")}}
+  else lsSet(LS_REC,records);
+  if(editingId===id){curDone={...r.done};renderFormTodo()}
+  renderTracker();renderTodo();
+}
+function allergyTxt(o){return o.nkfa?"NKFA":(o.allergies||"")}
+function picked(o,list){return list.filter(([n])=>o[n]).map(([n,l])=>l)}
+const DIETKEY={diet:DIET,tex:TEX,liq:LIQ};
+function entLines(o){return String(o.ent_lines||"").split(/\r?\n/).map(l=>l.trim().replace(/^(\+\+|\+|-|•)\s*/,"")).filter(Boolean)}
+function hashK(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)}
+function secItems(o,k){
+  if(!o[k+"_update"])return [];
+  if(k==="nour")return [...picked(o,NOUR),o.nour_comments].filter(Boolean);
+  if(k==="int")return INT.filter(([n])=>o[n]).map(([n,l])=>l+(o[n+"Dose"]?" "+o[n+"Dose"]:"")).concat(o.int_otherText?[o.int_otherText]:[]);
+  if(k==="vit")return picked(o,VIT);
+  if(k==="lab")return picked(o,LABS);
+  if(k==="ent")return entLines(o);
+  return [];
+}
+function secTxt(o,k,sep){return o[k+"_update"]?secItems(o,k).join(sep||", "):o[k+"_continue"]?"Continue current":""}
+function dietTxt(o,k,sep){return o[k+"_update"]?picked(o,DIETKEY[k]).join(sep||", "):o[k+"_continue"]?"Continue current order":""}
+function residentBlock(r,prefix,showFac){
+  const L=[];const strip=t=>t.replace(/^(\+\+|\+)\s*/,"");
+  const parts=[r.pccId?"MRN "+r.pccId:"",r.room?"Rm "+r.room:"",showFac?facName(r.facilityId):""].filter(Boolean);
+  L.push((prefix||"")+(r.name||"").toUpperCase()+(parts.length?"   |  "+parts.join("  |  "):""));
+  L.push("    "+[r.date,reasonTxt(r)].filter(Boolean).join("  ·  "));
+  const al=allergyTxt(r);if(al)L.push("    Food allergies: "+al);
+  const T=tasksFor(r);
+  const dt=["diet","tex","liq"].filter(k=>r[k+"_update"]).map(k=>dietTxt(r,k)).filter(Boolean).join(" / ");
+  const sec=(h,items)=>{if(!items.length)return;L.push("");L.push("    "+h);items.forEach(x=>L.push("      - "+x))};
+  if(dt){L.push("");L.push("    Diet updated by RD: "+dt)}
+  sec("Ordered by RD:",T.filter(t=>t.b==="pcc"&&t.k!=="pcc_diet").map(t=>strip(t.t)));
+  sec("Nourishment added by RD:",T.filter(t=>t.b==="mt").map(t=>t.t));
+  const md=T.filter(t=>t.b==="nur").map(t=>t.t);const nt=String(r.notes||"").trim();
+  if(md.length||nt){L.push("");L.push("    Recommendations to MD:");md.forEach(x=>L.push("      - "+x));if(nt)nt.split(/\n/).forEach(x=>x.trim()&&L.push("      "+x.trim()))}
+  return L;
+}
+function summarize(o){
+  const L=residentBlock(o,"",true);
+  L.push("");L.push("————————————————————");
+  const stt=sentTo(o);if(stt)L.push("Sent to: "+stt);
+  L.push("Covering RD: "+(o.dietitianName||"")+(o.sigDate?"  "+o.sigDate:""));
+  return L.join("\n");
+}
+function summarizeOld(o){
+  const L=[];const f=facById(o.facilityId);
+  const line=(k,v)=>{if(v&&String(v).trim())L.push(k+": "+v)};
+  L.push("RD COMMUNICATION – "+(f&&f.name?f.name:"Facility"));
+  L.push("Date: "+(o.date||""));
+  L.push("Resident: "+(o.name||"")+(o.pccId?"  MRN "+o.pccId:"")+(o.room?"  Rm "+o.room:""));
+  const tr=picked(o,TRIGGERS.filter(t=>t[0]!=="trg_other"));if(o.trg_other||o.trg_otherText)tr.push(o.trg_otherText||"Other");
+  line("Reason",tr.join(", "));
+  line("Food allergies",allergyTxt(o));
+  const act=k=>o[k+"_update"]?"UPDATE to ":o[k+"_continue"]?"Continue ":"";
+  const dd=dietTxt(o,"diet"),tt=dietTxt(o,"tex"),qq=dietTxt(o,"liq");
+  if(dd||tt||qq){
+    L.push("");L.push("DIET ORDER UPDATED BY RD:");
+    if(dd)L.push("- Diet: "+(o.diet_update?"UPDATE to ":"")+dd);
+    if(tt)L.push("- Texture: "+(o.tex_update?"UPDATE to ":"")+tt);
+    if(qq)L.push("- Liquids: "+(o.liq_update?"UPDATE to ":"")+qq);
+  }
+  [["nour","NOURISHMENT / DIET INTERVENTIONS ADDED BY RD:"],["int","SUPPLEMENTS ORDERED BY RD:"],["ent","ENTERAL / TUBE FEEDING ORDERED BY RD:"]].forEach(([k,h])=>{
+    const it=secItems(o,k);if(it.length){L.push("");L.push(h);it.forEach(x=>L.push("- "+x))}
+  });
+  const rdOther=o.lab_update?LABS.filter(([n])=>o[n]&&PCC_LABS.includes(n)).map(([n,l])=>l.replace(/^\+\+\s*/,"")):[];
+  if(rdOther.length){L.push("");L.push("OTHER ORDERS BY RD:");rdOther.forEach(x=>L.push("- "+x))}
+  const toMD=tasksFor(o).filter(t=>t.b==="nur").map(t=>t.t);
+  if(toMD.length||String(o.notes||"").trim()){L.push("");L.push("RD NOTES / RECOMMENDATIONS to MD:");toMD.forEach(x=>L.push(x));if(String(o.notes||"").trim())L.push(o.notes.trim());}
+  L.push("");
+  line("Sent to",sentTo(o));
+  L.push("Covering RD: "+(o.dietitianName||"")+(o.sigDate?"  "+o.sigDate:""));
+  return L.join("\n");
+}
+function curDoneFor(o){return o.done||curDone||{}}
+function sentTo(o){const f=facById(o.facilityId);const a=[];if(o.sentTo_rd)a.push("Facility CNM"+(f&&f.rd?" ("+f.rd+")":""));if(o.sentTo_don)a.push("DON/Nursing");if(o.sentTo_cdm)a.push("CDM/Food Service");if(o.sentTo_provider)a.push("Provider");if(o.sentTo_other)a.push(o.sentTo_otherText||"Other");return a.join(", ")}
+function fmtDate(s){if(!s)return"";const m=s.match(/^(\d{4})-(\d\d)-(\d\d)$/);return m?(+m[2])+"/"+(+m[3])+"/"+m[1]:s}
+function recsShort(o){
+  const a=[];const d=["diet","tex","liq"].filter(k=>o[k+"_update"]).flatMap(k=>picked(o,DIETKEY[k]));if(d.length)a.push("Diet → "+d.join("/"));
+  a.push(...secItems(o,"int"),...secItems(o,"ent"),...secItems(o,"nour"),...secItems(o,"vit"),...secItems(o,"lab"));return a.join("; ");
+}
+let markFn=null;
+let mailHtml="";
+function openMail({title,text,to,cc,subject,note,mark,html,body}){
+  markFn=mark&&mark.fn||null;$("#mMark").style.display=markFn?"":"none";if(markFn)$("#mMark").textContent=mark.label;
+  mailHtml=html||"";
+  $("#mTitle").textContent=title;$("#mText").textContent=text;
+  $("#mText").style.display=html?"none":"";document.querySelector("#modal .mbox").style.maxWidth=html?"1150px":"";$("#mHtml").style.display=html?"":"none";$("#mHtml").innerHTML=html||"";
+  $("#mCopy").textContent="Copy message";$("#mCopy").style.display=html?"none":"";$("#mMail").textContent=html?"Open email (table copied – just paste)":"Open in email";
+  $("#mMail").href="mailto:"+encodeURIComponent(to||"")+"?subject="+encodeURIComponent(subject)+(cc?"&cc="+encodeURIComponent(cc):"")+"&body="+encodeURIComponent(body!=null?body:text);
+  $("#mTo").textContent=(to?"To: "+to+(cc?"  cc: "+cc:""):"No facility CNM email on file – add it under Facilities, or type it in your email.")+(note?"  · "+note:"");
+  $("#modal").classList.add("show");
+}
+function facShort(f){if(!f)return"";if(f.shortName&&f.shortName.trim())return f.shortName.trim();return (f.name||"").replace(/^the\s+/i,"").split(/\s+/)[0]||""}
+const LS_SET="rdCommSettings_v1";
+const DEF_SET={name:"",subj:"{facility}*QAPI Confidential: MRN {mrn} - Nutrition POC Update",subjLog:"{facility}*QAPI Confidential: Nutrition POC Update Log - {date}"};
+let settings={...DEF_SET,...(lsGet(LS_SET)||{})};
+function fillSubj(t,f,mrn){return t.replace(/\{facility\}/g,f?(facShort(f)||"Facility"):"All Facilities").replace(/\{mrn\}/g,String(mrn||"").trim()||"[MRN]").replace(/\{date\}/g,today())}
+function subjectFor(f,mrn){return fillSubj(settings.subj||DEF_SET.subj,f,mrn)}
+function showSummary(){
+  const o=readForm();const f=facById(o.facilityId);
+  openMail({title:"Message to Facility CNM",text:summarize(o),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:subjectFor(f,o.pccId)});
+  if(!String(o.pccId||"").trim())toast("No MRN on this form – add it so the subject line is complete");
+}
+$("#mMark").onclick=()=>{if(markFn)markFn()};
+$("#mClose").onclick=()=>$("#modal").classList.remove("show");
+$("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("show")};
+async function copyTable(){
+  try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([mailHtml],{type:"text/html"}),"text/plain":new Blob([$("#mText").textContent],{type:"text/plain"})})]);return true}catch(e){}
+  try{const r=document.createRange();r.selectNodeContents($("#mHtml"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);const ok=document.execCommand("copy");sel.removeAllRanges();return ok}catch(e){}
+  return false;
+}
+$("#mMail").addEventListener("click",async e=>{
+  if(!mailHtml)return;
+  e.preventDefault();const href=$("#mMail").href;
+  const ok=await copyTable();
+  toast(ok?"Table copied – click into the email body and press Ctrl+V (Cmd+V on Mac)":"Couldn't copy automatically – select the table above, press Ctrl+C, then paste in the email");
+  window.location.href=href;
+});
+$("#mCopy").onclick=async()=>{
+  if(mailHtml){
+    try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([mailHtml],{type:"text/html"}),"text/plain":new Blob([$("#mText").textContent],{type:"text/plain"})})]);toast("Table copied – open the email and paste (Ctrl/Cmd+V)");return}catch(e){}
+    try{const r=document.createRange();r.selectNodeContents($("#mHtml"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);if(document.execCommand("copy")){sel.removeAllRanges();toast("Table copied – open the email and paste (Ctrl/Cmd+V)");return}}catch(e){}
+    toast("Select the table above and press Ctrl/Cmd+C");return;
+  }
+  try{await navigator.clipboard.writeText($("#mText").textContent);toast("Copied – paste into your email or Teams")}catch(e){const r=document.createRange();r.selectNodeContents($("#mText"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);toast("Press Ctrl/Cmd+C to copy")}};
+
+/* ---------- print ---------- */
+function printHTML(o){
+  const f=facById(o.facilityId);const act=k=>o[k+"_update"]?"Update: ":o[k+"_continue"]?"Continue: ":"";
+  const row=(k,v)=>`<tr><th>${k}</th><td class="v">${v?esc(v).replace(/\n/g,"<br>"):"&nbsp;"}</td></tr>`;
+  const tr=picked(o,TRIGGERS.filter(t=>t[0]!=="trg_other"));if(o.trg_other||o.trg_otherText)tr.push(o.trg_otherText||"Other");
+  const sup=INT.filter(([n])=>o[n]).map(([n,l])=>l+(o[n+"Dose"]?" "+o[n+"Dose"]:""));if(o.int_otherText)sup.push(o.int_otherText);
+  const restr=Object.keys(RESTR).filter(k=>o.diet_update&&o[k]).map(k=>RESTR[k][0]+": "+RESTR[k][1]).join("\n");
+  return `<div class="pf"><h2>RD Communication Form</h2><p class="s">Nutrition Plan of Care Update</p>
+  <table>${row("Facility",f&&f.name)}${row("Admit/Review Date",o.date)}${row("Resident / MRN / Room",[o.name,o.pccId&&"MRN "+o.pccId,o.room&&"Rm "+o.room].filter(Boolean).join("  ·  "))}
+  ${row("Reason",tr.join(", "))}${row("Food Allergies",allergyTxt(o))}
+  ${row("Diet Type",(o.diet_update?"Update: ":"")+dietTxt(o,"diet"))}${row("Texture",(o.tex_update?"Update: ":"")+dietTxt(o,"tex"))}${row("Liquids",(o.liq_update?"Update: ":"")+dietTxt(o,"liq"))}
+  ${restr?row("Diet Restrictions",restr):""}
+  ${row("Nourishment / Diet Interventions",secTxt(o,"nour"))}
+  ${row("Oral Supplements",secTxt(o,"int","\n"))}${row("REC Vitamins / Minerals",secTxt(o,"vit"))}
+  ${row("Enteral / Tube Feeding",secTxt(o,"ent","\n"))}${row("Labs / Other",secTxt(o,"lab"))}${row("RD Notes / Recommendations",o.notes)}
+  ${row("Covering RD / Date",[o.dietitianName,o.sigDate].filter(Boolean).join("  ·  "))}${row("Sent to",sentTo(o))}
+  </table>
+</div>`;
+}
+function doPrint(){
+  $("#printArea").innerHTML=printHTML(readForm());
+  try{window.print()}catch(e){}
+  setTimeout(()=>toast("If no print dialog opened, use “Download printable copy”"),600);
+}
+async function downloadPrintable(){
+  const o=readForm();
+  const css=[...document.styleSheets[document.styleSheets.length-1].cssRules].map(r=>r.cssText).filter(t=>t.startsWith(".pf")).join("\n");
+  const html=`<!DOCTYPE html><html><head><meta charset="utf-8"><title>RD Communication – ${esc(o.name||"Resident")}</title><style>body{margin:.5in;font-family:-apple-system,"Segoe UI",sans-serif}table{width:100%;border-collapse:collapse}${css}@page{size:letter;margin:.4in}</style></head><body>${printHTML(o)}<script>window.onload=()=>window.print()<\/script></body></html>`;
+  const fn="RD_Comm_"+(facName(o.facilityId)||"").replace(/\W+/g,"_")+"_"+(o.name||"resident").replace(/\W+/g,"_")+".html";
+  await saveFile(fn,html,"Printable copy");
+}
+async function saveFile(filename,data,label){
+  try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename,data});toast(label+" saved");return}}catch(e){if(e&&e.code)return toast("Download cancelled");}
+  try{if(!window.claude){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"text/plain"}));a.download=filename;document.body.appendChild(a);a.click();a.remove();toast(label+" downloaded");return}}catch(e){}
+  toast("Downloads aren't available here – use Copy instead");
+}
+
+/* ---------- save / load ---------- */
+async function saveRecord(mode){
+  const o=readForm();mode=mode==="send"?"send":"later";
+  if(!o.facilityId)return toast("Pick a facility first");
+  if(!o.name)return toast("Add the resident's name");
+  const now=new Date().toISOString();
+  const id=editingId||("r"+Date.now().toString(36)+Math.random().toString(36).slice(2,6));
+  const prev=records.find(r=>r.id===id);
+  if(mode==="send"){curDone=nurDone(o,curDone);renderFormTodo();}
+  const rec={...o,done:{...curDone},id,createdAt:prev?prev.createdAt:now,updatedAt:now,status:mode==="send"?"Sent":"Send later",sentAt:mode==="send"?now:(prev&&prev.sentAt)||""};
+  const msg=mode==="send"?"Saved as Sent – finish sending from the email window":"Saved – listed under Send later";
+  if(db){
+    try{await db.doc("forms/"+id).set(rec);editingId=id;toast(msg);}
+    catch(e){if(e&&e.code==="invalid_argument"){canWrite=false;toast("You have view-only access to this form")}else if(e&&e.code==="quota_exceeded")toast("Storage full – delete old completed forms");else toast("Couldn't save – try again");return}
+  } else {
+    const i=records.findIndex(r=>r.id===id);if(i>=0)records[i]=rec;else records.push(rec);
+    lsSet(LS_REC,records);editingId=id;renderTracker();toast(msg+" (this computer)");
+  }
+  snap();
+  if(mode==="send")showSummary();
+  updEditInfo();
+}
+function loadRecord(id){const r=records.find(x=>x.id===id);if(!r)return;editingId=id;form.reset();fillForm(r);updEditInfo();show("form");scrollTo(0,0)}
+function armed(b,label,orig){
+  if(b.dataset.armed==="1"){b.dataset.armed="";b.textContent=orig;return true}
+  b.dataset.armed="1";b.textContent=label;clearTimeout(b._t);b._t=setTimeout(()=>{b.dataset.armed="";b.textContent=orig},3500);return false;
+}
+function resetForm(){
+  const keepFac=$("#facSel").value;
+  editingId=null;form.reset();fillForm({...defaults(),...(keepFac?{facilityId:keepFac}:{})});updEditInfo();scrollTo(0,0);
+}
+/* ---------- paste PLAN ---------- */
+const PLAN_RULES=[
+ // supplements
+ ["int_juven",/juven/i],["int_thrive",/thrive|gelato/i],["int_nepro",/nepro/i],["int_suplena",/suplena/i],["int_ensureClear",/ensure\s*clear/i],
+ ["int_cranbpac",/cran[-\s]?b?[-\s]?pac|cranberry/i],["int_eldertonic",/eldertonic/i],
+ ["int_lpsSF",/\blps\b[^\n]*\b(sf|sugar[\s-]*free)\b|liquid\s*protein[^\n]*sugar[\s-]*free/i],
+ ["int_lpsCC",/\blps\b(?![^\n]*\b(sf|sugar[\s-]*free)\b)|liquid\s*protein|critical\s*care/i],
+ ["int_medPassRS",/med\s*pass[^\n]*(reduced|\brs\b|red\.?\s*sugar)/i],
+ ["int_medPass",/med\s*pass(?![^\n]*(reduced|\brs\b|red\.?\s*sugar))/i],
+ ["int_twoCalHN",/two\s*cal|2\s*cal/i],
+ ["int_MP",/\bMP\b/],
+ // nourishments
+ ["nour_fortCereal",/fortified\s*(cereal|oatmeal)|\boatmeal\b/i],["nour_fortMash",/fortified\s*mash|mashed\s*potato/i],["nour_fortPudding",/fortified\s*pudding|high[\s-]*cal(orie)?\s*pudding/i],
+ ["nour_mightyShakeRS",/mighty\s*shake[^\n]*(\brs\b|reduced)/i],["nour_mightyShake",/mighty\s*shake(?![^\n]*(\brs\b|reduced))/i],
+ ["nour_largePortions",/large\s*portion/i],["nour_doubleProtein",/double\s*(protein|pro\b|entree)/i],["nour_noSalt",/no\s*(added\s*)?salt\s*packet|\bNSP\b/i],
+ ["nour_fingerFoods",/finger\s*food/i],["nour_hs",/\bhs\s*snack|bedtime\s*snack|h\.s\.\s*snack/i],["nour_adaptive",/adaptive|built[\s-]*up|divided\s*plate|nosey\s*cup|lip\s*plate/i],
+ ["nour_assist",/(set[\s-]*up|feeding)\s*assist|cueing|assist\s*(at|with)\s*meals/i],
+ // vitamins
+ ["vit_mvi",/\bmvi\b|\bmvm\b|multi[\s-]*vit/i],["vit_ascorbic",/ascorbic|vit(amin)?\.?\s*c\b/i],["vit_zinc",/zinc/i],["vit_probiotic",/probiotic/i],
+ ["vit_renavite",/rena[\s-]*vite|nephro[\s-]*vite/i],["vit_iron",/ferrous|\biron\b|\bfe\+?(?=[\s\/]|$)/i],["vit_calVitD",/calcium/i],["vit_vitD",/vit(amin)?\.?\s*d3?\b|\bd3\b|cholecalciferol/i],
+ // labs/other
+ ["lab_cbc",/\bcbc\b|\bh\/h\b/i],["lab_bmp",/\bbmp\b/i],["lab_cmp",/\bcmp\b/i],["lab_a1c",/a1c/i],["lab_prealb",/prealb|\bcrp\b/i],["lab_mg",/\bmg\b(?![^\n]*(po|bid|tid|daily))|magnesium|\bphos/i],
+ ["lab_slp",/\bslp\b|speech|swallow\s*eval/i],["lab_wts",/weekly\s*(wt|weight)s?/i],["lab_reweigh",/re[\s-]*weigh/i],["lab_fluids",/encourage\s*fluid|push\s*fluid|hydration\s*(pass|program)/i],
+ ["lab_goc",/\bgoc\b|goals?\s*of\s*care/i],["lab_medrev",/med(ication)?\s*review|review\s*of\s*(bowel|meds)|provider\s*review/i]
+];
+const DIET_RULES=[["diet_npo",/\bnpo\b/i],["diet_ccho",/ccho|carb(ohydrate)?[\s-]*(controlled|consistent)|consistent\s*carb/i],["diet_nas",/\bnas\b|no\s*added\s*salt(?!\s*packet)/i],["diet_heartHealthy",/heart[\s-]*healthy|cardiac/i],
+ ["diet_renalNonDial",/renal[^\n]*non[\s-]*dial|\bckd\b/i],["diet_renal",/renal(?![^\n]*non[\s-]*dial)|dialysis|\bhd\b/i],["diet_veg",/vegetarian/i],["diet_regular",/\bdiet\s*(to|:|-|=)?\s*regular\b|\bregular\s*diet\b|^\s*(\+\+|\+)?\s*(change\s*(diet\s*)?to\s*)?regular\s*(,|\/|$)/i],
+ ["tex_mechChopped",/chopped|\bmc\b/i],["tex_mechGround",/ground|\bmg\s*texture|mech(anical)?\s*soft/i],["tex_pureed",/puree/i],["tex_regular",/regular\s*texture|texture\s*(to|:|-|=)?\s*regular\b/i],
+ ["liq_thin",/thin\s*liq/i],["liq_nectar",/nectar|mildly\s*thick/i],["liq_honey",/honey|moderately\s*thick/i],["liq_pudding",/pudding\s*thick|extremely\s*thick/i]];
+const PLAN_LABEL={};[...INT,...NOUR,...VIT,...LABS].forEach(([n,l])=>PLAN_LABEL[n]=l);DIET.forEach(([n,l])=>PLAN_LABEL[n]="Diet: "+l);TEX.forEach(([n,l])=>PLAN_LABEL[n]="Texture: "+l);LIQ.forEach(([n,l])=>PLAN_LABEL[n]="Liquids: "+l);
+let planResult=null;
+function cleanDose(line,re){let t=line.replace(/\([^)]*\)/g," ").replace(/^\s*(\+\+|\+|rec\b|-|•)\s*/i,"").replace(re," ");t=t.replace(/\b(hn|clear|gelato|critical\s*care|cc|sf|sugar[\s-]*free|2\.0|liquid\s*protein|supplement(ation)?)\b/ig," ").replace(/\s{2,}/g," ").replace(/^[\s,:;\-–]+|[\s,:;\-–]+$/g,"");return t}
+function parsePlan(txt){
+  const f=facById($("#facSel").value);const out=[];
+  txt.split(/\r?\n/).map(l=>l.trim()).filter(Boolean).forEach(line=>{
+    const raw=line;line=line.replace(/^[-•*]\s*/,"");const m=line.replace(/\([^)]*\)/g," ");
+    if(/^plan:?$/i.test(line))return;
+    if(/^(monitor|will\s*monitor|rd\s*to|follow|cont(inue)?\s*to\s*monitor)/i.test(line)){out.push({line:raw,skip:"monitoring – not added"});return}
+    const hits=[];let dose="";
+    const isCont=/^\s*(\+\+|\+)?\s*cont(inue)?\b/i.test(m);
+    // diet
+    const dietHits=DIET_RULES.filter(([n,re])=>re.test(m)).map(([n])=>n);
+    const looksDiet=/diet|texture|liquid|\bnpo\b|puree|chopped|ground/i.test(m);
+    if(looksDiet&&dietHits.length&&!/supplement|snack|packet/i.test(m)){
+      if(isCont){out.push({line:raw,skip:"continue current diet – no change"});return}
+      out.push({line:raw,hits:dietHits.map(n=>({n}))});return;
+    }
+    const ENT_RE=/flush|bolus|free\s*water|\bfw\b|ml\s*\/\s*h(r|our)?|tube\s*feed|\btf\b|enteral|jevity|osmolite|glucerna|isosource|peptamen|vital\b|nutren|fibersource|kate\s*farms|compleat|replete|promote|diabetisource|pivot|impact/i;
+    const SUP_FIRST=PLAN_RULES.slice(0,13).some(([n,re])=>re.test(m))&&!/ml\s*\/\s*h|flush|bolus\s*feed/i.test(m);
+    if(!SUP_FIRST&&(ENT_RE.test(m)||(/via\s*(peg|g[\s-]*tube|gt|j[\s-]*tube|ng|tube)/i.test(m)&&!PLAN_RULES.some(([n,re])=>re.test(m))))){
+      if(isCont){out.push({line:raw,skip:"continue current enteral – no change"});return}
+      out.push({line:raw,hits:[{n:"ent",text:line.replace(/^(\+\+|\+)\s*/,"")}]});return;
+    }
+    for(const [n0,re] of PLAN_RULES){
+      if(!re.test(m))continue;
+      let n=n0;
+      if(n0==="int_MP"){n=(f&&(f.sup||[]).includes("int_twoCalHN")&&!(f.sup||[]).includes("int_medPass"))?"int_twoCalHN":"int_medPass";}
+      if(n.startsWith("int_")&&hits.some(h=>h.n.startsWith("int_")))continue;
+      if(n==="vit_vitD"&&hits.some(h=>h.n==="vit_calVitD"))continue;
+      const h={n};if(n.startsWith("int_")){h.dose=cleanDose(line,re)}
+      hits.push(h);
+    }
+    if(isCont&&hits.length&&hits.every(h=>h.n.startsWith("int_")||h.n.startsWith("nour_")||h.n.startsWith("vit_"))){out.push({line:raw,hits,cont:true});return}
+    if(hits.length)out.push({line:raw,hits});else out.push({line:raw,notes:true});
+  });
+  return out;
+}
+function renderPlan(){
+  const f=facById($("#facSel").value);
+  if(!planResult||!planResult.length){$("#planPreview").innerHTML=`<p class="hint">No lines found.</p>`;return}
+  const notOnList=n=>{const k=n.startsWith("int_")?"sup":n.startsWith("nour_")?"nour":null;return k&&f&&(f[k]||[]).length&&!(f[k]||[]).includes(n)};
+  $("#planPreview").innerHTML=`<table style="margin-top:8px;font-size:13px"><thead><tr><th style="position:static">Your PLAN line</th><th style="position:static">Will fill in</th></tr></thead><tbody>${planResult.map(r=>`<tr><td>${esc(r.line)}</td><td>${r.skip?`<span class="hint">${esc(r.skip)}</span>`:r.notes?`<span style="color:#8a5a00">→ RD Notes only</span>`:r.hits.map(h=>h.n==="ent"?`✓ <b>Enteral / TF</b> <span style="color:var(--purple)">${esc(h.text)}</span>`:`✓ <b>${esc(PLAN_LABEL[h.n]||h.n)}</b>${h.dose?` <span style="color:var(--purple)">${esc(h.dose)}</span>`:""}${notOnList(h.n)?` <span style="color:#b91c1c;font-size:11px">(not on ${esc(f.name)}'s list)</span>`:""}`).join("<br>")+(r.cont?` <span class="hint">(continue)</span>`:"")}</td></tr>`).join("")}</tbody></table>
+  <p class="hint" style="margin:6px 0 0">Your full PLAN will also be copied into RD Notes.</p>
+  <div class="row" style="gap:8px;margin-top:8px"><button type="button" class="btn" id="planApply">Apply to form</button><button type="button" class="btn ghost" id="planCancel">Cancel</button></div>`;
+}
+$("#planRead").onclick=()=>{const t=$("#planText").value;if(!t.trim())return toast("Paste your PLAN lines first");planResult=parsePlan(t);renderPlan()};
+$("#planClear").onclick=()=>{$("#planText").value="";planResult=null;$("#planPreview").innerHTML=""};
+$("#planPreview").addEventListener("click",e=>{
+  if(e.target.id==="planCancel"){planResult=null;$("#planPreview").innerHTML="";return}
+  if(e.target.id!=="planApply"||!planResult)return;
+  const set=(n,v)=>{const el=form.querySelector(`[name="${n}"]`);if(!el)return;if(el.type==="checkbox")el.checked=v;else el.value=v};
+  const notes=[];let n=0;
+  planResult.forEach(r=>{
+    if(r.notes){notes.push(r.line);return}
+    (r.hits||[]).forEach(h=>{if(h.n==="ent"){set("ent_update",true);const cur=form.ent_lines.value.trim();if(!cur.split(/\n/).map(x=>x.trim().toLowerCase()).includes(h.text.toLowerCase()))form.ent_lines.value=(cur?cur+"\n":"")+h.text;n++;return}const sec=h.n.split("_")[0];set(sec+"_update",true);set(h.n,true);if(h.dose)set(h.n+"Dose",h.dose);n++});
+  });
+  const planLines=$("#planText").value.split(/\r?\n/).map(x=>x.trim()).filter(x=>x&&!/^plan:?$/i.test(x));
+  {const cur=form.notes.value.trim();const have=cur.split(/\n/).map(x=>x.trim().toLowerCase());const add=planLines.filter(x=>!have.includes(x.toLowerCase()));if(add.length)form.notes.value=(cur?cur+"\n":"")+add.join("\n");}
+  refreshChecks();refreshRestr();refreshFacItems();renderFormTodo();
+  planResult=null;$("#planPreview").innerHTML="";$("#planBox").open=false;
+  toast("Filled in "+n+" item"+(n===1?"":"s")+" · PLAN copied to RD Notes – please review");
+});
+
+/* ---------- orders check ---------- */
+let chkState=null;
+function showChecklist({title,groups,go,onGo}){
+  if(!groups.some(g=>g.tasks.some(t=>!t.d))){onGo();return}
+  chkState={groups,onGo};
+  $("#cTitle").textContent=title;$("#cGo").textContent=go;
+  renderChk();$("#chk").classList.add("show");
+}
+function renderChk(){
+  const {groups}=chkState;let open=0;
+  $("#cBody").innerHTML=groups.map((g,gi)=>`<div style="border:1px solid #eee;border-radius:8px;margin:8px">${g.label?`<div style="padding:7px 10px;font-weight:700;background:#f8fafc;border-bottom:1px solid #eee">${esc(g.label)}</div>`:""}`+
+    BUCKETS.map(([b,h])=>{const L=g.tasks.filter(t=>t.b===b);if(!L.length)return"";return `<div class="bk b-${b}"><h4>${h}</h4>${L.map(t=>{if(!t.d)open++;return `<label class="tk${t.d?" done":""}"><input type="checkbox" data-g="${gi}" data-k="${t.k}" ${t.d?"checked":""}><span>${esc(t.t)}</span></label>`}).join("")}</div>`}).join("")+`</div>`).join("");
+  $("#cNote").textContent=open?open+" still open – tick what's done, or continue anyway (they'll stay on your To-Do).":"All orders done ✓";
+}
+$("#cBody").addEventListener("change",e=>{
+  const t=e.target;if(t.dataset.k==null)return;const g=chkState.groups[+t.dataset.g];const task=g.tasks.find(x=>x.k===t.dataset.k);task.d=t.checked;
+  if(g.rid)setDone(g.rid,task.k,task.d);else{curDone={...curDone,[task.k]:task.d};renderFormTodo();}
+  renderChk();
+});
+$("#cBack").onclick=()=>{$("#chk").classList.remove("show");chkState=null};
+$("#cGo").onclick=()=>{const f=chkState&&chkState.onGo;$("#chk").classList.remove("show");chkState=null;if(f)f()};
+function sendWithCheck(){
+  const o=readForm();
+  if(!o.facilityId)return toast("Pick a facility first");
+  if(!o.name)return toast("Add the resident's name");
+  const tasks=tasksFor(o).filter(t=>t.b!=="nur").map(t=>({...t,d:!!curDone[t.k]}));
+  showChecklist({title:"Before you send – did you enter these?",groups:tasks.length?[{rid:null,label:"",tasks}]:[],go:"Continue to Send",onGo:()=>saveRecord("send")});
+}
+function lastFormFor(o){
+  const mrn=(o.pccId||"").trim().toLowerCase(),nm=(o.name||"").trim().toLowerCase();if(!o.facilityId||(!mrn&&nm.length<3))return null;
+  return records.filter(r=>r.id!==editingId&&r.facilityId===o.facilityId&&(mrn?(r.pccId||"").trim().toLowerCase()===mrn:(r.name||"").trim().toLowerCase()===nm))
+    .sort((a,b)=>(b.createdAt||"").localeCompare(a.createdAt||""))[0]||null;
+}
+function refreshCopyLast(){const o=readForm();const r=lastFormFor(o);$("#copyLastBox").style.display=r?"":"none";if(r)$("#copyLastBtn").textContent="Copy last form ("+(r.date||"")+")";$("#copyLastBtn").dataset.rid=r?r.id:""}
+$("#copyLastBtn").onclick=()=>{
+  const r=records.find(x=>x.id===$("#copyLastBtn").dataset.rid);if(!r)return;
+  const cur=readForm(),keep=savedSnap;const c={};
+  Object.keys(r).forEach(k=>{if(/^(diet|tex|liq|nour|int|ent|vit)_/.test(k)||k==="allergies"||k==="nkfa"||k==="room")c[k]=r[k]});
+  fillForm({...cur,...c,done:curDone});savedSnap=keep;toast("Copied from "+(r.date||"last form")+" – review and update");
+};
+function clearForm(){
+  const b=$("#clearBtn");
+  if(isDirty()&&!armed(b,"Click again to clear","Clear"))return;
+  resetForm();toast("Form cleared – start over");
+}
+function newForm(){
+  const b=$("#newBtn");
+  if(isDirty()){
+    if($("#v-form").hidden)show("form");
+    if(!armed(b,"Unsaved changes – click again","New Form")){toast("You have unsaved changes – save first, or click New Form again to discard");return}
+  }
+  resetForm();show("form");toast("Ready for the next resident");
+}
+async function deleteRecord(id){
+  const r=records.find(x=>x.id===id);if(!r)return;
+  const b=document.querySelector(`[data-del="${id}"]`);
+  if(b&&b.dataset.armed!=="1"){b.dataset.armed="1";b.textContent="Confirm";setTimeout(()=>{if(b.isConnected){b.dataset.armed="";b.textContent="Delete"}},3000);return}
+  if(db){try{await db.doc("forms/"+id).delete()}catch(e){return toast("Couldn't delete")}}
+  else{records=records.filter(x=>x.id!==id);lsSet(LS_REC,records);renderTracker()}
+  if(editingId===id)editingId=null;toast("Deleted");
+}
+async function patchRecord(id,patch){
+  const r=records.find(x=>x.id===id);if(!r)return;
+  Object.assign(r,patch,{updatedAt:new Date().toISOString()});
+  if(db){try{await db.doc("forms/"+id).update(patch)}catch(e){toast("Couldn't update")}}
+  else lsSet(LS_REC,records);
+  renderTracker();
+  if(editingId===id)fillForm(r);
+}
+function updEditInfo(){const r=editingId&&records.find(x=>x.id===editingId);$("#editInfo").textContent=r?"Editing saved form · last updated "+new Date(r.updatedAt).toLocaleString():"New form (not saved yet)";$("#saveBtn").textContent="Save (Send Later)"}
+$("#saveBtn").onclick=()=>saveRecord("later");$("#newBtn").onclick=newForm;
+
+/* ---------- tracker ---------- */
+function pill(txt,map){const c=map[txt]||["#f3f4f6","#374151"];return `<span class="pill" style="background:${c[0]};color:${c[1]}">${esc(txt)}</span>`}
+function isOpen(r){return st(r)!=="Sent"}
+function renderCards(){
+  const used=facilities.filter(f=>f.name||records.some(r=>r.facilityId===f.id));
+  const card=(id,name,rs)=>{const open=rs.filter(isOpen).length,done=rs.length-open;
+    return `<div class="card${filterFac===id?" on":""}" data-fac="${id}"><div class="n">${esc(name)}</div>
+    <div class="k">Open tasks <b class="${rs.reduce((n,r)=>n+openTasks(r).length,0)?"warn":""}">${rs.reduce((n,r)=>n+openTasks(r).length,0)}</b></div><div class="k">Send later <b class="${open?"warn":""}">${open}</b></div><div class="k">Sent <b>${done}</b></div><div class="k">Total <b>${rs.length}</b></div></div>`};
+  $("#facCards").innerHTML=card("","All facilities",records)+used.map(f=>card(f.id,f.name||"(unnamed)",records.filter(r=>r.facilityId===f.id))).join("");
+}
+function renderTracker(){
+  $("#recCount").textContent=records.length;
+  renderCards();renderTodo();
+  const rows=sortRows(trackerRows());
+  document.querySelectorAll("#tHead th[data-sort]").forEach(th=>{th.textContent=th.textContent.replace(/ [▲▼↕]$/,"")+(th.dataset.sort===sortBy.k?(sortBy.dir>0?" ▲":" ▼"):" ↕")});
+  $("#tEmpty").style.display=rows.length?"none":"block";
+  $("#tEmpty").textContent=records.length?"No forms match these filters.":"No saved forms yet. Fill out the form and click Save.";
+  $("#tBody").innerHTML=rows.map(r=>{
+    const tr=picked(r,TRIGGERS.filter(t=>t[0]!=="trg_other"));if(r.trg_other||r.trg_otherText)tr.push(r.trg_otherText||"Other");
+    return `<tr><td>${esc(r.date)}</td>
+    <td>${esc(facName(r.facilityId))}</td><td><b>${esc(r.name)}</b>${r.pccId?"<br>MRN "+esc(r.pccId):""}${r.room?"<br>Rm "+esc(r.room):""}</td><td>${esc(tr.join(", "))}</td>
+    <td style="max-width:300px">${esc(recsShort(r))}${r.notes?`<div class="hint">${esc(r.notes.slice(0,140))}${r.notes.length>140?"…":""}</div>`:""}</td>
+    <td>${taskPill(r)}</td>
+    <td>${pill(st(r),STATUS_C)}${r.sentAt&&st(r)==="Sent"?`<div class="hint">${new Date(r.sentAt).toLocaleDateString()}</div>`:""}<select data-patch="status" data-id="${r.id}" style="margin-top:4px">${STATUS.map(s=>`<option${s===st(r)?" selected":""}>${s}</option>`).join("")}</select></td>
+    <td><button class="btn ghost sm" data-open="${r.id}">Open</button> <button class="btn danger sm" data-del="${r.id}">Delete</button></td></tr>`}).join("");
+}
+$("#facCards").onclick=e=>{const c=e.target.closest("[data-fac]");if(c){filterFac=c.dataset.fac;renderTracker()}};
+["#search","#fStatus","#fOpen"].forEach(s=>$(s).addEventListener("input",renderTracker));
+$("#tBody").addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o)return loadRecord(o.dataset.open);const d=e.target.closest("[data-del]");if(d)deleteRecord(d.dataset.del)});
+$("#tBody").addEventListener("change",e=>{const t=e.target;if(!t.dataset.patch)return;const p={[t.dataset.patch]:t.value};if(t.dataset.patch==="status"&&t.value==="Sent"){p.sentAt=new Date().toISOString();const r=records.find(x=>x.id===t.dataset.id);if(r)p.done=nurDone(r,r.done);}patchRecord(t.dataset.id,p)});
+let sortBy={k:"",dir:-1};
+function reasonTxt(r){return picked(r,TRIGGERS.filter(t=>t[0]!=="trg_other")).concat(r.trg_otherText?[r.trg_otherText]:[]).join(", ")}
+function sortRows(rows){
+  if(!sortBy.k)return rows;
+  const key={date:r=>recDay(r)+(r.createdAt||""),fac:r=>facName(r.facilityId).toLowerCase(),name:r=>(r.name||"").toLowerCase(),reason:r=>reasonTxt(r).toLowerCase(),tasks:r=>openTasks(r).length,status:r=>st(r)}[sortBy.k];
+  return rows.slice().sort((a,b)=>{const x=key(a),y=key(b);return (x<y?-1:x>y?1:0)*sortBy.dir||(b.updatedAt||"").localeCompare(a.updatedAt||"")});
+}
+document.getElementById("tHead").addEventListener("click",e=>{const th=e.target.closest("th[data-sort]");if(!th)return;const k=th.dataset.sort;
+  if(sortBy.k===k){if(sortBy.dir===1)sortBy.dir=-1;else sortBy={k:"",dir:-1}}else sortBy={k,dir:1};renderTracker()});
+function trackerRows(){
+  const q=$("#search").value.trim().toLowerCase(),fs=$("#fStatus").value,fo=$("#fOpen").checked,fF=$("#fFrom").value,fT=$("#fTo").value;
+  return records.filter(r=>{const d=recDay(r);return (!fF||(d&&d>=fF))&&(!fT||(d&&d<=fT))}).filter(r=>(!filterFac||r.facilityId===filterFac)&&(!fs||st(r)===fs)&&(!fo||isOpen(r))&&(!q||[r.name,r.room,r.notes,r.pccId].join(" ").toLowerCase().includes(q)))
+    .sort((a,b)=>(b.updatedAt||"").localeCompare(a.updatedAt||""));
+}
+function recDay(r){const m=String(r.date||"").match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);if(m)return m[3]+"-"+m[1].padStart(2,"0")+"-"+m[2].padStart(2,"0");return r.createdAt?r.createdAt.slice(0,10):""}
+function ymd(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function setWeek(off){const d=new Date();d.setHours(0,0,0,0);const mon=new Date(d);mon.setDate(d.getDate()-((d.getDay()+6)%7)+7*off);const sun=new Date(mon);sun.setDate(mon.getDate()+6);$("#fFrom").value=ymd(mon);$("#fTo").value=ymd(sun);renderTracker()}
+function autoNotes(r){
+  const L=[];const dt=["diet","tex","liq"].filter(k=>r[k+"_update"]).map(k=>dietTxt(r,k)).filter(Boolean).join(" / ");
+  if(dt)L.push("+ Diet: "+dt);
+  tasksFor(r).forEach(t=>{if(t.k==="pcc_diet")return;if(t.b==="nur")L.push(t.t);else L.push("+ "+t.t.replace(/^(\+\+|\+)\s*/,""))});
+  return L.join("\n");
+}
+function notesFor(r){return String(r.notes||"").trim()||autoNotes(r)}
+function logRow(r){return [facName(r.facilityId),r.date,(r.name||"").trim(),r.pccId,r.room,reasonTxt(r),notesFor(r),r.dietitianName,st(r),r.sentAt?new Date(r.sentAt).toLocaleDateString("en-US"):""]}
+function buildCsv(rows){
+  const H=["Facility","Form Date","Resident","MRN","Room","Reason","RD Notes","Covering RD","Status","Sent Date"];
+  const c=v=>{let t=String(v==null?"":v);if(/^[=+\-@]/.test(t))t="\t"+t;return '"'+t.replace(/"/g,'""')+'"'};
+  return "\ufeff"+[H.map(c).join(",")].concat(rows.map(r=>logRow(r).map(c).join(","))).join("\r\n");
+}
+function csvName(){const f=filterFac&&facById(filterFac);const n=f&&f.name?f.name.replace(/^the\s+/i,"").replace(/\W+/g,"_").replace(/^_|_$/g,""):"All_Facilities";return n+"_RD_Comm.csv"}
+$("#copyLog").onclick=async()=>{
+  const rows=trackerRows().slice().sort((a,b)=>recDay(a).localeCompare(recDay(b)));if(!rows.length)return toast("No forms match these filters");
+  const tsv=rows.map(r=>logRow(r).map(v=>{const t=String(v==null?"":v).replace(/[\t\r\n]+/g," / ");return /^[=+\-@]/.test(t)?"'"+t:t}).join("\t")).join("\r\n");
+  try{await navigator.clipboard.writeText(tsv);toast("Copied "+rows.length+" row"+(rows.length>1?"s":"")+" – paste into column A of the RD COMMUNICATIONS tab")}
+  catch(e){openMail({title:"Copy for Productivity Log",text:tsv,to:"",cc:"",subject:"",note:"Select all of the text above, copy it, then paste into column A of the RD COMMUNICATIONS tab."})}
+};
+$("#thisWeek").onclick=()=>setWeek(0);$("#lastWeek").onclick=()=>setWeek(-1);$("#allDates").onclick=()=>{$("#fFrom").value="";$("#fTo").value="";renderTracker()};
+["#fFrom","#fTo"].forEach(x=>$(x).addEventListener("change",renderTracker));
+$("#csvBtn").onclick=()=>{const rows=trackerRows();if(!rows.length)return toast("No forms to export with these filters");saveFile(csvName(),buildCsv(rows),"CSV")};
+$("#csvMail").onclick=()=>{
+  const rows=trackerRows();if(!rows.length)return toast("No forms to send with these filters");
+  const groups=rows.map(r=>({rid:r.id,label:(r.name||"")+(r.room?" · Rm "+r.room:"")+" · "+facName(r.facilityId),tasks:tasksFor(r).filter(t=>t.b!=="nur").map(t=>({...t,d:!!(r.done||{})[t.k]}))})).filter(g=>g.tasks.some(t=>!t.d));
+  showChecklist({title:"Before you send – open orders for this list",groups,go:"Continue to CSV & email",onGo:emailCsvNow});
+};
+const emailCsvNow=async()=>{
+  const rows=trackerRows();if(!rows.length)return toast("No forms to send with these filters");
+  const fn=csvName();
+  await saveFile(fn,buildCsv(rows),"CSV");
+  for(const r of rows)await markNurSent(r);renderTracker();renderTodo();
+  const f=filterFac&&facById(filterFac);
+  const strip=t=>t.replace(/^(\+\+|\+)\s*/,"");
+  const L=["RD Communication Log – "+(f&&f.name?f.name:"All facilities")+" – "+today(),rows.length+" resident"+(rows.length>1?"s":"")+" · full details in the attached CSV ("+fn+")",""];
+  L.push("————————————————————");
+  const sorted=rows.slice().sort((a,b)=>recDay(a).localeCompare(recDay(b))||(a.name||"").localeCompare(b.name||""));
+  sorted.forEach((r,i)=>{if(i)L.push("————————————————————");L.push(...residentBlock(r,(i+1)+".  ",!f));L.push("")});
+  L.push("————————————————————");
+  const H=["Facility","Form Date","Resident","MRN","Room","Reason","RD Notes","Covering RD","Status","Sent Date"];
+  const td='style="border:1px solid #9a9a9a;padding:4px 6px;vertical-align:top;font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt"';
+  const th='style="border:1px solid #9a9a9a;padding:4px 6px;text-align:left;background:#f2f2f2;color:#000000;position:static;font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt;font-weight:bold"';
+  const cell=(v,i)=>{const t=String(v==null?"":v);if(i!==6)return esc(t).replace(/^\s+|\s+$/g,"");return t.split(/\n/).map(x=>/^\s*\**\s*REC\b/i.test(x)?`<span style="background-color:#ffff00;mso-highlight:yellow">${esc(x)}</span>`:esc(x)).join("<br>")};
+  const hr=new Date().getHours(),greet=hr<12?"Good Morning,":"Good Afternoon,";
+  const intro=`<p style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt;margin:0 0 10px">${greet}<br><br>Please see attached productivity report for work completed on assigned units at ${esc(f&&f.name?f.name:"my facilities")}.<br><br>Recommendations/Findings:</p>`;
+  const tbl=`<table style="border-collapse:collapse;border:1px solid #9a9a9a"><thead><tr>${H.map(h=>`<th ${th}>${h}</th>`).join("")}</tr></thead><tbody>${sorted.map(r=>`<tr>${logRow(r).map((v,i)=>`<td ${i===6?td.replace('style="','style="min-width:300px;'):td}>${cell(v,i)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  openMail({title:"Email CSV log",html:intro+tbl,body:"",text:L.join("\n"),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:fillSubj(settings.subjLog||DEF_SET.subjLog,f,""),mark:rows.some(isOpen)?{label:"Mark "+rows.filter(isOpen).length+" as Sent",fn:async()=>{const now=new Date().toISOString();for(const r of rows.filter(isOpen))await patchRecord(r.id,{status:"Sent",sentAt:now});toast("Marked as Sent");$("#modal").classList.remove("show")}}:null,note:"Attach the CSV that just downloaded ("+fn+") before sending."});
+};
+
+/* ---------- to-do ---------- */
+function renderTodo(){
+  const all=records.flatMap(r=>tasksFor(r).map(t=>({...t,r,d:!!(r.done||{})[t.k]})));
+  const openAll=all.filter(x=>!x.d&&x.b!=="nur"),late=openAll.filter(x=>ageDays(x.r)>=2);
+  $("#todoCount").textContent=all.filter(x=>!x.d).length;
+  const nb=document.querySelector('.nav[data-view="todo"]');nb.style.background=late.length?"#b91c1c":"";nb.style.color=late.length?"#fff":"";nb.title=late.length?late.length+" order(s) open 2+ days":"";
+  const fb=$("#todoBanner");if(fb){fb.style.display=openAll.length?"":"none";fb.innerHTML=openAll.length?`<b>${openAll.length}</b> open PCC / MealTracker order${openAll.length>1?"s":""}${late.length?` · <b style="color:#b91c1c">${late.length} open 2+ days</b>`:""} — <a href="#" id="todoBannerGo">open To-Do</a>`:""}
+  const used=facilities.filter(f=>f.name||records.some(r=>r.facilityId===f.id));
+  const card=(id,name)=>{const L=all.filter(x=>!id||x.r.facilityId===id),o=L.filter(x=>!x.d);const n=b=>o.filter(x=>x.b===b).length;
+    return `<div class="card${filterFac===id?" on":""}" data-fac="${id}"><div class="n">${esc(name)}</div><div class="k">PCC orders <b class="${n("pcc")?"warn":""}">${n("pcc")}</b></div><div class="k">MealTracker <b class="${n("mt")?"warn":""}">${n("mt")}</b></div><div class="k">Ask nursing <b class="${n("nur")?"warn":""}">${n("nur")}</b></div></div>`};
+  $("#todoCards").innerHTML=card("","All facilities")+used.map(f=>card(f.id,f.name||"(unnamed)")).join("");
+  const showDone=$("#tdShowDone").checked;
+  $("#todoCols").innerHTML=BUCKETS.map(([b,h,sub])=>{
+    const L=all.filter(x=>x.b===b&&(!filterFac||x.r.facilityId===filterFac)&&(showDone||!x.d));
+    const byRes={};L.forEach(x=>{(byRes[x.r.id]=byRes[x.r.id]||{r:x.r,ts:[]}).ts.push(x)});
+    const groups=Object.values(byRes).sort((a,b2)=>(b2.r.updatedAt||"").localeCompare(a.r.updatedAt||""));
+    return `<div class="tdcol b-${b}"><h3>${h} <span class="sub2">· ${sub}</span></h3>${groups.length?groups.map(g=>`<div class="tdres"><div class="who">${esc(g.r.name||"")} <small>${g.r.room?"Rm "+esc(g.r.room)+" · ":""}${esc(facName(g.r.facilityId))} · ${esc(g.r.date||"")}</small> <button class="btn ghost sm" data-open="${g.r.id}" style="float:right;padding:1px 7px">Open</button></div>${g.ts.map(x=>`<label class="tk${x.d?" done":""}"><input type="checkbox" data-rid="${x.r.id}" data-task="${x.k}" ${x.d?"checked":""}><span>${esc(x.t)}${!x.d&&b!=="nur"?(()=>{const a=ageDays(x.r);return a>=1?` <small style="color:${a>=2?"#b91c1c":"#8a5a00"};font-weight:700">${a}d</small>`:""})():""}</span></label>`).join("")}</div>`).join(""):`<div class="tdempty">Nothing to do here${filterFac?" for this facility":""}. 🎉</div>`}</div>`}).join("");
+}
+$("#todoCards").onclick=e=>{const c=e.target.closest("[data-fac]");if(c){filterFac=c.dataset.fac;renderTodo()}};
+$("#tdShowDone").addEventListener("change",renderTodo);
+$("#todoCols").addEventListener("change",e=>{const t=e.target;if(t.dataset.rid)setDone(t.dataset.rid,t.dataset.task,t.checked)});
+$("#todoCols").addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o){e.preventDefault();loadRecord(o.dataset.open)}});
+document.addEventListener("click",e=>{if(e.target.id==="todoBannerGo"){e.preventDefault();show("todo")}});
+$("#tdCsvMail").onclick=()=>$("#csvMail").click();
+
+/* ---------- facility setup ---------- */
+function renderSettings(){$("#setName").value=settings.name||"";$("#setSubj").value=settings.subj;$("#setSubjLog").value=settings.subjLog}
+$("#setSave").onclick=()=>{settings={name:$("#setName").value.trim(),subj:$("#setSubj").value.trim()||DEF_SET.subj,subjLog:$("#setSubjLog").value.trim()||DEF_SET.subjLog};lsSet(LS_SET,settings);if(settings.name)lsSet("rdComm_me",settings.name);if(!form.dietitianName.value)form.dietitianName.value=settings.name;toast("Settings saved")};
+$("#setReset").onclick=e=>{e.preventDefault();$("#setSubj").value=DEF_SET.subj;$("#setSubjLog").value=DEF_SET.subjLog;toast("Defaults filled in – click Save settings")};
+function renderSetup(){renderSettings();
+  const ro=db&&!canEdit;
+  $("#setupHint").textContent=ro?"Only the form's owner or editors can change facility setup.":db?"Saved for everyone who uses this form.":"Saved in this browser on this computer.";
+  $("#facEdit").innerHTML=facilities.map((f,i)=>`<div class="fac" data-i="${i}"><h3>Facility ${i+1}</h3>
+    <div class="row"><div class="fld"><label>Name:</label><input type="text" data-k="name" value="${esc(f.name)}" ${ro?"disabled":""}></div><div class="fld" style="max-width:300px"><label>Email subject name:</label><input type="text" data-k="shortName" value="${esc(f.shortName||"")}" placeholder="${esc(facShort({name:f.name}))}" ${ro?"disabled":""}></div></div>
+    <div class="row"><div class="fld"><label>Facility CNM:</label><input type="text" data-k="rd" value="${esc(f.rd)}" ${ro?"disabled":""}></div><div class="fld"><label>CNM email:</label><input type="text" data-k="rdEmail" value="${esc(f.rdEmail)}" ${ro?"disabled":""}></div></div>
+    <div class="row"><div class="fld"><label>DON:</label><input type="text" data-k="don" value="${esc(f.don)}" ${ro?"disabled":""}></div><div class="fld"><label>CDM:</label><input type="text" data-k="cdm" value="${esc(f.cdm)}" ${ro?"disabled":""}></div><div class="fld"><label>CC emails:</label><input type="text" data-k="cc" value="${esc(f.cc)}" ${ro?"disabled":""}></div></div>
+    <div class="row"><div class="fld"><label>Notes:</label><input type="text" data-k="notes" value="${esc(f.notes)}" placeholder="e.g., standard supplement, fortified foods available?" ${ro?"disabled":""}></div></div>
+    ${[["sup","Supplements carried",INT],["nour","Nourishments carried",NOUR]].map(([k,h,L])=>`<div style="margin-top:6px"><span class="lbl">${h}</span> <span class="hint">leave all unchecked to show everything</span><div class="grid g4" style="margin-top:3px">${L.map(([n,l])=>`<label class="mini"><input type="checkbox" data-list="${k}" value="${n}" ${(f[k]||[]).includes(n)?"checked":""} ${ro?"disabled":""}> ${esc(l)}</label>`).join("")}</div></div>`).join("")}</div>`).join("");
+  $("#facSave").style.display=ro?"none":"";
+}
+$("#facSave").onclick=async()=>{
+  document.querySelectorAll("#facEdit .fac").forEach(el=>{const f=facilities[+el.dataset.i];el.querySelectorAll("[data-k]").forEach(inp=>f[inp.dataset.k]=inp.value.trim());["sup","nour"].forEach(k=>f[k]=[...el.querySelectorAll(`[data-list="${k}"]:checked`)].map(x=>x.value))});
+  if(db){try{await db.doc("config/facilities").set({list:facilities});toast("Facilities saved for everyone")}catch(e){toast(e&&e.code==="invalid_argument"?"Only the owner or editors can change facilities":"Couldn't save facilities");return}}
+  else{lsSet(LS_FAC,facilities);toast("Facilities saved")}
+  renderFacSelect();refreshFac();renderTracker();
+};
+
+function backupText(){return JSON.stringify({facilities,records,settings})}
+$("#bkCopy").onclick=async()=>{try{await navigator.clipboard.writeText(backupText());toast("Backup copied ("+records.length+" forms) – open the live form → Facilities → Paste backup text")}catch(e){openMail({title:"Backup text",text:backupText(),to:"",cc:"",subject:"",note:"Select all of this text and copy it."})}};
+$("#bkPaste").onclick=()=>{$("#pasteBk").value="";$("#pasteModal").classList.add("show")};
+async function importBackup(d){
+  if(Array.isArray(d))d={records:d};
+  if(d.settings&&typeof d.settings==="object"){settings={...DEF_SET,...d.settings};lsSet(LS_SET,settings)}
+  if(Array.isArray(d.facilities)&&d.facilities.some(f=>f.name)&&!(db&&!canEdit)){facilities=mergeFac(d.facilities);if(db){try{await db.doc("config/facilities").set({list:facilities})}catch(x){}}lsSet(LS_FAC,facilities)}
+  let n=0;if(Array.isArray(d.records)){for(const r of d.records){if(!r||!r.id)continue;if(db){try{await db.doc("forms/"+r.id).set(r);n++}catch(x){}}else{const i=records.findIndex(x=>x.id===r.id);if(i>=0)records[i]=r;else records.push(r);n++}}if(!db)lsSet(LS_REC,records)}
+  renderFacSelect();refreshFac();renderSetup();renderTracker();return n;
+}
+$("#pasteGo").onclick=async()=>{let d;try{d=JSON.parse($("#pasteBk").value.trim())}catch(x){return toast("That text isn't a backup – copy it again")}const n=await importBackup(d);$("#pasteModal").classList.remove("show");toast("Imported "+n+" form"+(n===1?"":"s"))};
+$("#pasteClose").onclick=()=>$("#pasteModal").classList.remove("show");
+$("#bkOut").onclick=()=>saveFile("RD_Comm_Backup_"+new Date().toISOString().slice(0,10)+".json",JSON.stringify({facilities,records,settings},null,1),"Backup");
+$("#bkIn").onchange=async e=>{
+  const f=e.target.files[0];e.target.value="";if(!f)return;
+  let d;try{d=JSON.parse(await f.text())}catch(x){return toast("That file isn't a backup")}
+  if(Array.isArray(d.facilities)){facilities=mergeFac(d.facilities);if(db&&canEdit){try{await db.doc("config/facilities").set({list:facilities})}catch(x){}}lsSet(LS_FAC,facilities)}
+  let n=0;if(Array.isArray(d.records)){for(const r of d.records){if(!r||!r.id)continue;if(db){try{await db.doc("forms/"+r.id).set(r);n++}catch(x){}}else{const i=records.findIndex(x=>x.id===r.id);if(i>=0)records[i]=r;else records.push(r);n++}}if(!db)lsSet(LS_REC,records)}
+  renderFacSelect();refreshFac();renderSetup();renderTracker();toast("Restored facilities"+(n?" and "+n+" forms":""));
+};
+
+/* ---------- views ---------- */
+function show(v){document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);document.querySelectorAll(".nav").forEach(b=>b.classList.toggle("on",b.dataset.view===v));if(v==="tracker")renderTracker();if(v==="todo")renderTodo();if(v==="setup")renderSetup()}
+document.querySelectorAll(".nav").forEach(b=>b.onclick=()=>show(b.dataset.view));
+
+/* ---------- move local forms to shared ---------- */
+let movedOffered=false;
+function offerLocalMove(){
+  if(movedOffered)return;const loc=lsGet(LS_REC);if(!Array.isArray(loc))return;
+  const extra=loc.filter(r=>r&&r.id&&!records.some(x=>x.id===r.id));if(!extra.length)return;movedOffered=true;
+  const b=$("#storeBanner");b.style.display="block";b.style.background="#E1EFFA";b.style.color="#1e3a5f";
+  b.innerHTML=`<b>${extra.length} form${extra.length>1?"s":""}</b> saved only on this computer (from before shared saving). <button class="btn sm" id="moveLocal">Move them to the shared tracker</button>`;
+  $("#moveLocal").onclick=async()=>{const n=await importBackup({records:extra});try{localStorage.setItem(LS_REC+"_moved",JSON.stringify(loc));localStorage.removeItem(LS_REC)}catch(e){}b.style.display="none";toast("Moved "+n+" form"+(n===1?"":"s")+" to the shared tracker")};
+}
+
+/* ---------- init ---------- */
+build();
+const lf=lsGet(LS_FAC);facilities=mergeFac(Array.isArray(lf)?lf:BUILTIN_FAC);
+const lr=lsGet(LS_REC);if(Array.isArray(lr))records=lr.map(r=>({...r,pccId:cleanMrn(r.pccId)}));
+function mergeFac(list){const b=blankFacilities();(list||[]).slice(0,NFAC).forEach((f,i)=>b[i]={...b[i],...f,id:b[i].id});return b}
+renderFacSelect();fillForm(defaults());updEditInfo();renderTracker();
+if(!facilities.some(f=>f.name)){setTimeout(()=>{show("help")},0)}
+
+(async()=>{
+  const banner=$("#storeBanner");
+  let cap=null;try{cap=window.claude&&window.claude.use?await window.claude.use("db"):null}catch(e){cap=null}
+  if(!cap){banner.textContent="Your forms are saved in this browser on this computer only. Use Setup → Download backup every week and keep it on your work OneDrive.";banner.style.display="block";return}
+  db=cap;
+  try{userCap=await window.claude.use("user");canEdit=userCap?!!(await userCap.canEdit()):false;const w=userCap?await userCap.can("data.write"):null;if(w===false)canWrite=false}catch(e){}
+  if(!canWrite){banner.textContent="You have view-only access. Ask the form's owner for Contributor access to save or respond.";banner.style.display="block"}
+  const timer=setTimeout(()=>{banner.textContent="Still connecting to shared records… what you see may be out of date.";banner.style.display="block"},10000);
+  db.doc("config/facilities").onSnapshot(s=>{if(s.exists){facilities=mergeFac((s.data()||{}).list);lsSet(LS_FAC,facilities);renderFacSelect();refreshFac();renderTracker();if(!$("#v-setup").hidden)renderSetup()}},()=>{});
+  db.collection("forms").onSnapshot(s=>{
+    if(!s.metadata.fromCache){clearTimeout(timer);if(canWrite)banner.style.display="none"}
+    records=s.docs.map(d=>{const r={...d.data(),id:d.id};r.pccId=cleanMrn(r.pccId);return r});renderTracker();updEditInfo();
+    if(!s.metadata.fromCache&&canWrite)offerLocalMove();
+  },e=>{clearTimeout(timer);banner.textContent="Couldn't load shared records right now.";banner.style.display="block"});
+})();
+})();
+</script>
+</body>
+</html>
