@@ -149,7 +149,7 @@ html.locked #gate{display:flex}
 #gate .gfoot{text-align:center;font-size:11px;color:var(--muted);font-style:italic;margin:12px 0 0}
 </style>
 <script>
-(function(){var ok=false;try{ok=sessionStorage.getItem("rd_audit_unlocked_v2")==="67dbf83c589cd0a8"}catch(e){}if(!ok)document.documentElement.classList.add("locked")})();
+(function(){var ok=false;try{ok=sessionStorage.getItem("rd_audit_unlocked_v2")==="cb41880ffb158cd3"}catch(e){}if(!ok)document.documentElement.classList.add("locked")})();
 </script>
 </head>
 <body>
@@ -166,7 +166,7 @@ html.locked #gate{display:flex}
 <script>
 (function(){
   "use strict";
-  var SALT="d157a37c7c437aebb29a43cf095973c4",HASH="67dbf83c589cd0a8ade9af14eecdd0660119d23d83bb15ac487039ce26a34af7",KEY="rd_audit_unlocked_v2",ATT="rd_audit_gate_attempts";
+  var SALT="d607ae5769377637c8f6da27a5b44dea",HASH="cb41880ffb158cd396f930078322588d506629434f1be8e9081ad3131ec6d2d2",KEY="rd_audit_unlocked_v2",ATT="rd_audit_gate_attempts";
   var f=document.getElementById("gateForm"),inp=document.getElementById("gateIn"),err=document.getElementById("gateErr"),btn=document.getElementById("gateBtn");
   if(document.documentElement.classList.contains("locked"))setTimeout(function(){inp.focus()},50);
   function readA(){try{var a=JSON.parse(localStorage.getItem(ATT)||"{}");return {count:a.count||0,until:a.until||0}}catch(e){return {count:0,until:0}}}
@@ -196,6 +196,7 @@ html.locked #gate{display:flex}
   <button class="nav" data-view="help">Help</button>
   <button class="btn ghost" id="newBtn">New Form</button>
   <button class="btn" id="saveBtn">Save (Send Later)</button>
+  <a class="btn ghost" href="/" style="text-decoration:none;display:inline-flex;align-items:center">Home</a>
   <button class="btn ghost" type="button" onclick="window.__htsLock&&window.__htsLock()" title="Lock the tool and require the passcode again">Lock</button>
 </div>
 
@@ -385,7 +386,7 @@ html.locked #gate{display:flex}
   <header><span id="mTitle">Message to Facility CNM</span><button class="btn ghost sm" id="mClose">Close</button></header>
   <pre id="mText"></pre>
   <div id="mHtml" style="display:none;overflow:auto;flex:1;padding:12px 16px;background:#fff"></div>
-  <footer><button class="btn" id="mCopy">Copy message</button><a class="btn ghost" id="mMail" href="#" style="text-decoration:none">Open in email</a><button class="btn ghost" id="mMark" style="display:none"></button><span class="hint" id="mTo"></span></footer>
+  <footer><button class="btn" id="mEml" style="display:none">Create Outlook draft</button><button class="btn" id="mCopy">Copy message</button><a class="btn ghost" id="mMail" href="#" style="text-decoration:none">Open in email</a><button class="btn ghost" id="mMark" style="display:none"></button><span class="hint" id="mTo"></span></footer>
 </div></div>
 <div id="printArea"></div>
 <div class="toast" id="toast"></div>
@@ -647,13 +648,13 @@ function recsShort(o){
   a.push(...secItems(o,"int"),...secItems(o,"ent"),...secItems(o,"nour"),...secItems(o,"vit"),...secItems(o,"lab"));return a.join("; ");
 }
 let markFn=null;
-let mailHtml="";
+let mailHtml="",mailMeta={to:"",cc:"",subject:""},lastCsv=null;
 function openMail({title,text,to,cc,subject,note,mark,html,body}){
   markFn=mark&&mark.fn||null;$("#mMark").style.display=markFn?"":"none";if(markFn)$("#mMark").textContent=mark.label;
   mailHtml=html||"";
   $("#mTitle").textContent=title;$("#mText").textContent=text;
   $("#mText").style.display=html?"none":"";document.querySelector("#modal .mbox").style.maxWidth=html?"1150px":"";$("#mHtml").style.display=html?"":"none";$("#mHtml").innerHTML=html||"";
-  $("#mCopy").textContent="Copy message";$("#mCopy").style.display=html?"none":"";$("#mMail").textContent=html?"Open email (table copied – just paste)":"Open in email";
+  $("#mCopy").textContent="Copy message";$("#mCopy").style.display=html?"none":"";$("#mMail").textContent=html?"Or: open email & paste":"Open in email";$("#mEml").style.display=html&&lastCsv?"":"none";mailMeta={to:to||"",cc:cc||"",subject:subject||""};
   $("#mMail").href="mailto:"+encodeURIComponent(to||"")+"?subject="+encodeURIComponent(subject)+(cc?"&cc="+encodeURIComponent(cc):"")+"&body="+encodeURIComponent(body!=null?body:text);
   $("#mTo").textContent=(to?"To: "+to+(cc?"  cc: "+cc:""):"No facility CNM email on file – add it under Facilities, or type it in your email.")+(note?"  · "+note:"");
   $("#modal").classList.add("show");
@@ -669,6 +670,26 @@ function showSummary(){
   openMail({title:"Message to Facility CNM",text:summarize(o),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:subjectFor(f,o.pccId)});
   if(!String(o.pccId||"").trim())toast("No MRN on this form – add it so the subject line is complete");
 }
+function b64utf8(str){const by=new TextEncoder().encode(str);let bin="";for(let i=0;i<by.length;i+=0x8000)bin+=String.fromCharCode.apply(null,by.subarray(i,i+0x8000));return btoa(bin).replace(/.{1,76}/g,"$&\r\n")}
+function hdr(v){return /^[\x20-\x7e]*$/.test(v)?v:"=?UTF-8?B?"+b64utf8(v).replace(/\r\n/g,"")+"?="}
+function buildEml(){
+  const B="==rdcomm_"+Date.now().toString(36);
+  const clean=v=>String(v||"").replace(/[\r\n]+/g," ").trim();
+  const body='<html><head><meta charset="utf-8"></head><body style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt">'+mailHtml+'</body></html>';
+  const L=["X-Unsent: 1"];
+  if(clean(mailMeta.to))L.push("To: "+clean(mailMeta.to));
+  if(clean(mailMeta.cc))L.push("Cc: "+clean(mailMeta.cc));
+  L.push("Subject: "+hdr(clean(mailMeta.subject)),"MIME-Version: 1.0",'Content-Type: multipart/mixed; boundary="'+B+'"',"",
+    "--"+B,'Content-Type: text/html; charset="utf-8"',"Content-Transfer-Encoding: base64","",b64utf8(body));
+  if(lastCsv)L.push("--"+B,'Content-Type: text/csv; charset="utf-8"; name="'+lastCsv.fn+'"','Content-Disposition: attachment; filename="'+lastCsv.fn+'"',"Content-Transfer-Encoding: base64","",b64utf8(lastCsv.data));
+  L.push("--"+B+"--","");
+  return L.join("\r\n");
+}
+$("#mEml").onclick=async()=>{
+  const fn=(lastCsv?lastCsv.fn.replace(/\.csv$/i,""):"RD_Comm")+"_Email.eml";
+  await saveFile(fn,buildEml(),"Outlook draft");
+  toast("Open the downloaded "+fn+" – Outlook opens it as a draft with the table and CSV ready to send");
+};
 $("#mMark").onclick=()=>{if(markFn)markFn()};
 $("#mClose").onclick=()=>$("#modal").classList.remove("show");
 $("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("show")};
@@ -1003,7 +1024,8 @@ $("#csvMail").onclick=()=>{
 const emailCsvNow=async()=>{
   const rows=trackerRows();if(!rows.length)return toast("No forms to send with these filters");
   const fn=csvName();
-  await saveFile(fn,buildCsv(rows),"CSV");
+  const csvData=buildCsv(rows);lastCsv={fn,data:csvData};
+  await saveFile(fn,csvData,"CSV");
   for(const r of rows)await markNurSent(r);renderTracker();renderTodo();
   const f=filterFac&&facById(filterFac);
   const strip=t=>t.replace(/^(\+\+|\+)\s*/,"");
@@ -1019,7 +1041,7 @@ const emailCsvNow=async()=>{
   const hr=new Date().getHours(),greet=hr<12?"Good Morning,":"Good Afternoon,";
   const intro=`<p style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt;margin:0 0 10px">${greet}<br><br>Please see attached productivity report for work completed on assigned units at ${esc(f&&f.name?f.name:"my facilities")}.<br><br>Recommendations/Findings:</p>`;
   const tbl=`<table style="border-collapse:collapse;border:1px solid #9a9a9a"><thead><tr>${H.map(h=>`<th ${th}>${h}</th>`).join("")}</tr></thead><tbody>${sorted.map(r=>`<tr>${logRow(r).map((v,i)=>`<td ${i===6?td.replace('style="','style="min-width:300px;'):td}>${cell(v,i)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-  openMail({title:"Email CSV log",html:intro+tbl,body:"",text:L.join("\n"),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:fillSubj(settings.subjLog||DEF_SET.subjLog,f,""),mark:rows.some(isOpen)?{label:"Mark "+rows.filter(isOpen).length+" as Sent",fn:async()=>{const now=new Date().toISOString();for(const r of rows.filter(isOpen))await patchRecord(r.id,{status:"Sent",sentAt:now});toast("Marked as Sent");$("#modal").classList.remove("show")}}:null,note:"Attach the CSV that just downloaded ("+fn+") before sending."});
+  openMail({title:"Email CSV log",html:intro+tbl,body:"",text:L.join("\n"),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:fillSubj(settings.subjLog||DEF_SET.subjLog,f,""),mark:rows.some(isOpen)?{label:"Mark "+rows.filter(isOpen).length+" as Sent",fn:async()=>{const now=new Date().toISOString();for(const r of rows.filter(isOpen))await patchRecord(r.id,{status:"Sent",sentAt:now});toast("Marked as Sent");$("#modal").classList.remove("show")}}:null,note:"Create Outlook draft = table + CSV already attached. Or open email, paste, and attach "+fn+"."});
 };
 
 /* ---------- to-do ---------- */

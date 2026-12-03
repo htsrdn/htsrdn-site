@@ -10,6 +10,10 @@
   var p = location.pathname.toLowerCase();
   if (p === "/rdlog" || p.indexOf("/rdlog/") === 0) {
     location.replace("/RDlog/" + location.search + location.hash);
+  } else if (p === "/audit" || p.indexOf("/audit/") === 0) {
+    location.replace("/audit/" + location.search + location.hash);
+  } else if (p === "/assessment" || p.indexOf("/assessment/") === 0 || p === "/assessments" || p.indexOf("/assessments/") === 0) {
+    location.replace("/assessment/" + location.search + location.hash);
   }
 })();
 </script>
@@ -26,8 +30,10 @@ a.alt{background:#00c070}
 <div class="box">
   <h1>Page not found</h1>
   <p>Choose where you want to go:</p>
-  <a href="/">RD Audit Tool</a>
+  <a href="/">Home</a>
+  <a href="/audit/">RD Audit Tool</a>
   <a class="alt" href="/RDlog/">RD Communication Form</a>
+  <a href="/assessment/" style="background:#7C4FA0">Nutrition Assessment Builder</a>
 </div>
 </body>
 </html>

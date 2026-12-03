@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/x-icon;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAADAAAABgAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFmZmYFQEBADDAwMBAqKioSMDBAEEZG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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==">
+<title>RD Nutrition Assessment Builder</title>
+<style>
+/* VOICE clinical, calm, exact. IDEA the RD's own chart-note card turned into a live worksheet.
+   PICTURE the form on the left, the PCC-ready sections building on the right.
+   COLOUR HTSRDN blue #2E6DA6 + teal ground #2FB98D + purple for actions; red only for flags.
+   TYPE system sans, 15px fields, mono for copy blocks. LAYOUT two columns over 1100px, stacked below. */
+:root{--blue:#2E6DA6;--blue-bg:#E1EFFA;--purple:#7C4FA0;--purple-bg:#EFE8F9;--teal:#2FB98D;--ink:#111827;--muted:#6b7280;--line:#cbd5e1;--red:#b91c1c;--red-bg:#fee2e2;--green:#15803d;--green-bg:#dcfce7;--amber:#8a5a00;--amber-bg:#FFF3D6}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;background:var(--teal);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.topbar{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.topbar h1{font-size:16px;margin:0 auto 0 0;font-weight:700}
+.topbar h1 small{font-weight:400;font-size:12px;opacity:.85}
+.nav{background:rgba(255,255,255,.18);color:#fff;border:none;border-radius:6px;padding:8px 12px;font-weight:600;font-size:13px;min-height:36px}
+.nav.on{background:#fff;color:var(--blue)}
+.btn{background:var(--purple);color:#fff;border:none;border-radius:6px;padding:8px 14px;font-weight:700;font-size:13px;min-height:36px}
+.btn.ghost{background:#fff;color:var(--blue);border:1px solid #5B9BD5}
+.btn.danger{background:#fff;color:var(--red);border:1px solid #fca5a5}
+.btn.sm{padding:4px 10px;font-size:12px;font-weight:600;min-height:28px}
+.btn:focus-visible,.nav:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.wrap{max-width:1500px;margin:14px auto;padding:0 12px 40px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:1100px){.cols{grid-template-columns:1fr}}
+.paper{background:#fff;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:18px 20px}
+.outcol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto}
+@media(max-width:1100px){.outcol{position:static;max-height:none}}
+.ttl{color:var(--blue);font-weight:800;font-size:18px;margin:0}
+.sub{color:var(--purple);font-weight:600;margin:2px 0 12px;font-size:13px}
+.row{display:flex;gap:10px 14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:8px}
+.fld{display:flex;flex-direction:column;gap:2px;flex:1;min-width:110px}
+.fld.w2{flex:2;min-width:200px}.fld.w3{flex:3;min-width:260px}.fld.xs{flex:0 0 90px;min-width:90px}.fld.sm{flex:0 0 130px;min-width:130px}
+label.l,.lbl{font-weight:700;font-size:12px;color:#374151}
+input[type=text],input[type=number],input[type=date],select,textarea{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 8px;width:100%}
+textarea{min-height:54px;resize:vertical}
+.sec{border:1px solid #d6e4f0;border-radius:8px;margin:10px 0;overflow:hidden}
+.sech{background:var(--blue-bg);color:var(--blue);font-weight:800;padding:6px 10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px}
+.sech .hint{font-weight:400}
+.secb{padding:8px 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer;user-select:none;font-size:13px;background:#fff}
+.chip input{margin:0;accent-color:var(--blue)}
+.chip.on{background:var(--blue-bg);border-color:#8fb5dc;color:var(--blue);font-weight:700}
+.hint{color:var(--muted);font-size:12px}
+.flag{color:var(--red);font-weight:700}
+table.wts{width:100%;border-collapse:collapse}
+table.wts td{padding:2px 4px}
+.fish{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+@media(max-width:600px){.fish{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.fish label{font-size:11px;font-weight:700;color:var(--muted)}
+.newbox{border:2px dashed var(--purple);background:#FBF8FE}
+.newbox .sech{background:var(--purple-bg);color:var(--purple)}
+.sug{background:var(--amber-bg);color:var(--amber);border-radius:6px;padding:6px 10px;font-size:12.5px;margin:6px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.orow{display:grid;grid-template-columns:minmax(0,2fr) 90px minmax(0,1fr) 28px;gap:6px;margin-bottom:6px;align-items:center}
+.orow .x{background:none;border:none;color:var(--red);font-size:18px;line-height:1}
+/* output */
+.out h3{margin:14px 0 4px;color:var(--blue);font-size:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.out h3:first-child{margin-top:0}
+.out h3 .cnt{font-weight:600;font-size:12px;color:var(--muted)}
+.out h3 .cnt.over{color:var(--red)}
+.out h3 .btn{margin-left:auto}
+pre.blk{margin:0;white-space:pre-wrap;word-break:break-word;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:10px 12px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#0f172a}
+.np{border-left:4px solid var(--amber);background:#FFFBF0}
+.np pre.blk{background:#FFFBF0;border-color:#F3D78A}
+.tk{display:flex;gap:8px;align-items:flex-start;padding:4px 6px;border-radius:4px;cursor:pointer}
+.tk input{width:17px;height:17px;margin-top:1px;accent-color:var(--green)}
+.tk.done span{text-decoration:line-through;color:var(--muted)}
+.bk h4{margin:8px 0 2px;font-size:13px}
+.b-pcc h4{color:#2E6DA6}.b-mt h4{color:#8a5a00}.b-nur h4{color:#b91c1c}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:9px 16px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50;max-width:calc(100vw - 32px)}
+.toast.show{opacity:1}
+.banner{background:#fff3cd;color:#664d03;border-radius:6px;padding:6px 10px;font-size:12px;margin:0 0 10px}
+.list table{width:100%;border-collapse:collapse;font-size:13px}
+.list th{background:var(--blue);color:#fff;text-align:left;padding:8px}
+.list td{padding:7px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+.ptab{width:100%;border-collapse:collapse;font-size:13px}
+.ptab th{text-align:left;font-size:12px;color:var(--muted);padding:4px}
+.ptab td{padding:3px 4px}
+.ptab input,.ptab select{font-size:13px;padding:4px 6px}
+.fac{border:1px solid #d6e4f0;border-radius:8px;padding:10px 12px;margin-bottom:10px}
+.fac h3{margin:0 0 6px;color:var(--blue);font-size:14px}
+@media print{.topbar,.toast{display:none!important}body{background:#fff}}
+
+#tfBox[hidden],#ivfBox[hidden]{display:none!important}
+</style>
+<style>
+html.locked body>*:not(#gate){display:none!important}
+#gate{display:none;min-height:100vh;align-items:center;justify-content:center;padding:16px}
+html.locked #gate{display:flex}
+#gate .gbox{background:#fff;border-radius:14px;max-width:420px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.25);overflow:hidden;border:2px solid var(--blue)}
+#gate .ghead{background:var(--blue);color:#fff;padding:18px 22px}
+#gate .ghead small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em}
+#gate .ghead b{display:block;font-size:19px;margin-top:2px}
+#gate .ghead span{display:block;font-size:12px;opacity:.9;margin-top:2px}
+#gate form{padding:20px 22px}
+#gate label{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+#gate input{width:100%;font:16px/1.3 inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#f8fafc;outline:none;color:var(--ink)}
+#gate input:focus{box-shadow:0 0 0 2px var(--teal)}
+#gate .gerr{color:var(--red);font-size:12px;font-weight:700;margin:8px 0 0;min-height:1em}
+#gate button{width:100%;margin-top:12px;background:var(--purple);color:#fff;border:none;border-radius:10px;padding:12px;font-weight:700;font-size:14px}
+#gate button:disabled{opacity:.5}
+#gate .gfoot{text-align:center;font-size:11px;color:var(--muted);font-style:italic;margin:12px 0 0}
+</style>
+<script>
+(function(){var ok=false;try{ok=sessionStorage.getItem("rd_audit_unlocked_v2")==="cb41880ffb158cd3"}catch(e){}if(!ok)document.documentElement.classList.add("locked")})();
+</script>
+
+</head>
+<body>
+<div id="gate"><div class="gbox">
+  <div class="ghead"><small>HTSRDN · CLINICAL NUTRITION</small><b>RD Nutrition Assessment Builder</b><span>PCC Nutrition Risk Assessment V4</span></div>
+  <form id="gateForm" autocomplete="off">
+    <label for="gateIn">Assessment Tool is Currently Locked</label>
+    <input id="gateIn" type="password" placeholder="Enter Passcode to Proceed" autocomplete="current-password">
+    <p class="gerr" id="gateErr"></p>
+    <button type="submit" id="gateBtn">Click Here to Unlock</button>
+    <p class="gfoot">Authorized Access Only<br>© 2026 HTSRDN</p>
+  </form>
+</div></div>
+<script>
+(function(){
+  "use strict";
+  var SALT="d607ae5769377637c8f6da27a5b44dea",HASH="cb41880ffb158cd396f930078322588d506629434f1be8e9081ad3131ec6d2d2",KEY="rd_audit_unlocked_v2",ATT="rd_audit_gate_attempts";
+  var f=document.getElementById("gateForm"),inp=document.getElementById("gateIn"),err=document.getElementById("gateErr"),btn=document.getElementById("gateBtn");
+  if(document.documentElement.classList.contains("locked"))setTimeout(function(){inp.focus()},50);
+  function readA(){try{var a=JSON.parse(localStorage.getItem(ATT)||"{}");return {count:a.count||0,until:a.until||0}}catch(e){return {count:0,until:0}}}
+  function writeA(a){try{localStorage.setItem(ATT,JSON.stringify(a))}catch(e){}}
+  inp.addEventListener("input",function(){err.textContent=""});
+  f.addEventListener("submit",async function(e){
+    e.preventDefault();if(!inp.value.trim())return;
+    var a=readA();if(a.until>Date.now()){var m=Math.ceil((a.until-Date.now())/60000);err.textContent="Too many attempts. Please wait "+m+" minute"+(m===1?"":"s")+" and try again.";return}
+    btn.disabled=true;btn.textContent="Verifying...";
+    try{
+      var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(SALT+"|"+inp.value));
+      var hex=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0")}).join("");
+      if(hex===HASH){writeA({count:0,until:0});try{sessionStorage.setItem(KEY,HASH.slice(0,16))}catch(x){}inp.value="";document.documentElement.classList.remove("locked");scrollTo(0,0)}
+      else{var c=a.count+1;writeA(c>=5?{count:0,until:Date.now()+15*60000}:{count:c,until:0});err.textContent=c>=5?"Too many attempts. Please wait 15 minutes and try again.":"Incorrect passcode. Please try again."}
+    }catch(x){err.textContent="This browser can't check the passcode. Make sure the address starts with https:// and try again."}
+    btn.disabled=false;btn.textContent="Click Here to Unlock";
+  });
+  window.__htsLock=function(){try{sessionStorage.removeItem(KEY)}catch(e){}document.documentElement.classList.add("locked");inp.value="";err.textContent="";setTimeout(function(){inp.focus()},50)};
+})();
+</script>
+<div class="topbar">
+  <h1>RD Nutrition Assessment Builder <small>PCC V4 · v1.0</small></h1>
+  <button class="nav on" data-view="build">Assessment</button>
+  <button class="nav" data-view="list">Saved (<span id="savedCount">0</span>)</button>
+  <button class="nav" data-view="setup">Setup</button>
+  <button class="nav" data-view="help">Help</button>
+  <button class="btn ghost" id="newBtn">New Resident</button>
+  <button class="btn" id="saveBtn">Save Draft</button>
+  <a class="btn ghost" href="/" style="text-decoration:none;display:inline-flex;align-items:center">Home</a>
+  <button class="btn ghost" type="button" onclick="window.__htsLock&&window.__htsLock()" title="Lock the tool and require the passcode again">Lock</button>
+</div>
+
+<!-- ================= BUILD ================= -->
+<section class="view" id="v-build">
+<div class="wrap">
+<div class="banner" id="privBanner">De-identified only: use a facility letter + number (E1, P2). No names, MRNs or room numbers. Drafts are saved in this browser only.</div>
+<div class="cols">
+<form class="paper" id="f" autocomplete="off" onsubmit="return false">
+  <p class="ttl">RD Chart Note</p>
+  <p class="sub">Fill in what you'd write on the template · output builds on the right as you type</p>
+
+  <div class="row">
+    <div class="fld sm"><label class="l" for="facility">Facility</label><select id="facility" name="facility"></select></div>
+    <div class="fld xs"><label class="l" for="label">Label</label><input type="text" id="label" name="label" placeholder="E1"></div>
+    <div class="fld xs"><label class="l" for="age">Age</label><input type="text" id="age" name="age" placeholder="82 or 90+"></div>
+    <div class="fld xs"><label class="l" for="sex">Sex</label><select id="sex" name="sex"><option value="F">F</option><option value="M">M</option></select></div>
+    <div class="fld xs"><label class="l" for="aao">AAOx</label><select id="aao" name="aao"><option value="">—</option><option>4</option><option>3</option><option>2</option><option>1</option><option value="0">0 / confused</option></select></div>
+    <div class="fld sm"><label class="l" for="adate">Assessment date</label><input type="date" id="adate" name="adate"></div>
+  </div>
+  <div class="row">
+    <div class="fld sm"><label class="l" for="atype">Type</label><select id="atype" name="atype"><option value="adm">Admission</option><option value="readm">Readmission</option><option value="annual">Annual (NC)</option><option value="sc">Significant Change (SC)</option></select></div>
+    <div class="fld sm"><label class="l" for="source">Admitted from</label><select id="source" name="source"><option value="hosp">s/p hospitalization</option><option value="direct">Direct / community</option><option value="ltc">LTC resident</option></select></div>
+    <div class="fld w3"><label class="l" for="dx">Dx (admitting)</label><input type="text" id="dx" name="dx" placeholder="e.g. L hip fx s/p ORIF"></div>
+  </div>
+  <div class="row"><div class="fld w3"><label class="l" for="pmhx">PMHx</label><input type="text" id="pmhx" name="pmhx" placeholder="DM2, HTN, CHF, CKD3, dementia…"></div></div>
+  <div class="row">
+    <div class="fld w2"><label class="l" for="allergies">Food allergies</label><input type="text" id="allergies" name="allergies"></div>
+    <label class="chip" style="align-self:flex-end"><input type="checkbox" name="nkfa"> NKFA</label>
+    <label class="chip" style="align-self:flex-end"><input type="checkbox" name="hospice"> Hospice / comfort care</label>
+  </div>
+
+  <div class="sec"><div class="sech">Diet / Texture / Liquid <span class="hint">current order</span></div><div class="secb">
+    <div class="chips" id="dietChips"></div>
+    <div class="row" style="margin-top:8px">
+      <div class="fld sm"><label class="l" for="texture">Texture</label><select id="texture" name="texture"><option value="R">R – Regular</option><option value="CM">CM – Mech chopped</option><option value="GM">GM – Mech ground</option><option value="P">P – Puree</option><option value="NPO">NPO</option></select></div>
+      <div class="fld sm"><label class="l" for="liquid">Liquids</label><select id="liquid" name="liquid"><option value="T">T – Thin</option><option value="NTL">NTL – Nectar</option><option value="HTL">HTL – Honey</option><option value="NPO">NPO</option></select></div>
+      <div class="fld xs"><label class="l" for="intake">Intake %</label><input type="text" id="intake" name="intake" placeholder="50-75"></div>
+      <div class="fld xs"><label class="l" for="appetite">Appetite</label><select id="appetite" name="appetite"><option value="">—</option><option>Good</option><option>Fair</option><option>Poor</option><option>Variable</option></select></div>
+      <div class="fld sm"><label class="l" for="fluidr">Fluid restriction</label><input type="text" id="fluidr" name="fluidr" placeholder="mL/day"></div>
+    </div>
+  </div></div>
+
+  <div class="sec"><div class="sech">Current ONS / TF <span class="hint">already ordered – not new</span></div><div class="secb">
+    <div id="curOns"></div>
+    <button type="button" class="btn ghost sm" id="addCur">+ Add current supplement</button>
+    <div style="margin-top:8px"><label class="chip"><input type="checkbox" name="hasTF" id="hasTF"> Tube feeding</label></div>
+    <div class="row" id="tfBox" style="margin-top:8px" hidden>
+      <div class="fld sm"><label class="l" for="tf_formula">TF formula</label><select id="tf_formula" name="tf_formula"></select></div>
+      <div class="fld xs"><label class="l" for="tf_rate">Rate mL/hr</label><input type="number" id="tf_rate" name="tf_rate" min="0"></div>
+      <div class="fld xs"><label class="l" for="tf_hrs">Hrs/day</label><input type="number" id="tf_hrs" name="tf_hrs" min="0" max="24"></div>
+      <div class="fld xs"><label class="l" for="tf_flush">Flush mL</label><input type="number" id="tf_flush" name="tf_flush" min="0"></div>
+      <div class="fld xs"><label class="l" for="tf_flushx">× /day</label><input type="number" id="tf_flushx" name="tf_flushx" min="0"></div>
+    </div>
+  </div></div>
+
+  <div class="sec"><div class="sech">IV fluids</div><div class="secb">
+    <label class="chip"><input type="checkbox" name="hasIVF" id="hasIVF"> Receiving IVF</label>
+    <div class="row" id="ivfBox" style="margin-top:8px" hidden>
+      <div class="fld sm"><label class="l" for="ivfSol">Solution</label><select id="ivfSol" name="ivfSol"><option value="">—</option><option>NS</option><option>1/2 NS</option><option>D5W</option><option>D5 1/2 NS</option><option>D5NS</option><option>LR</option><option value="Other">Other</option></select></div>
+      <div class="fld xs"><label class="l" for="ivfRate">Rate mL/hr</label><input type="number" id="ivfRate" name="ivfRate" min="0"></div>
+      <div class="fld xs"><label class="l" for="ivf">mL/day</label><input type="number" id="ivf" name="ivf" min="0" placeholder="auto"></div>
+      <div class="fld sm"><label class="l" for="ivfType">Other / notes</label><input type="text" id="ivfType" name="ivfType" placeholder="e.g. x 2 days, w/ KCl"></div>
+    </div>
+  </div></div>
+
+  <div class="row"><div class="fld w3"><label class="l" for="rx">Rx (one per line or commas)</label><textarea id="rx" name="rx" rows="3" placeholder="Lasix 20mg, Metformin, Atorvastatin…"></textarea></div></div>
+
+  <div class="sec"><div class="sech">Teeth · Chew/Swallow · Assist</div><div class="secb">
+    <div class="row">
+      <div class="fld sm"><label class="l" for="teeth">Teeth</label><select id="teeth" name="teeth"><option value="own">Own</option><option value="partial">1/2 ↑ partial upper</option><option value="full">Full ↑↓ dentures</option><option value="edent">Edentulous</option></select></div>
+      <div class="fld sm"><label class="l" for="assist">Assist</label><select id="assist" name="assist"><option value="indep">Indep</option><option value="setup">Set-up</option><option value="supv">Supv</option><option value="mod">Mod</option><option value="max">Max</option><option value="dep">Dep</option></select></div>
+      <div class="fld sm"><label class="l" for="mobility">Mobility</label><select id="mobility" name="mobility"><option value="amb">Amb</option><option value="wc">WC</option><option value="bed">Bed/chair</option></select></div>
+    </div>
+    <div class="lbl" style="margin:4px 0">Chew/Swallow (leave all off = ⊗ none)</div>
+    <div class="chips"><label class="chip"><input type="checkbox" name="sw_cough"> cough</label><label class="chip"><input type="checkbox" name="sw_holding"> holding</label><label class="chip"><input type="checkbox" name="sw_loss"> loss</label><label class="chip"><input type="checkbox" name="sw_pain"> c/o pain</label></div>
+    <div class="row" style="margin-top:8px;align-items:flex-end"><label class="chip"><input type="checkbox" name="adaptive"> Adaptive equipment</label><div class="fld w2"><label class="l" for="adaptiveType">Type</label><input type="text" id="adaptiveType" name="adaptiveType" placeholder="built-up utensils, divided plate, nosey cup…"></div></div>
+    <div class="row" style="margin-top:8px">
+      <div class="fld sm"><label class="l" for="hearing">Hearing</label><select id="hearing" name="hearing"><option>WNL</option><option>impaired</option><option>aids</option></select></div>
+      <div class="fld sm"><label class="l" for="vision">Vision</label><select id="vision" name="vision"><option>WNL</option><option>impaired</option><option>glasses</option></select></div>
+      <div class="fld sm"><label class="l" for="edema">Edema</label><select id="edema" name="edema"><option value="none">⊗ none</option><option>BLE</option><option>BUE</option><option value="other">other</option></select></div>
+    </div>
+  </div></div>
+
+  <div class="sec"><div class="sech">Anthropometrics</div><div class="secb">
+    <div class="row">
+      <div class="fld xs"><label class="l" for="wt">Wt (#)</label><input type="number" id="wt" name="wt" step="0.1"></div>
+      <div class="fld xs"><label class="l" for="ht">Ht (")</label><input type="number" id="ht" name="ht" step="0.5"></div>
+      <div class="fld sm"><label class="l" for="ubw">UBW</label><input type="text" id="ubw" name="ubw" placeholder="160-165#"></div>
+      <div class="fld xs"><label class="l" for="mna">MNA-SF</label><input type="number" id="mna" name="mna" min="0" max="14"></div>
+    </div>
+    <div class="row" style="align-items:center;margin-bottom:4px"><span class="lbl">Prior wts (date / #)</span><label class="chip"><input type="checkbox" name="wtUTD"> Wt hx UTD, PTA</label></div>
+    <table class="wts" id="wtsTab"></table>
+    <button type="button" class="btn ghost sm" id="addWt">+ Add prior weight</button>
+    <div class="row" style="margin-top:8px"><label class="chip"><input type="checkbox" name="gainGoal"> Wt gain goal</label><label class="chip"><input type="checkbox" name="lossGoal"> Wt loss goal (overweight)</label><label class="chip"><input type="checkbox" name="nfpe"> NFPE done</label></div>
+  </div></div>
+
+  <div class="sec"><div class="sech">Skin</div><div class="secb">
+    <div class="chips"><label class="chip"><input type="checkbox" name="sk_intact"> Intact</label><label class="chip"><input type="checkbox" name="sk_pi"> PI</label><label class="chip"><input type="checkbox" name="sk_sx"> Sx wound</label><label class="chip"><input type="checkbox" name="sk_art"> Arterial</label><label class="chip"><input type="checkbox" name="sk_fx"> Fracture</label><label class="chip"><input type="checkbox" name="sk_multi"> Multiple PI sites</label></div>
+    <div class="row" style="margin-top:8px">
+      <div class="fld sm"><label class="l" for="pistage">Worst PI stage</label><select id="pistage" name="pistage"><option value="">—</option><option value="1">Stage 1</option><option value="2">Stage 2</option><option value="3">Stage 3</option><option value="4">Stage 4</option><option value="U">Unstageable</option><option value="DTI">DTI</option></select></div>
+      <div class="fld w3"><label class="l" for="site">Site / stage notes</label><input type="text" id="site" name="site" placeholder="sacrum stage 3; L heel DTI"></div>
+    </div>
+  </div></div>
+
+  <div class="sec"><div class="sech">Labs <input type="date" name="labdate" style="width:auto;padding:2px 6px;font-size:13px"> <span class="hint">CBC: WBC · Hgb/Hct · Plt — BMP: Na Cl BUN / K CO2 Cr · Glu</span></div><div class="secb">
+    <div class="fish" id="labGrid"></div>
+    <div class="row" style="margin-top:6px"><div class="fld w3"><label class="l" for="labOther">Other labs</label><input type="text" id="labOther" name="labOther" placeholder="e.g. Prealb 12, Vit D 18"></div></div>
+  </div></div>
+
+  <div class="row" style="align-items:center"><span class="lbl">Clinical flags</span><span class="hint">auto-detected from Dx/PMHx/Rx – adjust if wrong</span></div>
+  <div class="chips" id="condChips"></div>
+
+  <div class="sec newbox"><div class="sech">NEW / ADD <span class="hint">boxed = new orders you're placing or recommending</span></div><div class="secb">
+    <div id="sugBox"></div>
+    <div id="newOrders"></div>
+    <div class="row"><button type="button" class="btn ghost sm" id="addNew">+ Add supplement / fortified food</button></div>
+    <div class="chips" id="newChecks"></div>
+    <div class="row" style="margin-top:8px">
+      <div class="fld sm"><label class="l" for="newDiet">Diet change to</label><input type="text" id="newDiet" name="newDiet" placeholder="e.g. Regular (liberalize)"></div>
+      <div class="fld w2"><label class="l" for="newOther">Other ++ / REC lines</label><textarea id="newOther" name="newOther" rows="2" placeholder="++ HS snack&#10;REC CBC/BMP"></textarea></div>
+    </div>
+  </div></div>
+  <div class="row"><div class="fld w3"><label class="l" for="rdnotes">Extra notes for Comments (optional)</label><textarea id="rdnotes" name="rdnotes" rows="2"></textarea></div></div>
+</form>
+
+<div class="paper outcol out" id="out"></div>
+</div>
+</div>
+</section>
+
+<!-- ================= SAVED ================= -->
+<section class="view" id="v-list" hidden>
+<div class="wrap"><div class="paper list">
+  <p class="ttl">Saved drafts</p><p class="sub">Stored in this browser only · open to keep working or tick off orders</p>
+  <div id="listBody"></div>
+</div></div>
+</section>
+
+<!-- ================= SETUP ================= -->
+<section class="view" id="v-setup" hidden>
+<div class="wrap"><div class="paper">
+  <p class="ttl">Setup</p><p class="sub">Your Intake Form settings · saved in this browser · each RD sets their own</p>
+  <div class="fac" style="background:#F6F2FB;border-color:#CDBBE8"><h3 style="color:var(--purple)">You</h3>
+    <div class="row"><div class="fld w2"><label class="l" for="s_name">Name, credentials</label><input type="text" id="s_name" placeholder="Jane Smith, RDN/LDN"></div><div class="fld xs"><label class="l" for="s_init">Initials</label><input type="text" id="s_init"></div></div>
+  </div>
+  <div class="fac"><h3>Wording</h3>
+    <div class="row"><div class="fld w2"><label class="l" for="s_focus">Care plan Focus opener</label><select id="s_focus"><option>Resident is at nutrition risk r/t:</option><option>Resident is at high nutrition risk r/t:</option></select></div>
+      <div class="fld w2"><label class="l" for="s_dietw">Diet intervention wording</label><select id="s_dietw"><option value="short">Provide (therapeutic) diet as prescribed</option><option value="full">Full diet order after the colon</option></select></div></div>
+    <div class="row"><div class="fld w2"><label class="l" for="s_pref">Honor preferences wording</label><select id="s_pref"><option>Honor food preferences within diet regimen</option><option>Honor food preferences (per MealTracker diet profile)</option></select></div>
+      <div class="fld w2"><label class="l" for="s_pn">Linked progress note style</label><select id="s_pn"><option value="plan">Plan: lines with kcal/PRO</option><option value="short">No plan, just "RD to follow"</option></select></div></div>
+    <div class="row"><div class="fld w2"><label class="l" for="s_bun">Hydration line for high BUN</label><input type="text" id="s_bun"></div></div>
+  </div>
+  <div class="fac"><h3>Facilities</h3><p class="hint" style="margin-top:0">Letter code used on de-identified notes, and whether fortified foods are available (food first).</p><div id="facEdit"></div><button class="btn ghost sm" id="addFac">+ Add facility</button></div>
+  <div class="fac"><h3>Products &amp; formulas</h3><p class="hint" style="margin-top:0">kcal and PRO per serving are used in Comments, 6a and the order reminder. Where: PCC = order in PCC, MT = MealTracker.</p>
+    <table class="ptab"><thead><tr><th>Name / serving</th><th>Type</th><th>kcal</th><th>g PRO</th><th>Where</th><th></th></tr></thead><tbody id="prodEdit"></tbody></table>
+    <button class="btn ghost sm" id="addProd">+ Add product</button>
+    <p class="hint">Tube feeding formulas: kcal per mL, g PRO per liter, free water %.</p>
+    <table class="ptab"><thead><tr><th>Formula</th><th>kcal/mL</th><th>g PRO/L</th><th>Free water %</th><th></th></tr></thead><tbody id="tfEdit"></tbody></table>
+    <button class="btn ghost sm" id="addTf">+ Add formula</button>
+  </div>
+  <div class="fac"><h3>Lab reference ranges</h3><p class="hint" style="margin-top:0">Used for the H/L flags in Section E. Match your lab's ranges.</p><div class="fish" id="refEdit"></div></div>
+  <div class="row" style="gap:8px"><button class="btn" id="setSave">Save setup</button><button class="btn ghost" id="setReset">Reset to Intake Form defaults</button><span style="flex:1"></span><button class="btn ghost" id="bkOut">Download backup</button><label class="btn ghost" style="display:inline-flex;align-items:center">Restore backup<input type="file" id="bkIn" accept=".json,application/json" hidden></label></div>
+</div></div>
+</section>
+
+<!-- ================= HELP ================= -->
+<section class="view" id="v-help" hidden>
+<div class="wrap"><div class="paper" style="max-width:900px;margin:0 auto;line-height:1.55">
+<p class="ttl">How to use the Assessment Builder</p><p class="sub">PCC Nutrition Risk Assessment V4 · admission, readmission, annual, significant change</p>
+<h3 style="color:var(--blue)">1. Once: Setup</h3>
+<ol><li>Enter your name and initials.</li><li>Add each facility you cover with its letter (E, P, L, S) and whether fortified foods are available.</li><li>Check the products, kcal/PRO and lab ranges match your buildings, then <b>Save setup</b>.</li></ol>
+<h3 style="color:var(--blue)">2. Each resident</h3>
+<ol><li>Fill in the chart note on the left the same way you would on the paper template. Use the label (E1, P2), never names, MRNs or rooms.</li>
+<li>Anything you're adding goes in the purple <b>NEW / ADD</b> box (the "boxed" items). Yellow suggestions there are one-click adds, never automatic.</li>
+<li>The right side builds the PCC sections live. Review each one, then click <b>Copy</b> and paste into PCC.</li>
+<li><b>Save Draft</b> keeps it in <b>Saved</b> so you can come back and tick off the order reminder.</li></ol>
+<h3 style="color:var(--blue)">3. Always review</h3>
+<ul><li>Every section is a draft. The PES, etiologies and interventions come from fixed rules, so read the <b>RD Considerations</b> block before copying.</li>
+<li>Nothing leaves this browser. Clearing browser data erases drafts, so use <b>Setup → Download backup</b> regularly.</li></ul>
+</div></div>
+</section>
+
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const r0=n=>Math.round(n), r1=n=>Math.round(n*10)/10;
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2600)}
+function lsGet(k){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+const uid=()=>"a"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const todayISO=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+
+/* ================= defaults (RD Intake Form, Nov 2026) ================= */
+const DEF_PRODUCTS=[
+ {name:"TwoCal 120mL",type:"ONS",kcal:240,pro:10,where:"PCC",medpass:true},
+ {name:"NSA MedPass 120mL",type:"ONS",kcal:240,pro:10,where:"PCC",medpass:true},
+ {name:"LPS Critical Care 30mL",type:"Modular",kcal:100,pro:17,where:"PCC"},
+ {name:"Nepro 237mL",type:"ONS",kcal:425,pro:19,where:"PCC"},
+ {name:"Juven 1 packet",type:"Modular",kcal:80,pro:"",where:"PCC"},
+ {name:"Magic Cup 4oz",type:"Nourishment",kcal:290,pro:9,where:"MT"},
+ {name:"Mighty Shake 4oz",type:"Nourishment",kcal:260,pro:6,where:"MT"},
+ {name:"Fortified oatmeal",type:"Fortified",kcal:487,pro:8,where:"MT"},
+ {name:"Fortified pudding",type:"Fortified",kcal:270,pro:7,where:"MT"},
+ {name:"Fortified mashed potatoes",type:"Fortified",kcal:162,pro:1,where:"MT"},
+ {name:"Thrive gelato",type:"Nourishment",kcal:260,pro:9,where:"MT"},
+ {name:"MVI w/ Minerals",type:"Vitamin",kcal:"",pro:"",where:"PCC"},
+ {name:"Rena-Vite",type:"Vitamin",kcal:"",pro:"",where:"PCC"}
+];
+const DEF_TF=[{name:"Jevity 1.5",kpm:1.5,pro:63.9,fw:76}];
+const DEF_REFS={hgbF:[12,16],hgbM:[13.5,17.5],hctF:[36,46],hctM:[41,53],wbc:[4.5,11],plt:[150,400],na:[135,145],cl:[98,107],bun:[7,20],k:[3.5,5.1],co2:[22,29],crF:[0.5,1.1],crM:[0.7,1.3],glu:[70,99],alb:[3.5,5],mg:[1.7,2.2],phos:[2.5,4.5],gfr:[60,999],a1c:[4,5.6]};
+const REF_LBL={hgbF:"Hgb (F)",hgbM:"Hgb (M)",hctF:"Hct (F)",hctM:"Hct (M)",wbc:"WBC",plt:"Platelets",na:"Na",cl:"Cl",bun:"BUN",k:"K+",co2:"CO2",crF:"Cr (F)",crM:"Cr (M)",glu:"Glucose",alb:"Albumin",mg:"Mg",phos:"Phos",gfr:"GFR (low <)",a1c:"A1c"};
+const DEF_SET={name:"",init:"",focus:"Resident is at nutrition risk r/t:",dietw:"short",pref:"Honor food preferences within diet regimen",pn:"plan",pnV:2,bun:"Encourage additional fluids at/between meals",
+ facilities:[{letter:"P",name:"The Pearl",fortified:true},{letter:"S",name:"The Savoy",fortified:false},{letter:"L",name:"Legacy",fortified:true},{letter:"E",name:"The Encore at Boca Raton",fortified:true}],
+ products:DEF_PRODUCTS,formulas:DEF_TF,refs:DEF_REFS};
+const LS_SET="htsAssessSettings_v1",LS_DRAFTS="htsAssessDrafts_v1";
+const clone=o=>JSON.parse(JSON.stringify(o));
+let S=Object.assign(clone(DEF_SET),lsGet(LS_SET)||{});if(S.pnV!==2){S.pn="plan";S.pnV=2}
+let drafts=lsGet(LS_DRAFTS)||[];
+
+/* ================= vocab ================= */
+const DIETS=[["R","Regular"],["CCD","Consistent Carbohydrate"],["NAS","No Added Salt"],["HH","Heart Healthy"],["Renal","Renal"],["RenalHD","Renal (dialysis)"],["FullLiq","Full Liquid"],["Pleasure","Pleasure feeds (TF primary)"],["NPO","NPO"]];
+const DIETMAP=Object.fromEntries(DIETS);
+const TEX={R:"Regular",CM:"Mechanically altered chopped",GM:"Mechanically altered ground",P:"Puree",NPO:"NPO"};
+const LIQ={T:"Thin",NTL:"Nectar-thick",HTL:"Honey-thick",NPO:"NPO"};
+const TEETH={own:"Own teeth",partial:"Partial upper dentures",full:"Full upper & lower dentures",edent:"Edentulous"};
+const ASSIST={indep:"independent with meals",setup:"set-up assist with meals",supv:"supervision/cueing with meals",mod:"moderate assist with meals",max:"maximum assist with meals",dep:"dependent for feeding"};
+const FREQ=["QD","BID","TID","QID","HS"], FREQN={QD:1,BID:2,TID:3,QID:4,HS:1};
+const LABS=[["wbc","WBC"],["hgb","Hgb"],["hct","Hct"],["plt","Plt"],["na","Na"],["cl","Cl"],["bun","BUN"],["k","K"],["co2","CO2"],["cr","Cr"],["glu","Glu"],["alb","Alb"],["mg","Mg"],["phos","Phos"],["gfr","GFR"],["a1c","A1c"]];
+const CONDS=[["dm","DM"],["chf","CHF"],["ckd","CKD (not HD)"],["hd","HD / ESRD"],["dementia","Dementia"],["alz","Alzheimer's"],["dysphagia","Dysphagia"],["copd","COPD"],["depression","Depression"],["parkinsons","Parkinson's"],["constipation","Constipation"],["delirium","Delirium"],["uti","Recent UTI"],["maln","Malnutrition (SPCM/MPCM)"],["ftt","Failure to Thrive"],["anorexia","Anorexia"],["cachexia","Cachexia"],["diuretic","On diuretic"],["psych","On psychotropic"]];
+const NEWCHK=[["wkwt","++ Weekly wt x4"],["recMvi","REC MVI/Mineral supplementation"],["recLabs","REC labs (CBC/BMP)"],["recMed","REC provider med review"],["hydr","Encourage additional fluids"],["nfpeNext","++ NFPE at next visit"]];
+const RX_DIUR=/\b(furosemide|lasix|bumetanide|bumex|torsemide|demadex|hctz|hydrochlorothiazide|chlorthalidone|spironolactone|aldactone|metolazone)\b/i;
+const RX_PSY=/\b(quetiapine|seroquel|olanzapine|zyprexa|risperidone|risperdal|haloperidol|haldol|aripiprazole|abilify|sertraline|zoloft|escitalopram|lexapro|citalopram|celexa|fluoxetine|prozac|paroxetine|paxil|mirtazapine|remeron|trazodone|lorazepam|ativan|alprazolam|xanax|clonazepam|klonopin|duloxetine|cymbalta|venlafaxine|effexor|bupropion|wellbutrin|divalproex|depakote)\b/i;
+const RX_BOWEL=/\b(docusate|colace|senna|sennosides|senokot|miralax|polyethylene glycol|bisacodyl|dulcolax|lactulose)\b/i;
+const RX_MVI=/\b(mvi|multivit|multi-vit|rena-?vite|nephro-?vite|theragran)/i;
+/* food/drug interactions & nutrition side effects – short form for C2 */
+const FDI=[
+ [/furosemide|lasix|bumetanide|bumex|torsemide|demadex/i,"monitor hydration/K+"],
+ [/hctz|hydrochlorothiazide|chlorthalidone|metolazone/i,"monitor hydration/Na/K+"],
+ [/spironolactone|aldactone/i,"monitor K+; avoid salt substitutes"],
+ [/lisinopril|enalapril|benazepril|ramipril|quinapril|losartan|valsartan|olmesartan|irbesartan|entresto/i,"monitor K+"],
+ [/atorvastatin|lipitor|simvastatin|zocor|lovastatin/i,"avoid grapefruit"],
+ [/warfarin|coumadin|jantoven/i,"consistent vit K intake"],
+ [/metformin|glucophage/i,"take with food; may lower B12"],
+ [/insulin|glargine|lantus|basaglar|lispro|humalog|aspart|novolog|detemir|levemir|degludec|tresiba/i,"monitor BG; consistent CHO"],
+ [/glipizide|glimepiride|glyburide/i,"hypoglycemia risk; take with meals"],
+ [/levothyroxine|synthroid|levoxyl/i,"empty stomach; separate from Ca/Fe"],
+ [/omeprazole|prilosec|pantoprazole|protonix|esomeprazole|nexium|lansoprazole/i,"long-term use may lower B12/Mg"],
+ [/famotidine|pepcid/i,"long-term use may lower B12"],
+ [/ferrous|iron/i,"separate from Ca/dairy; may cause constipation"],
+ [/calcium carbonate|tums|os-?cal/i,"take with food"],
+ [/potassium chloride|klor-?con|kcl/i,"take with food/fluids; monitor K+"],
+ [/docusate|colace|senna|sennosides|senokot|miralax|polyethylene glycol|bisacodyl|dulcolax|lactulose/i,"bowel regimen"],
+ [/prednisone|prednisolone|methylprednisolone|medrol|dexamethasone|decadron/i,"may increase BG/appetite; Na/fluid retention"],
+ [/mirtazapine|remeron/i,"may increase appetite/wt"],
+ [/megestrol|megace|dronabinol|marinol/i,"appetite stimulant"],
+ [/quetiapine|seroquel|olanzapine|zyprexa|risperidone|risperdal|aripiprazole|abilify/i,"may increase appetite/wt/BG"],
+ [/sertraline|zoloft|escitalopram|lexapro|citalopram|celexa|fluoxetine|prozac|paroxetine|paxil|duloxetine|cymbalta|venlafaxine|effexor/i,"may cause GI upset/appetite change"],
+ [/donepezil|aricept|rivastigmine|exelon|galantamine/i,"may cause anorexia/GI upset"],
+ [/phenytoin|dilantin/i,"hold TF 1-2hr before/after"],
+ [/carbidopa|levodopa|sinemet/i,"high-PRO meals may decrease absorption"],
+ [/digoxin|lanoxin/i,"monitor K+"],
+ [/ciprofloxacin|cipro|levofloxacin|levaquin|doxycycline|tetracycline/i,"separate from Ca/Mg/Fe/dairy/TF"],
+ [/oxycodone|hydrocodone|norco|percocet|morphine|tramadol|hydromorphone|dilaudid|fentanyl|codeine/i,"may cause constipation"],
+ [/allopurinol/i,"encourage fluids"],
+ [/sevelamer|renvela|calcium acetate|phoslo|lanthanum|fosrenol|velphoro/i,"phosphate binder; take with meals"],
+ [/sucralfate|carafate/i,"separate from TF/meds"],
+ [/metoclopramide|reglan/i,"take before meals"],
+ [/lithium/i,"consistent Na/fluid intake"]
+];
+
+/* ================= form building ================= */
+const F=$("#f");
+function opt(v,l,sel){return `<option value="${esc(v)}"${sel?" selected":""}>${esc(l)}</option>`}
+function prodOpts(sel,types){return S.products.map((p,i)=>(!types||types.includes(p.type))?opt(i,p.name,String(sel)===String(i)):"").join("")}
+function freqOpts(sel){return FREQ.map(f=>opt(f,f,f===sel)).join("")}
+function buildStatic(){
+ $("#dietChips").innerHTML=DIETS.map(([k,l])=>`<label class="chip"><input type="checkbox" name="diet_${k}"> ${esc(k)}${k!==l?` <span class="hint">${esc(l)}</span>`:""}</label>`).join("");
+ $("#labGrid").innerHTML=LABS.map(([k,l])=>`<div><label for="lab_${k}">${l}</label><input type="number" step="any" id="lab_${k}" name="lab_${k}"></div>`).join("");
+ $("#newChecks").innerHTML=NEWCHK.map(([k,l])=>`<label class="chip"><input type="checkbox" name="nc_${k}"> ${esc(l)}</label>`).join("");
+ $("#condChips").innerHTML=CONDS.map(([k,l])=>`<label class="chip"><input type="checkbox" data-cond="${k}"> ${esc(l)}</label>`).join("");
+}
+function buildDynamic(){
+ const fs=$("#facility"),cur=fs.value;
+ fs.innerHTML=opt("","—")+S.facilities.map((f,i)=>opt(i,(f.letter?f.letter+" – ":"")+(f.name||"Facility "+(i+1)))).join("");
+ fs.value=cur;
+ const tf=$("#tf_formula"),ct=tf.value;
+ tf.innerHTML=opt("","— none —")+S.formulas.map((f,i)=>opt(i,f.name)).join("");tf.value=ct;
+}
+
+/* state that isn't a simple named input */
+let st=blankState();
+function blankState(){return {id:null,cur:[],wts:[],neu:[],condOv:{},done:{},pes:{code:"",rel:"",aeb:"",relEd:false,aebEd:false}}}
+function renderRows(){
+ $("#curOns").innerHTML=st.cur.map((r,i)=>`<div class="orow"><select data-cur="${i}" data-k="p">${prodOpts(r.p)}</select><select data-cur="${i}" data-k="f">${freqOpts(r.f)}</select><span class="hint">${esc(perServ(S.products[r.p]))}</span><button type="button" class="x" data-curdel="${i}" aria-label="Remove">×</button></div>`).join("");
+ $("#newOrders").innerHTML=st.neu.map((r,i)=>`<div class="orow"><select data-neu="${i}" data-k="p">${prodOpts(r.p)}</select><select data-neu="${i}" data-k="f">${freqOpts(r.f)}</select><span class="hint">${esc(perServ(S.products[r.p]))}</span><button type="button" class="x" data-neudel="${i}" aria-label="Remove">×</button></div>`).join("");
+ $("#wtsTab").innerHTML=st.wts.map((w,i)=>`<tr><td><input type="date" data-wt="${i}" data-k="d" value="${esc(w.d)}"></td><td><input type="number" step="0.1" data-wt="${i}" data-k="w" value="${esc(w.w)}" placeholder="#"></td><td class="hint" id="wtc${i}"></td><td><button type="button" class="btn danger sm" data-wtdel="${i}">×</button></td></tr>`).join("");
+}
+function perServ(p){if(!p)return"";const a=[];if(p.kcal!==""&&p.kcal!=null)a.push(p.kcal+"kcal");if(p.pro!==""&&p.pro!=null)a.push(p.pro+"g PRO");return a.length?a.join("/")+" per serv":""}
+
+/* read / write form */
+function readForm(){
+ const o={};
+ F.querySelectorAll("input[name],select[name],textarea[name]").forEach(el=>{o[el.name]=el.type==="checkbox"?el.checked:el.value});
+ syncToggles();
+ if(!o.hasTF){o.tf_formula="";o.tf_rate="";o.tf_hrs="";o.tf_flush="";o.tf_flushx=""}
+ if(!o.hasIVF){o.ivf="";o.ivfDesc=""}
+ else{const r=parseFloat(o.ivfRate);if(!(parseFloat(o.ivf)>0)&&r>0)o.ivf=String(Math.round(r*24));
+  const sol=o.ivfSol&&o.ivfSol!=="Other"?o.ivfSol:"";o.ivfDesc=[sol+(r>0?(sol?" @ ":"")+r+"mL/hr":""),o.ivfType].filter(Boolean).join(", ")}
+ return o;
+}
+function writeForm(o){
+ o=Object.assign({},o);
+ if(o.hasTF==null)o.hasTF=o.tf_formula!==""&&o.tf_formula!=null;
+ if(o.hasIVF==null)o.hasIVF=!!(o.ivf||o.ivfType);
+ if(o.ivfType&&!o.ivfSol&&!o.ivfRate){const t=String(o.ivfType),m=t.match(/\b(D5\s*1\/2\s*NS|D5NS|D5W|1\/2\s*NS|NS|LR)\b/i),rr=t.match(/(\d+(?:\.\d+)?)\s*mL\s*\/\s*h(?:r|our)?/i);
+  if(m){const k=m[1].replace(/\s+/g," ").toUpperCase();o.ivfSol=["NS","1/2 NS","D5W","D5 1/2 NS","D5NS","LR"].find(x=>x.replace(/\s/g,"")===k.replace(/\s/g,""))||"Other"}
+  if(rr)o.ivfRate=rr[1];
+  o.ivfType=t.replace(m?m[0]:"\u0000","").replace(rr?rr[0]:"\u0000","").replace(/^[\s@,;]+|[\s@,;]+$/g,"").replace(/\s*@\s*$/,"")}
+ F.querySelectorAll("input[name],select[name],textarea[name]").forEach(el=>{const v=o[el.name];if(el.type==="checkbox")el.checked=!!v;else el.value=v==null?"":v});
+ syncToggles();
+}
+function syncToggles(){const t=$("#tfBox"),i=$("#ivfBox");if(t)t.hidden=!$("#hasTF").checked;if(i)i.hidden=!$("#hasIVF").checked}
+
+/* ================= compute ================= */
+function num(v){const n=parseFloat(String(v==null?"":v).replace(/[^0-9.\-]/g,""));return isFinite(n)?n:null}
+function fmtMD(iso){const m=String(iso||"").match(/^(\d{4})-(\d\d)-(\d\d)$/);return m?(+m[2])+"/"+(+m[3]):iso}
+function sgn(n,d){const v=d==null?r1(n):Number(n.toFixed(d));return (v>0?"+":"")+v}
+function intakeLow(t){const ns=String(t||"").match(/\d+(\.\d+)?/g);if(!ns)return null;return Math.min(...ns.map(Number))}
+function detect(o){
+ const txt=[o.dx,o.pmhx].join(" ");const rx=o.rx||"";const a={};
+ a.dm=/\b(t?[12]?dm\d?|dm\s?(ii|i|1|2)|dmii|t2dm|diabet\w*|iddm|niddm)\b/i.test(txt);
+ a.cardiac=/\b(cad|chd|hld|hyperlipid\w*|dyslipid\w*|mi|nstemi|stemi|cabg|afib|a-?fib|cva|stroke|pvd|pad|chf|hfref|hfpef|heart failure|cardiomyopathy)\b/i.test(txt);
+ a.htn=/\b(htn|hypertension|hypertensive)\b/i.test(txt);
+ a.liver=/\b(cirrhosis|ascites|esld)\b/i.test(txt);
+ a.chf=/\b(chf|hfref|hfpef|heart failure|cardiomyopathy)\b/i.test(txt);
+ a.hd=/\b(esrd|hd|hemodialysis|dialysis)\b/i.test(txt)||!!o.diet_RenalHD;
+ a.ckd=!a.hd&&/\b(ckd\d?|chronic kidney|aki|akf|acute kidney|renal insuff\w*)\b/i.test(txt);
+ a.dementia=/dementia/i.test(txt); a.alz=/alzheimer/i.test(txt);
+ a.dysphagia=/dysphagia/i.test(txt)||(o.texture&&o.texture!=="R")||(o.liquid==="NTL"||o.liquid==="HTL")||o.sw_cough||o.sw_holding||o.sw_loss;
+ a.copd=/\bcopd\b/i.test(txt); a.depression=/\b(depress\w*|mdd)\b/i.test(txt); a.parkinsons=/parkinson/i.test(txt);
+ a.constipation=/constipat/i.test(txt); a.delirium=/delirium/i.test(txt); a.uti=/\b(uti|urinary tract inf\w*)\b/i.test(txt);
+ a.maln=/\b(spcm|mpcm|pcm|malnutrition|malnourish\w*)\b/i.test(txt); a.ftt=/\b(ftt|failure to thrive)\b/i.test(txt);
+ a.anorexia=/\banorexia\b/i.test(txt); a.cachexia=/cachexia/i.test(txt);
+ a.diuretic=RX_DIUR.test(rx); a.psych=RX_PSY.test(rx);
+ return a;
+}
+function effConds(o){const a=detect(o);Object.keys(st.condOv).forEach(k=>{a[k]=st.condOv[k]});return a}
+
+function labFlag(k,v,sex){
+ const R=S.refs;let r=null;
+ if(k==="hgb")r=sex==="M"?R.hgbM:R.hgbF; else if(k==="hct")r=sex==="M"?R.hctM:R.hctF; else if(k==="cr")r=sex==="M"?R.crM:R.crF; else r=R[k];
+ if(!r||v==null)return"";
+ if(k==="gfr")return v<r[0]?"L":"";
+ return v<r[0]?"L":v>r[1]?"H":"";
+}
+
+function compute(o){
+ const C={};const c=effConds(o);C.c=c;
+ C.hospice=!!o.hospice;
+ const ageRaw=String(o.age||"").trim();C.ageN=num(ageRaw);C.ageTxt=(C.ageN!=null&&C.ageN>89)||/\+/.test(ageRaw)?"90+":(C.ageN!=null?String(C.ageN):"__");
+ C.as=C.ageTxt+(o.sex||"");
+ C.older=C.ageN==null?true:C.ageN>=65;
+ C.wt=num(o.wt);C.ht=num(o.ht);C.kg=C.wt!=null?r1(C.wt/2.2):null;
+ C.bmi=C.wt&&C.ht?r1(703*C.wt/(C.ht*C.ht)):null;C.bmiT=C.bmi!=null?C.bmi.toFixed(1):"__";
+ if(C.bmi!=null){
+  if(C.older){C.bmiCls=C.bmi<23?"under":C.bmi<30?"normal":"over";C.bmiInt=C.bmi<23?"Underweight for Older Adult":C.bmi<30?"Normal for Older Adult":"Above Normal for Older Adult"}
+  else{C.bmiCls=C.bmi<18.5?"under":C.bmi<25?"normal":C.bmi<30?"over":"obese";C.bmiInt=C.bmi<18.5?"Underweight":C.bmi<25?"Normal":C.bmi<30?"Overweight":"Obese"}
+ }
+ C.obese30=C.bmi!=null&&C.bmi>=30;
+ /* weights */
+ const ad=o.adate?new Date(o.adate+"T12:00:00"):new Date();
+ C.wrows=(o.wtUTD?[]:st.wts).filter(w=>w.d&&num(w.w)!=null).map(w=>{const pw=num(w.w);const days=Math.round((ad-new Date(w.d+"T12:00:00"))/864e5);const ch=C.wt!=null?C.wt-pw:null;const pct=ch!=null?ch/pw*100:null;const win=days<=45?30:days<=135?90:days<=270?180:null;return {d:w.d,pw,days,ch,pct,win}}).sort((a,b)=>a.days-b.days);
+ C.wrows.forEach(r=>{r.txt=`${fmtMD(r.d)}: ${r1(r.pw)}#`+(r.ch!=null?` (${sgn(r.ch)}#/${sgn(r.pct)}% x ${r.win?r.win+"d":r.days+"d"})`:"")});
+ C.win={};const TH={30:5,90:7.5,180:10};
+ [30,90,180].forEach(w=>{const cands=C.wrows.filter(r=>r.win===w&&r.pct!=null);if(!cands.length)return;const r=cands.sort((a,b)=>Math.abs(a.days-w)-Math.abs(b.days-w))[0];C.win[w]={...r,sig:Math.abs(r.pct)>=TH[w]}});
+ C.sigLoss=Object.values(C.win).some(r=>r.sig&&r.pct<0);C.sigGain=Object.values(C.win).some(r=>r.sig&&r.pct>0);
+ const far=C.win[180]||C.win[90]||C.win[30];
+ C.trend=!far?"d. Unknown":Math.abs(far.pct)<3?"a. Stable":far.pct<0?"b. Weight Loss":"c. Weight Gain";
+ /* skin */
+ C.pi=!!o.sk_pi;C.sx=!!o.sk_sx;C.art=!!o.sk_art;C.fx=!!o.sk_fx;C.wound=C.pi||C.sx||C.art;
+ C.piHigh=C.pi&&["3","4","U"].includes(o.pistage);
+ /* intake & supplements */
+ C.intake=intakeLow(o.intake);C.intakeTxt=String(o.intake||"").trim();
+ C.cur=st.cur.map(r=>({p:S.products[r.p],f:r.f})).filter(r=>r.p);
+ C.neu=st.neu.map(r=>({p:S.products[r.p],f:r.f})).filter(r=>r.p);
+ const supKcal=a=>a.reduce((s,r)=>s+(num(r.p.kcal)||0)*(FREQN[r.f]||1),0), supPro=a=>a.reduce((s,r)=>s+(num(r.p.pro)||0)*(FREQN[r.f]||1),0);
+ /* tube feeding */
+ const tfF=o.tf_formula!==""&&o.tf_formula!=null?S.formulas[+o.tf_formula]:null;
+ if(tfF&&num(o.tf_rate)){const hrs=num(o.tf_hrs)||24,vol=r0(num(o.tf_rate)*hrs),fl=(num(o.tf_flush)||0)*(num(o.tf_flushx)||0);
+  C.tf={f:tfF,rate:num(o.tf_rate),hrs,vol,kcal:r0(vol*tfF.kpm),pro:r0(vol/1000*tfF.pro),fw:r0(vol*(tfF.fw/100)+fl),flush:fl}}
+ C.ivf=num(o.ivf);
+ /* diet */
+ C.diets=DIETS.filter(([k])=>o["diet_"+k]).map(([k])=>k);
+ C.dietSpelled=C.diets.length?C.diets.map(k=>DIETMAP[k]).join(", "):"__";
+ C.thera=C.diets.filter(k=>["CCD","NAS","HH","Renal","RenalHD"].includes(k));
+ C.dietOrder=`${C.dietSpelled} diet, ${TEX[o.texture]||"__"} texture, ${LIQ[o.liquid]||"__"} liquids`;
+ C.fr=num(o.fluidr);
+ /* labs */
+ C.labs={};LABS.forEach(([k])=>{const v=num(o["lab_"+k]);if(v!=null)C.labs[k]={v,t:String(o["lab_"+k]).trim(),f:labFlag(k,v,o.sex)}});
+ const L=C.labs,low=k=>L[k]&&L[k].f==="L",high=k=>L[k]&&L[k].f==="H";
+ C.lowHH=low("hgb")||low("hct");C.fluidLimited=!!(c.hd||c.chf||num(o.fluidr));C.highBUN=high("bun")&&!C.fluidLimited;C.highBUNany=high("bun");
+ C.mviOnMar=RX_MVI.test(o.rx||"")||C.cur.some(r=>/mvi|rena-?vite/i.test(r.p.name));
+ /* needs */
+ const kg=C.kg,why=[];C.need={};
+ if(kg){
+  if(C.obese30&&C.ht&&C.ageN!=null){
+   const cm=C.ht*2.54,ree=10*kg+6.25*cm-5*C.ageN+(o.sex==="M"?5:-161);let k=ree*1.2;const add=C.wound?250:0;k+=add;
+   C.need.kcalTxt=`MSJ ${r0(ree)}kcal × 1.2 activity${add?" + 250kcal (wound/PI)":""} = ${r0(k)}kcal/day (BMI ≥30)`;C.need.kcalLine=`${r0(k)}kcal/day`;C.need.kpk=`MSJ (${r1(k/kg)}kcal/kg)`;C.need.kcalHi=r0(k);C.need.kcalLo=r0(k);C.need.msj=true;
+  }else{
+   let lo=25,hi=30,why="maintenance";
+   if(c.hd){lo=30;hi=35;why="HD"}
+   else if(C.bmiCls==="under"||C.wound||C.fx||c.maln||o.gainGoal){lo=30;hi=35;why=[C.bmiCls==="under"&&"underweight",o.gainGoal&&"wt gain goal",C.wound&&(C.pi?"PI":"wound")+" healing",C.fx&&"fx healing",c.maln&&"malnutrition"].filter(Boolean).join("; ")}
+   else if(o.lossGoal&&(C.bmiCls==="over"||C.bmiCls==="obese")){lo=20;hi=25;why="overweight; wt loss goal"}
+   else if(C.bmiCls==="normal")why="normal BMI; maintenance";
+   C.need.kpk=`${lo}-${hi}kcal/kg (${why})`;C.need.kcalLo=r0(kg*lo);C.need.kcalHi=r0(kg*hi);C.need.kcalLine=`${C.need.kcalLo}-${C.need.kcalHi}kcal/day`;
+  }
+  let plo=1.0,phi=1.25,pwhy="older adult";
+  if(c.hd){plo=1.2;phi=1.3;pwhy="HD"}
+  else if(C.piHigh&&o.sk_multi){plo=1.5;phi=2.0;pwhy="multiple PI sites"}
+  else if(C.piHigh){plo=1.25;phi=1.5;pwhy="PI stage III-IV/unstageable"}
+  else if(C.wound||C.fx||c.maln){plo=1.2;phi=1.5;pwhy=[C.fx&&"fracture",C.sx&&"surgical wound",C.pi&&"PI",C.art&&"arterial wound",c.maln&&"malnutrition"].filter(Boolean).join("/")}
+  else if(c.ckd){plo=0.8;phi=1.0;pwhy="CKD not on dialysis"}
+  if(!C.older&&pwhy==="older adult"){plo=0.8;phi=1.0;pwhy="adult maintenance"}
+  C.need.pro=`${plo}-${phi}g/kg = ${r0(kg*plo)}-${r0(kg*phi)}g PRO/day (${pwhy})`;C.need.proLine=`${r0(kg*plo)}-${r0(kg*phi)}g PRO/day`;C.need.proLo=r0(kg*plo);
+  if(c.hd){C.need.fl="1000mL + urine output, or per Nephrology (HD)";C.need.flLine="1000mL + UOP (per Nephrology)"}
+  else if(c.chf){C.need.fl=`20-25mL/kg = ${r0(kg*20)}-${r0(kg*25)}mL/day (CHF)`;C.need.flLine=`${r0(kg*20)}-${r0(kg*25)}mL/day`}
+  else if(C.need.msj){C.need.fl=`1mL/kcal = ${C.need.kcalLo}mL/day (BMI ≥30)`;C.need.flLine=`${C.need.kcalLo}mL/day`}
+  else if(C.piHigh){C.need.fl=`35-40mL/kg = ${r0(kg*35)}-${r0(kg*40)}mL/day (PI stage III-IV/unstageable)`;C.need.flLine=`${r0(kg*35)}-${r0(kg*40)}mL/day`}
+  else if(c.uti){C.need.fl=`35mL/kg = ${r0(kg*35)}mL/day (recent UTI)`;C.need.flLine=`${r0(kg*35)}mL/day`}
+  else{const lo=Math.max(1500,r0(kg*30)),hi=Math.max(lo,r0(kg*35));C.need.fl=`30-35mL/kg = ${lo}-${hi}mL/day (min 1500mL)`;C.need.flLine=`${lo}-${hi}mL/day`}
+  if(C.fr)C.need.frNote=`Fluid restriction ordered: ${C.fr}mL/day (supplement volume counts)`;
+ }
+ /* provision estimate */
+ C.prov=null;
+ if(C.tf){C.prov={k:C.tf.kcal+supKcal(C.cur),p:C.tf.pro+supPro(C.cur),src:"TF"}}
+ else if(C.intake!=null){C.prov={k:r0(2000*C.intake/100)+supKcal(C.cur),p:r0(90*C.intake/100)+supPro(C.cur),src:"PO"}}
+ C.meets=C.prov&&C.need.kcalLo?(C.prov.k>=C.need.kcalLo&&(!C.need.proLo||C.prov.p>=C.need.proLo)):null;
+ C.inadequate=C.intake!=null&&C.intake<75&&!C.tf;
+ C.newK=supKcal(C.neu);C.newP=supPro(C.neu);
+ return C;
+}
+
+/* ================= PES ================= */
+const PES_LIB={
+ "NI-5.1":{name:"Increased nutrient needs (NI-5.1)",prob:"j",rel:"increased demands for energy and protein"},
+ "NI-2.1":{name:"Inadequate oral intake (NI-2.1)",prob:"j",rel:"Decreased ability to consume sufficient energy"},
+ "NC-3.1":{name:"Underweight (NC-3.1)",prob:"j",rel:"Inadequate energy intake"},
+ "NC-2.2":{name:"Altered nutrition-related laboratory values (NC-2.2)",prob:"j",rel:"Renal dysfunction"},
+ "NI-5.3":{name:"Decreased nutrient needs (NI-5.3)",prob:"j",rel:"Heart failure"},
+ "NC-1.1":{name:"Swallowing difficulty (NC-1.1)",prob:"j",rel:"Neurological or physical changes affecting swallowing"},
+ "NC-3.3":{name:"Overweight/obesity (NC-3.3)",prob:"j",rel:"Limited physical activity"},
+ "NONE":{name:"None r/t Hospice",rel:"",prob:""}
+};
+function pesCandidates(o,C){
+ const c=C.c,a=[];
+ if(C.hospice)return["NONE"];
+ if(C.wound||C.fx)a.push("NI-5.1");
+ if(C.intake!=null&&C.intake<75&&!C.tf)a.push("NI-2.1");
+ if(C.bmiCls==="under"&&!C.wound)a.push("NC-3.1");
+ const ab=Object.entries(C.labs).filter(([k,v])=>v.f&&["bun","cr","gfr","glu","a1c","k","phos"].includes(k));
+ if(ab.length)a.push("NC-2.2");
+ if(c.chf||c.ckd)a.push("NI-5.3");
+ if((c.dysphagia&&(o.sw_cough||o.sw_holding||o.sw_loss))||o.texture==="NPO"||C.tf)a.push("NC-1.1");
+ if(C.obese30&&["wc","bed"].includes(o.mobility))a.push("NC-3.3");
+ if(!a.length)a.push(C.obese30?"NC-3.3":"NI-5.1");
+ return [...new Set(a)];
+}
+function pesAuto(code,o,C){
+ const c=C.c;let rel=(PES_LIB[code]||{}).rel||"",aeb="";
+ if(code==="NI-5.1"){const w=[C.pi&&("PI"+(o.site?" ("+o.site+")":(o.pistage?" stage "+o.pistage:""))),C.sx&&"surgical wound",C.art&&"arterial wound",C.fx&&"fracture"].filter(Boolean).join("; ");const wd=C.pi||C.sx||C.art;const why=wd&&C.fx?"wound and fracture healing":wd?"wound healing":C.fx?"fracture healing":"healing";aeb=w?`${w}; increased estimated energy and protein needs r/t ${why}`+(C.meets===false?"; current intake below estimated needs":""):""}
+ if(code==="NI-2.1")aeb=`Intake ~${C.intakeTxt||"__"}% of meals per chart`+(o.appetite&&/poor|fair|variable/i.test(o.appetite)?`; ${o.appetite.toLowerCase()} appetite`:"")+(C.sigLoss?"; significant wt loss":"");
+ if(code==="NC-3.1")aeb=`BMI ${C.bmiT} (${C.bmiInt||"__"})`;
+ if(code==="NC-2.2"){rel=c.ckd||c.hd?"Renal dysfunction":c.dm?"Endocrine dysfunction":rel;aeb=Object.entries(C.labs).filter(([k,v])=>v.f&&k!=="hgb"&&k!=="hct"&&k!=="alb").map(([k,v])=>`${(LABS.find(x=>x[0]===k)||[k,k])[1]} ${v.t}${v.f}`).join(", ")}
+ if(code==="NI-5.3"){rel=c.chf?"Heart failure":"Renal dysfunction";aeb=c.chf?"Dx of CHF"+(C.fr?`; ${C.fr}mL fluid restriction`:""):"Dx of CKD; protein needs adjusted for renal function"}
+ if(code==="NC-1.1")aeb=[o.texture&&o.texture!=="R"&&TEX[o.texture]+" texture",["NTL","HTL"].includes(o.liquid)&&LIQ[o.liquid]+" liquids",[o.sw_cough&&"coughing",o.sw_holding&&"holding/pocketing",o.sw_loss&&"loss of solids"].filter(Boolean).join("/"),C.tf&&"TF dependence"].filter(Boolean).join("; ")+" per SLP";
+ if(code==="NC-3.3")aeb=`BMI ${C.bmiT} (${C.bmiInt||"__"}); physical disability or limitation (${o.mobility==="bed"?"bed/chair bound":o.mobility==="wc"?"wheelchair":"limited mobility"})`;
+ return {rel,aeb};
+}
+
+/* ================= text builders ================= */
+function supLine(r,route){const p=r.p;const ps=perServ(p);const po=["ONS","Modular","Vitamin"].includes(p.type)?" PO":"";return `+ ${p.name}${po} ${r.f}${ps?" ("+ps+")":""}`}
+function lines(...a){return a.filter(x=>x!=null&&x!==false&&x!=="").map(x=>x==="¶"?"":x).join("\n")}
+
+function secC(o,C){
+ const c=C.c,box=[["a","Anorexia",c.anorexia],["b","Cachexia",c.cachexia],["c","Failure to Thrive",c.ftt],["d","ESRD/Dialysis",c.hd],["e","COPD",c.copd],["f","Advanced Dementia",c.dementia],["g","Alzheimer's Disease",c.alz],["h","Depression",c.depression],["i","Parkinson's Disease",c.parkinsons],["j","Constipation",c.constipation],["k","Delirium",c.delirium],["l","Dysphagia",c.dysphagia],["m","CHF",c.chf],["n","Hospice Care/Comfort Care/Palliative Care",C.hospice]];
+ const meds=String(o.rx||"").split(/[\n,;]+/).map(s=>s.trim()).filter(Boolean).map(m=>{const hit=FDI.find(([re])=>re.test(m));const name=m.charAt(0).toUpperCase()+m.slice(1);return hit?`${name} (${hit[1]})`:name});
+ return lines("1a. "+(box.filter(b=>b[2]).map(b=>"☑ "+b[0]+". "+b[1]).join("  ")||"(none checked)"),"2. Pertinent Medications w/ Potential FDI: "+(meds.join(", ")||"__"));
+}
+function secE(o,C){
+ const L=C.labs,v=k=>L[k]?(L[k].t+(L[k].f||"")):null;
+ const p1=[(v("hgb")||v("hct"))&&`H/H ${v("hgb")||"x"}/${v("hct")||"x"}`,v("alb")&&`Alb ${v("alb")}`,(v("bun")||v("cr"))&&`BUN/Cr ${v("bun")||"x"}/${v("cr")||"x"}`,v("na")&&`Na ${v("na")}`].filter(Boolean).join(" ");
+ const p2=[["cl","Cl"],["k","K+"],["glu","BG"],["a1c","A1c"],["wbc","WBC"],["co2","CO2"],["plt","Platelets"],["mg","Mg"],["phos","Phos"],["gfr","GFR"]].map(([k,l])=>v(k)&&`${l} ${v(k)}`).filter(Boolean).join(" ")+(o.labOther?" "+o.labOther:"");
+ const c=C.c,I=[];const any=Object.keys(L).length;
+ if(C.lowHH)I.push(C.mviOnMar?"Low H/H - receiving MVI on MAR":"Low H/H - REC to consider MVI/Mineral supplementation");
+ if(L.alb&&L.alb.f==="L")I.push("Low Alb, likely r/t inflammation");
+ if(L.bun&&L.bun.f==="H")I.push((c.ckd||c.hd)?"Elevated BUN r/t renal function":"Elevated BUN, may indicate dehydration - encourage fluids");
+ if(L.cr&&L.cr.f==="H")I.push("Elevated Cr"+((c.ckd||c.hd)?" r/t "+(c.hd?"ESRD":"CKD"):" - monitor renal function"));
+ if(L.gfr&&L.gfr.f==="L")I.push("Low GFR"+((c.ckd||c.hd)?" r/t "+(c.hd?"ESRD":"CKD"):""));
+ if((L.glu&&L.glu.f==="H")||(L.a1c&&L.a1c.f==="H"))I.push("Elevated BG/A1c"+(c.dm?" r/t DM, managed per MD":" - no DM dx; monitor"));
+ if(L.k&&L.k.f)I.push(`${L.k.f==="L"?"Low":"Elevated"} K+`+(L.k.f==="L"&&c.diuretic?" likely r/t diuretic":"")+" - monitor");
+ if(L.na&&L.na.f)I.push(`${L.na.f==="L"?"Low":"Elevated"} Na - monitor hydration`);
+ ["wbc","plt","co2","cl","mg","phos"].forEach(k=>{if(L[k]&&L[k].f)I.push(`${L[k].f==="L"?"Low":"Elevated"} ${(LABS.find(x=>x[0]===k)||[k,k])[1]}`)});
+ const interp=!any?"No recent labs available":I.length?I.join("; ")+". Otherwise, WNL":"WNL";
+ return lines("1. Lab Data Date: "+(o.labdate?fmtMD(o.labdate)+"/"+o.labdate.slice(0,4):"__"),"2. "+(p1||"No labs"),p2?"2a. "+p2:"","3. Interpretation: "+interp);
+}
+function secF(o,C){
+ const W=w=>C.win[w];const ex=w=>W(w)?(W(w).sig?"Significant":"Non Sig"):"UTD, PTA";const v=w=>W(w)?`${r1(W(w).pw)}# (${sgn(W(w).ch)}#/${sgn(W(w).pct)}%)`:"N/A";
+ return lines(`1. Height: ${C.ht??"__"}"`,`2. Weight: ${C.wt??"__"}#`,`3. UBW: ${o.ubw||(o.wtUTD?"UTD, PTA":"UTD")}`,`4. Weight x 30 Days: ${v(30)}`,`4a. Explain: ${ex(30)}`,`5. Weight x 90 Days: ${v(90)}`,`5a. Explain: ${ex(90)}`,`6. Weight x 180 Days: ${v(180)}`,`7. Weight Trend (6 mo): ${C.trend}`,`7b. Weight Change(s) Possible Cause: ${C.sigLoss||C.sigGain?"__ (RD to specify)":(o.wtUTD||!C.wrows.length?"UTD, PTA":"N/A")}`,`8. BMI: ${C.bmiT}`,`8a. Interpretation: ${C.bmiInt||"__"}`,`9. Fluid Status: ${o.edema&&o.edema!=="none"?"b. Edema ("+o.edema+")":"a. Normal"}`,C.wrows.length?"\nPrior wts:\n"+C.wrows.map(r=>r.txt).join("\n"):"");
+}
+function secG(o,C){
+ const n=C.need;if(!C.kg)return"Enter weight (and height) to calculate.";
+ const meets=C.meets==null?"__":C.meets?"a. Yes":"b. No";
+ return lines(`1. Weight: ${C.wt}# = ${C.kg}kg`,`1a. Kcal/kg: ${n.kpk}`,n.msj?`    ${n.kcalTxt}`:"",`2. Total Kcal/Day: ${n.kcalLine}`,`3. Protein: ${n.pro}`,`4. Fluids: ${n.fl}`,n.frNote?`    ${n.frNote}`:"",`5. Appropriateness of Diet/TF/TPN: ${o.newDiet?"b. No (diet change recommended)":"a. Yes"}`,`6. Meets estimated needs: ${meets}`,C.meets===false?`6a. Explain: ${C.tf?"TF provision":"Intake ~"+(C.intakeTxt||"__")+"% of meals"} est. ~${C.prov.k}kcal/${C.prov.p}g PRO, below estimated needs${C.neu.length?"; "+C.neu.map(r=>r.p.name+" "+r.f).join(", ")+" added (+"+r0(C.newK)+"kcal/"+r0(C.newP)+"g PRO/day)":"; interventions per Sect. J"}`:"",`7. TF resuming oral feeding: N/A`,C.tf?`\nEN: ${C.tf.f.name} ${C.tf.vol}mL ${C.tf.hrs>=24?"continuous":"x "+C.tf.hrs+"hr"} via G-Tube @ ${C.tf.rate}mL/hr; Totals: volume ${C.tf.vol}mL/day, ${C.tf.kcal}kcal/day (${r1(C.tf.kcal/C.kg)}kcal/kg), ${C.tf.pro}g PRO/day (${r1(C.tf.pro/C.kg)}g/kg), free water ${C.tf.fw}mL/day (${r1(C.tf.fw/C.kg)}mL/kg)${C.need.kcalLo?", meeting "+r0(C.tf.kcal/C.need.kcalLo*100)+"% of estimated kcal need":""}`:"");
+}
+function secI(o,C){
+ const p=st.pes;if(p.code==="NONE")return"1. Problem: None r/t Hospice";
+ const lib=PES_LIB[p.code]||{};
+ return lines(`1. Problem: ☑ j. Other`,`1a. Other: ${lib.name||"__"}`,`1b. Related to: ${p.rel||"__"}`,`1c. As Evidenced By: ${p.aeb||"__"}`);
+}
+function comments(o,C){
+ const c=C.c,P=[];const dxs=o.dx||"__",pm=o.pmhx||"__";
+ /* 1 opener */
+ let p1;
+ if(o.atype==="readm")p1=`${C.as} readmitted to facility s/p hospitalization Dx: ${dxs}, screened by RD for readmission nutrition assessment. PMHx: ${pm}`;
+ else if(o.atype==="annual"||o.atype==="sc")p1=`${C.as} LTC resident of facility, screened by RD for ${o.atype==="annual"?"annual":"significant change"} nutrition assessment. Dx/PMHx: ${[o.dx,o.pmhx].filter(Boolean).join(", ")||"__"}`;
+ else if(o.source==="direct")p1=`${C.as} admitted to facility, screened by RD for initial nutrition assessment. Dx: ${dxs}. PMHx: ${pm}`;
+ else p1=`${C.as} admitted to facility s/p hospitalization Dx: ${dxs}, screened by RD for initial nutrition assessment. PMHx: ${pm}`;
+ if(C.hospice)p1+=`\nCurrently under hospice/comfort care; decline predicted and can be unavoidable as condition progresses. Nutrition goals to remain comfort-focused`;
+ P.push(p1);
+ /* 2 weight */
+ const adm=o.atype==="adm"||o.atype==="readm";let p2=`CBW ${C.wt??"__"}#, BMI ${C.bmiT} (${C.bmiInt||"__"}).`;
+ if(o.ubw)p2+=` UBW ${o.ubw}${/per/i.test(o.ubw)?"":" per available wt hx"}.`;
+ if(C.hospice)p2+=" No routine weights per comfort care plan.";
+ else if(!C.wrows.length)p2+=" Wt hx unavailable, UTD applicable wt changes PTA."+(adm?" Will monitor wts weekly x4.":" Will monitor wt trends.");
+ else{const sig=[30,90,180].map(w=>C.win[w]).filter(r=>r&&r.sig);
+  p2+=sig.length?" "+sig.map(r=>`Significant wt ${r.pct<0?"loss":"gain"} of ${Math.abs(r1(r.ch))}#/${Math.abs(r1(r.pct))}% x ${r.win}d noted`).join("; ")+".":" Wt changes non-significant per available wt hx.";
+  p2+=adm?" Will monitor wts weekly x4.":" Will monitor wt trends."}
+ P.push(p2);
+ /* 3 diet / intake */
+ const L3=[];let s=`Diet: ${C.dietSpelled}, ${TEX[o.texture]||"__"} texture, ${LIQ[o.liquid]||"__"} liquids.`;
+ if(C.fr)s+=` ${C.fr}mL fluid restriction.`;
+ if(C.cur.length)s+=` Currently receiving ${C.cur.map(r=>`${r.p.name} ${r.f}${perServ(r.p)?" ("+perServ(r.p)+")":""}`).join(", ")}.`;
+ if(C.tf)s+=` ${C.tf.f.name} @ ${C.tf.rate}mL/hr x ${C.tf.hrs}hr via G-Tube (${C.tf.kcal}kcal/${C.tf.pro}g PRO/day).`;
+ if(C.ivf||o.ivfDesc)s+=` Receiving IVF${o.ivfDesc?" ("+o.ivfDesc+")":""}${C.ivf?" ~"+C.ivf+"mL/day":""}.`;
+ if(o.appetite)s+=` Appetite ${o.appetite.toLowerCase()}.`;
+ const woundMod=C.wound?C.neu.filter(r=>r.p.type==="Modular"):[];
+ const food=C.neu.filter(r=>["Fortified","Nourishment"].includes(r.p.type));
+ const ons=C.neu.filter(r=>["ONS"].includes(r.p.type)||(r.p.type==="Modular"&&!woundMod.includes(r)));
+ if(C.intake!=null&&!C.tf){
+  if(C.intake>=75)s+=` Intake ~${C.intakeTxt}% of meals per chart, likely meeting estimated needs.`;
+  else{s+=` Intake ~${C.intakeTxt}% of meals per chart; PO intakes likely inadequate to meet estimated needs`;
+   if(food.length){s+=`; will offer fortified foods/nourishments:`;L3.push(s);food.forEach(r=>L3.push(supLine(r)));s=""}
+   if(ons.length){const t=(s?s+"; ":"")+"resident may benefit from additional calories & PRO via ONS:";L3.push(t);ons.forEach(r=>L3.push(supLine(r)));s=""}
+   if(s)s+="; __ add ONS/fortified food (see Suggestions)";
+  }
+ }else if(food.length||ons.length){L3.push(s+" New orders:");[...food,...ons].forEach(r=>L3.push(supLine(r)));s=""}
+ const T=[],why=(name,dx)=>dx?`Therapeutic diet (${name}) indicated 2/2 ${dx}`:`Therapeutic diet (${name}) indicated 2/2 __ (no supporting dx found - verify or liberalize)`;
+ const ed=o.edema&&o.edema!=="none";
+ if(C.diets.includes("CCD"))T.push(why("Consistent Carbohydrate",c.dm?"DM":""));
+ if(C.diets.includes("NAS"))T.push(why("No Added Salt",[c.chf&&"CHF",c.htn&&"HTN",ed&&"edema",c.liver&&"liver disease/ascites"].filter(Boolean).join("/")));
+ if(C.diets.includes("HH"))T.push(why("Heart Healthy",c.cardiac?(c.chf?"CHF":"cardiac hx/HLD"):""));
+ if(C.diets.includes("Renal")||C.diets.includes("RenalHD"))T.push(why("Renal",c.hd?"ESRD on HD":c.ckd?"CKD":""));
+ const tline=T.join(". ");
+ const rest=[s,o.newDiet?`+ Diet change: ${o.newDiet}`:"",tline?tline+".":"",`${TEETH[o.teeth]||"Own teeth"}; ${ASSIST[o.assist]||ASSIST.indep}${o.adaptive?"; uses adaptive equipment"+(o.adaptiveType?" ("+o.adaptiveType+")":""):""}.`,
+  (o.sw_cough||o.sw_holding||o.sw_loss)?`${(t=>t.charAt(0).toUpperCase()+t.slice(1))([o.sw_cough&&"coughing",o.sw_holding&&"holding/pocketing",o.sw_loss&&"loss of solids"].filter(Boolean).join(", "))} noted per SLP exam - defer to SLP for any needed texture/liquid changes.${o.sw_pain?" C/o pain with chewing/swallowing.":""}`:(o.sw_pain?"C/o pain with chewing/swallowing; will monitor intake and defer to MD/SLP as indicated.":"No chewing/swallowing difficulties noted."),"No n/v/d/c reported at this time."].filter(Boolean);
+ if(L3.length)P.push(L3.join("\n")+"\n"+rest.join(" ").trim());else P.push(rest.join(" ").trim());
+ /* 4 skin / labs / meds */
+ const L4=[];
+ if(C.wound){let sk=`Skin/Wound notes reviewed: ${o.site||(C.pi?"PI"+(o.pistage?" stage "+o.pistage:""):C.sx?"surgical wound":"arterial wound")}`;if(woundMod.length){L4.push(sk+"; may benefit from addition of protein modular r/t wound healing:");woundMod.forEach(r=>L4.push(supLine(r)))}else L4.push(sk)}
+ else L4.push(o.sk_intact?"Skin intact per skin/wound notes":"Skin/Wound notes reviewed: __ (check Intact or a wound type)");
+ L4.push("Labs reviewed, refer to Sect. E");
+ if(o.nc_recMvi)L4.push("*REC MVI/Mineral supplementation");
+ if(o.nc_hydr||C.highBUN)L4.push(`*${S.bun}${C.highBUN?" r/t elevated BUN":""}`);
+ if(o.nc_recLabs)L4.push("*REC CBC/BMP");
+ L4.push("Meds reviewed, refer to Sect. C2");
+ if(o.nc_recMed)L4.push("*REC provider review of medications");
+ P.push(L4.join("\n"));
+ const mna=num(o.mna);
+ if(mna!=null&&mna<=7&&!C.wrows.length&&!o.nfpe)P.push(`MNA-SF ${mna} (malnourished range); ASPEN criteria cannot be fully applied (no wt hx or NFPE available). ++ NFPE at next visit`);
+ if(o.rdnotes&&o.rdnotes.trim())P.push(o.rdnotes.trim());
+ P.push("Will monitor all relevant nutrition parameters, adjusting interventions accordingly.\nRD to remain available PRN");
+ return P.join("\n\n");
+}
+function recs(o,C){
+ const R=[];
+ if(o.newDiet)R.push(`++ Diet: ${o.newDiet}`);
+ C.neu.forEach(r=>{const po=["ONS","Modular","Vitamin"].includes(r.p.type)?" PO":"";R.push(`++ ${r.p.name}${po} ${r.f}`)});
+ if(o.nc_wkwt&&!C.hospice)R.push("++ Weekly wt x4");
+ if(o.nc_nfpeNext)R.push("++ NFPE at next visit");
+ if(o.nc_hydr||C.highBUN)R.push(`++ ${S.bun}`);
+ if(o.nc_recMvi)R.push("REC MVI/Mineral supplementation");
+ if(o.nc_recLabs)R.push("REC CBC/BMP");
+ if(o.nc_recMed)R.push("REC provider med review");
+ String(o.newOther||"").split(/\n/).map(s=>s.trim()).filter(Boolean).forEach(l=>R.push(l));
+ return R.join("\n");
+}
+function carePlan(o,C){
+ const c=C.c;const dxList=[o.dx,o.pmhx].filter(Boolean).join(", ")||"__";
+ if(C.hospice){
+  const et=["Terminal Condition","Comfort Care",C.intake!=null&&C.intake<25&&"Average meal intake <25%",(o.sw_cough||o.sw_holding||o.sw_loss||c.dysphagia)&&"Chewing & swallowing problems",C.sigLoss&&"Clinically Unavoidable Weight Loss",c.constipation&&"Constipation treated with Laxatives as Rx",o.assist==="dep"&&"Total dependence of ADL",C.wound&&"Poor skin turgor/Skin breakdown"].filter(Boolean);
+  return lines("FOCUS:",`${S.focus} Dx (${dxList}), ${et.join(", ")}`,"¶","GOALS:","Resident will have good tolerance of "+(o.texture&&o.texture!=="R"?"modified":"regular")+" diet through review",["NTL","HTL"].includes(o.liquid)?"Resident will have good tolerance of thickened liquids through review":"Resident will have good tolerance of regular liquids through review","Resident will receive assistance with food/fluids as needed through review","¶","INTERVENTIONS:","Monitor BM","Monitor chew/swallow & modify consistency as needed","Monitor skin status","Provide family support/education re palliative nutrition/hydration","Provide favorite foods/beverages","Provide mouth care","Provide necessary assistance at meals","Provide small portion meals","Resident will not be fed if lethargic","¶","J.6 checkboxes: none (hospice)");
+ }
+ const et=[];
+ if(C.bmiCls==="under")et.push("Low BMI for Age/Height");if(C.obese30)et.push("BMI > 30");
+ if(C.intake!=null&&C.intake<75&&!C.tf)et.push(`Intake ~${C.intakeTxt}% of meals`);
+ if(C.sigLoss)et.push("Significant Weight Loss");if(c.maln)et.push("Malnutrition Diagnosis");
+ if(C.pi)et.push(`Presence of Pressure Injury (${o.site||"stage "+(o.pistage||"__")})`);
+ if(C.sx)et.push(o.atype==="adm"?"Presence of Surgical Wounds Upon Admission":"Other (surgical wound)");
+ if(C.art)et.push("Other (arterial wound)");
+ if(o.texture&&o.texture!=="R")et.push("Modified Consistency Diet");if(["NTL","HTL"].includes(o.liquid))et.push("Thickened Liquids");
+ if(o.sw_cough||o.sw_holding||o.sw_loss)et.push("Swallowing Difficulty");if(o.sw_holding)et.push("Pocketing Foods");if(o.sw_pain)et.push("Pain (chewing/swallowing)");if(o.appetite==="Poor")et.push("Poor Appetite");
+ if(o.teeth==="edent")et.push("Missing/Broken Teeth/Edentulous");
+ if(["supv","mod","max"].includes(o.assist))et.push("Needs Assistance/Cueing");if(o.assist==="dep")et.push("Total Dependence for Eating/Drinking");
+ if(c.hd)et.push("Hemodialysis therapy");if(C.fr)et.push("Fluid Restriction");
+ if(c.diuretic)et.push("Use of Diuretics");if(c.psych)et.push("Use of Psychotropic Agents");
+ if(c.depression)et.push("Depression");if(c.constipation)et.push("Constipation");if(C.tf)et.push("Tube Feeding");
+ const driver=c.hd?"HD fluid shifts":c.diuretic?"diuretic use":C.highBUN?"elevated BUN":["max","dep"].includes(o.assist)?"dependence for fluids":["NTL","HTL"].includes(o.liquid)?"thickened liquids":C.older?"advanced age":"acute illness";
+ const focus=`${S.focus} Dx (${dxList}), Dehydration risk d/t (${driver})${et.length?", "+et.join(", "):""}`;
+ const G=[];const w=C.wt;
+ if(w!=null){
+  if(o.gainGoal||(C.bmi!=null&&C.bmi<18))G.push("Resident will gain 1-2# per month through review");
+  else if(C.bmiCls==="under"||C.sigLoss)G.push(`Resident will maintain ${r0(w)}-${r0(w+5)}# with no further loss through review`);
+  else if(o.lossGoal&&(C.bmiCls==="over"||C.bmiCls==="obese"))G.push("Resident will lose 1-2# per month through review");
+  else if(C.bmiCls==="over"||C.bmiCls==="obese")G.push(`Resident will maintain ${r0(w)}# with no further gain through review`);
+  else G.push(`Resident will maintain ${r0(w-5)}-${r0(w+5)}# (CBW +/- 5#) through review`);
+ }else G.push("Resident will maintain weight +/- 5# through review");
+ G.push("Resident will be free from s/s of dehydration through review","Resident will be free from abnormal bowel movement through review");
+ if(C.pi)G.push("Pressure injury will show signs of improvement/healing through review");
+ if(C.sx)G.push("Surgical wound will heal without complication through review");
+ if(o.edema&&o.edema!=="none")G.push("Edema will subside through review");
+ if(o.sw_cough||o.sw_holding||o.sw_loss||["NTL","HTL"].includes(o.liquid))G.push("Resident will be free from s/s of aspiration through review");
+ const adm=o.atype==="adm"||o.atype==="readm";
+ const dietI=S.dietw==="full"?`Provide diet as prescribed: ${C.dietOrder}`:(C.thera.length?"Provide therapeutic diet as prescribed":"Provide diet as prescribed");
+ const I=["Allow resident to eat at own pace","Educate resident/family on diet as needed",S.pref,"Monitor for s/s of dehydration","Monitor bowel movements","Monitor labs as available","Monitor oral intake of food and fluids","Monitor skin integrity",adm?"Monitor weight weekly x4, then per facility protocol":"Monitor weight per facility protocol",dietI];
+ const all=[...C.cur,...C.neu];const has=t=>all.some(r=>t.includes(r.p.type));const medpass=all.some(r=>r.p.medpass);
+ if(C.fr)I.push(`Fluid restriction as ordered (${C.fr}mL/day); distribute between meals and med pass`);
+ if(o.allergies&&!o.nkfa)I.push(`Food allergy: ${o.allergies} - noted in diet profile`);
+ if(o.sw_cough||o.sw_holding||o.sw_loss||["NTL","HTL"].includes(o.liquid))I.push("Aspiration precautions per SLP");
+ if(!C.fr&&!c.hd&&!c.chf&&(c.diuretic||C.highBUN||o.nc_hydr))I.push("Encourage >8 cups of fluid/day");
+ if(medpass)I.push("Provide Med Pass program as ordered");
+ if(o.nc_hydr||C.highBUN)I.push(S.bun);
+ if(o.adaptive)I.push(`Provide adaptive equipment at meals${o.adaptiveType?" ("+o.adaptiveType+")":""}`);
+ if(o.assist==="supv")I.push("Provide cueing/encouragement at meals");
+ if(has(["Fortified"]))I.push("Provide fortified foods as ordered");
+ if(c.constipation)I.push("Offer high-fiber foods as tolerated");
+ if(["mod","max","dep"].includes(o.assist))I.push(`Provide necessary assistance at meals (${ASSIST[o.assist]})`);
+ if(has(["Nourishment"]))I.push("Provide nourishments as ordered");
+ if(all.some(r=>["ONS","Modular"].includes(r.p.type)&&!r.p.medpass))I.push("Provide oral supplements as ordered");
+ if(c.constipation)I.push("Offer prune juice/prunes");
+ const j6=["a","e","f","h","j","k"];if(all.some(r=>["ONS","Modular","Nourishment","Fortified"].includes(r.p.type)&&!r.p.medpass))j6.push("b");if(medpass)j6.push("c");if(Object.keys(C.labs).length)j6.push("l");if(["supv","mod","max","dep"].includes(o.assist))j6.push("m");
+ return lines("FOCUS:",focus,"¶","GOALS:",...G,"¶","INTERVENTIONS:",...I,"¶","J.6 checkboxes: "+[...new Set(j6)].sort().join(", "));
+}
+function progressNote(o,C,rec){
+ const tn={adm:"Admission",readm:"Readmission",annual:"Annual",sc:"Significant change"}[o.atype]||"Admission";
+ const first=`${tn} nutrition assessment complete. Please refer to eval for full details.`;
+ if(S.pn==="plan"){const pl=rec.split("\n").filter(Boolean).map(l=>{const m=C.neu.find(r=>l.includes(r.p.name));return m&&perServ(m.p)?`${l} (${perServ(m.p)})`:l});return lines(first,pl.length?"Plan:":"",...pl,"¶","RD to follow and remain available PRN")}
+ return lines(first,"¶","RD to follow and remain available PRN");
+}
+function orderItems(o,C){
+ const T=[];
+ if(o.newDiet)T.push({k:"diet",b:"pcc",t:`Diet order: ${o.newDiet}`});
+ C.neu.forEach((r,i)=>T.push({k:"n"+i+r.p.name,b:r.p.where==="MT"?"mt":"pcc",t:`${r.p.name} ${r.f}${perServ(r.p)?" ("+perServ(r.p)+")":""}`}));
+ if(o.nc_wkwt&&!C.hospice)T.push({k:"wkwt",b:"pcc",t:"Weekly wt x4"});
+ if(o.nc_hydr||C.highBUN)T.push({k:"hydr",b:"pcc",t:S.bun});
+ if(o.nc_recMvi)T.push({k:"recMvi",b:"nur",t:"REC MVI/Mineral supplementation"});
+ if(o.nc_recLabs)T.push({k:"recLabs",b:"nur",t:"REC CBC/BMP"});
+ if(o.nc_recMed)T.push({k:"recMed",b:"nur",t:"REC provider med review"});
+ String(o.newOther||"").split(/\n/).map(s=>s.trim()).filter(Boolean).forEach((l,i)=>T.push({k:"o"+i+l.slice(0,20),b:/^rec\b/i.test(l)?"nur":"pcc",t:l}));
+ return T;
+}
+function considerations(o,C){
+ const c=C.c,L=[];
+ if(C.kg){L.push(`Weight basis: CBW ${C.wt}# = ${C.kg}kg (actual body weight)`);L.push(`Kcal: ${C.need.msj?C.need.kcalTxt:C.need.kpk}`);L.push(`Protein: ${C.need.pro}`);L.push(`Fluids: ${C.need.fl}`)}
+ else L.push("⚠ No weight entered - needs can't be calculated");
+ if(!C.ht)L.push("⚠ No height entered - BMI not calculated");
+ if(C.ivf)L.push(`IVF ~${C.ivf}mL/day counts toward fluid needs (${C.need.flLine||"__"})`);
+ if(C.prov)L.push(`Est. provision: ${C.prov.src==="TF"?"TF":"PO ~"+C.intakeTxt+"% × 2000kcal/90g PRO baseline"}${C.cur.length?" + current supplements":""} ≈ ${C.prov.k}kcal/${C.prov.p}g PRO → ${C.meets?"meets":"below"} estimated needs${C.neu.length?`; new orders add ~${r0(C.newK)}kcal/${r0(C.newP)}g PRO/day`:""}`);
+ if(C.meets===false&&!C.neu.length&&!C.hospice)L.push("⚠ G.6 = No but no new supplement/fortified food in NEW / ADD - care plan needs a matching intervention");
+ if(C.diets.includes("CCD")&&!c.dm)L.push("⚠ Consistent Carbohydrate diet without DM dx - consider liberalizing (least restrictive diet)");
+ if(C.diets.includes("NAS")&&!c.chf&&!(o.edema&&o.edema!=="none"))L.push("⚠ NAS without HF/edema - consider liberalizing");
+ if(c.hd&&!C.diets.some(d=>d==="Renal"||d==="RenalHD"))L.push("⚠ HD flagged but no Renal diet selected");
+ if(c.ckd&&(C.wound||C.fx))L.push("⚠ CKD + wound/fracture: protein set for healing - confirm vs. renal function/MD plan");
+ if(c.ckd&&!C.wound&&!C.fx)L.push("CKD (not on HD): protein 0.8-1.0g/kg (older adult); cheat sheet range 0.6-0.8 if stricter restriction intended");
+ if(C.obese30)L.push("BMI ≥30: MSJ × 1.2 used; protein on actual body weight - adjust if clinically high");
+ if(C.labs.gfr&&C.labs.gfr.v>150)L.push("⚠ GFR value looks implausible - re-check");
+ if(C.bmi!=null&&(C.bmi<12||C.bmi>70))L.push("⚠ BMI looks implausible - re-check height/weight");
+ if(o.nc_recMvi&&C.mviOnMar)L.push("⚠ REC MVI selected but MVI already on med list - remove REC");
+ if(C.lowHH&&!C.mviOnMar&&!o.nc_recMvi)L.push("Low H/H without MVI on MAR - consider REC MVI/Mineral supplementation");
+ if(C.neu.some(r=>/juven/i.test(r.p.name))&&C.pi)L.push("Juven/zinc/vit C not default for PI per 2026 guideline - confirm intent");
+ if(C.neu.some(r=>/thrive/i.test(r.p.name)))L.push("Thrive gelato is costly - only when specifically requested");
+ if(C.neu.some(r=>r.p.medpass))L.push("TwoCal/MedPass: give between meals; continue ≥4 weeks before re-eval");
+ if(st.pes.code&&st.pes.code!=="NONE")L.push(`PES 1b: verify "${st.pes.rel}" against the eNCPT etiology library`);
+ if(C.sigLoss)L.push("Significant wt loss: specify possible cause in F.7b; flag inference vs. documented cause");
+ if(o.nc_hydr&&C.fluidLimited)L.push("⚠ Encourage fluids is checked but resident is HD/CHF/fluid-restricted - confirm");
+ if(C.highBUNany&&C.fluidLimited)L.push("Elevated BUN with HD/CHF/fluid restriction - no fluid push added; defer to Nephrology/MD");
+ return L.join("\n");
+}
+
+/* ================= suggestions (one-click, never automatic) ================= */
+function suggestions(o,C){
+ const S2=[],c=C.c;const has=re=>[...C.cur,...C.neu].some(r=>re.test(r.p.name));
+ const fac=S.facilities[+o.facility];
+ if(!C.hospice&&!C.tf&&C.intake!=null&&(C.intake<75||C.meets===false)&&!C.neu.some(r=>["ONS","Fortified","Nourishment"].includes(r.p.type))){
+  const fi=S.products.findIndex(p=>p.type==="Fortified");const ti=S.products.findIndex(p=>p.medpass);
+  if(fac&&fac.fortified&&fi>=0)S2.push({t:`Intake ${C.intakeTxt}%${C.intake>=75?" but below est. needs":""}: food first`,act:{add:fi,f:C.intake<25?"TID":"BID"},b:`Add ${S.products[fi].name} ${C.intake<25?"TID":"BID"}`});
+  if(ti>=0)S2.push({t:`Intake ${C.intakeTxt}%${C.intake>=75?" but below est. needs":""}${fac&&fac.fortified?" (or if fortified foods not tolerated)":""}`,act:{add:ti,f:C.intake<25?"TID":"BID"},b:`Add ${S.products[ti].name} ${C.intake<25?"TID":"BID"}`});
+ }
+ if(!C.hospice&&C.piHigh&&!has(/lps|prostat|protein modular/i)){const li=S.products.findIndex(p=>/lps|prostat/i.test(p.name));if(li>=0)S2.push({t:"PI stage III-IV/unstageable",act:{add:li,f:"BID"},b:`Add ${S.products[li].name} BID`})}
+ if(!C.hospice&&c.hd&&C.intake!=null&&C.intake<75&&!has(/nepro/i)){const ni=S.products.findIndex(p=>/nepro/i.test(p.name));if(ni>=0)S2.push({t:"HD with intake <75%",act:{add:ni,f:"QD"},b:`Add ${S.products[ni].name} QD`})}
+ if(C.lowHH&&!C.mviOnMar&&!o.nc_recMvi)S2.push({t:"Low H/H, no MVI on MAR",act:{chk:"nc_recMvi"},b:"Check REC MVI/Mineral"});
+ if(C.highBUN&&!o.nc_hydr&&!C.fluidLimited)S2.push({t:"Elevated BUN",act:{chk:"nc_hydr"},b:"Check encourage fluids"});
+ if((o.atype==="adm"||o.atype==="readm")&&!o.nc_wkwt&&!C.hospice)S2.push({t:"Admission/readmission",act:{chk:"nc_wkwt"},b:"Check Weekly wt x4"});
+ const mna=num(o.mna);if(mna!=null&&mna<=7&&!C.wrows.length&&!o.nfpe&&!o.nc_nfpeNext)S2.push({t:"MNA-SF ≤7, no wt hx/NFPE",act:{chk:"nc_nfpeNext"},b:"Check NFPE at next visit"});
+ return S2;
+}
+
+/* ================= render output ================= */
+let lastOut={},curOrders=[];
+function blockHTML(key,title,text,opts={}){
+ const cnt=opts.limit?`<span class="cnt${text.length>opts.limit?" over":""}">${text.length}/${opts.limit}</span>`:"";
+ return `<div class="${opts.np?"np":""}"><h3>${esc(title)} ${cnt}<button type="button" class="btn ghost sm" data-copy="${key}">Copy</button></h3><pre class="blk" id="o_${key}"></pre></div>`;
+}
+function render(){
+ const o=readForm();const C=compute(o);
+ /* condition chips reflect effective values */
+ $$("#condChips [data-cond]").forEach(el=>{el.checked=!!C.c[el.dataset.cond];el.closest(".chip").classList.toggle("on",el.checked)});
+ F.querySelectorAll(".chip input[name]").forEach(el=>el.closest(".chip").classList.toggle("on",el.checked));
+ C.wrows.forEach(()=>{});st.wts.forEach((w,i)=>{const r=C.wrows.find(x=>x.d===w.d&&x.pw===num(w.w));const cell=$("#wtc"+i);if(cell)cell.textContent=r&&r.ch!=null?`${sgn(r.ch)}#/${sgn(r.pct)}% x ${r.win?r.win+"d":r.days+"d"}`:""});
+ /* PES */
+ const cands=pesCandidates(o,C);
+ if(!st.pes.code||(!cands.includes(st.pes.code)&&!st.pes.pinned)){st.pes.code=cands[0];st.pes.relEd=false;st.pes.aebEd=false}
+ if(C.hospice&&st.pes.code!=="NONE"){st.pes.code="NONE"}
+ const auto=pesAuto(st.pes.code,o,C);if(!st.pes.relEd)st.pes.rel=auto.rel;if(!st.pes.aebEd)st.pes.aeb=auto.aeb;
+ /* suggestions */
+ const sg=suggestions(o,C);
+ $("#sugBox").innerHTML=sg.map((s,i)=>`<div class="sug"><span>💡 ${esc(s.t)}</span><button type="button" class="btn sm" data-sug="${i}">${esc(s.b)}</button></div>`).join("");
+ $("#sugBox")._sg=sg;
+ /* texts */
+ const rec=recs(o,C);
+ const T={c:secC(o,C),e:secE(o,C),f:secF(o,C),g:secG(o,C),i:secI(o,C),cm:comments(o,C),r:rec,cp:carePlan(o,C),pn:progressNote(o,C,rec),rc:considerations(o,C)};
+ lastOut=T;curOrders=orderItems(o,C);
+ const out=$("#out");
+ const pesSel=`<div class="row" style="margin:4px 0 6px"><div class="fld w2"><label class="l" for="pesCode">Nutrition diagnosis</label><select id="pesCode">${Object.entries(PES_LIB).map(([k,v])=>opt(k,(cands.includes(k)?"★ ":"")+v.name,k===st.pes.code)).join("")}</select></div></div>
+ <div class="row"><div class="fld w3"><label class="l" for="pesRel">1b Related to (eNCPT wording)</label><input type="text" id="pesRel" value="${esc(st.pes.rel)}"></div></div>
+ <div class="row"><div class="fld w3"><label class="l" for="pesAeb">1c As evidenced by</label><input type="text" id="pesAeb" value="${esc(st.pes.aeb)}"></div></div><p class="hint" style="margin:0">★ = matches this resident. Edit 1b/1c here; the block below updates.</p>`;
+ const keepScroll=out.scrollTop;
+ out.innerHTML=`<p class="ttl">PCC sections ${o.label?`<span class="hint">· ${esc(o.label)}</span>`:""}</p><p class="sub">Review, then Copy each into PCC</p>`+
+  blockHTML("c","Section C – Dx / C1a / C2 Meds (FDI)",T.c)+
+  blockHTML("e","Section E – Labs",T.e)+
+  blockHTML("f","Section F – Anthropometrics",T.f)+
+  blockHTML("g","Section G – Estimated Needs",T.g)+
+  `<div><h3>Section I – Nutrition Diagnosis (PES) <button type="button" class="btn ghost sm" data-copy="i">Copy</button></h3>${pesSel}<pre class="blk" id="o_i" style="margin-top:6px"></pre></div>`+
+  blockHTML("cm","Comments/Summary (I.2)",T.cm,{limit:2000})+
+  blockHTML("r","6a Recommendations",T.r||"(none)",{limit:250})+
+  blockHTML("cp","Risk Care Plan – Focus / Goals / Interventions",T.cp)+
+  blockHTML("pn","Linked Progress Note",T.pn)+
+  `<div class="np"><h3>ORDER REMINDER <span class="cnt">not part of PCC note</span></h3><div id="o_or"></div></div>`+
+  blockHTML("rc","RD CONSIDERATIONS – not part of PCC note",T.rc,{np:true});
+ Object.entries(T).forEach(([k,v])=>{const el=$("#o_"+k);if(el)el.textContent=v||"(none)"});
+ renderOrders();
+ out.scrollTop=keepScroll;
+}
+function renderOrders(){
+ const el=$("#o_or");if(!el)return;const T=curOrders;
+ if(!T.length){el.innerHTML=`<p class="hint" style="margin:4px 0">No new orders in NEW / ADD.</p>`;return}
+ const B=[["pcc","Enter in PCC (RD)"],["mt","MealTracker"],["nur","Ask Nursing / Provider (REC)"]];
+ el.innerHTML=B.map(([b,h])=>{const L=T.filter(t=>t.b===b);if(!L.length)return"";return `<div class="bk b-${b}"><h4>${h}</h4>${L.map(t=>`<label class="tk${st.done[t.k]?" done":""}"><input type="checkbox" data-done="${esc(t.k)}" ${st.done[t.k]?"checked":""}><span>${esc(t.t)}</span></label>`).join("")}</div>`}).join("")+`<p class="hint" style="margin:6px 0 0">Ticks are saved with the draft (Save Draft).</p>`;
+}
+let rT=null;function rerender(){clearTimeout(rT);rT=setTimeout(render,120)}
+
+/* ================= events ================= */
+F.addEventListener("input",e=>{const t=e.target;
+ if(t.dataset.wt!=null){st.wts[+t.dataset.wt][t.dataset.k]=t.value}
+ rerender()});
+F.addEventListener("change",e=>{const t=e.target;if(t.id==="hasTF"||t.id==="hasIVF")syncToggles();if(t.name==="sk_intact"&&t.checked)["sk_pi","sk_sx","sk_art","sk_multi"].forEach(n=>F[n].checked=false);if(/^sk_(pi|sx|art|multi)$/.test(t.name)&&t.checked)F.sk_intact.checked=false;if(t.name==="gainGoal"&&t.checked)F.lossGoal.checked=false;if(t.name==="lossGoal"&&t.checked)F.gainGoal.checked=false;
+ if(t.dataset.cur!=null){st.cur[+t.dataset.cur][t.dataset.k]=t.value;renderRows()}
+ if(t.dataset.neu!=null){st.neu[+t.dataset.neu][t.dataset.k]=t.value;renderRows()}
+ if(t.dataset.cond){const a=detect(readForm());if(a[t.dataset.cond]===t.checked)delete st.condOv[t.dataset.cond];else st.condOv[t.dataset.cond]=t.checked}
+ if(t.name==="atype"){const adm=t.value==="adm"||t.value==="readm";F.nc_wkwt.checked=adm;if(t.value==="annual"||t.value==="sc")F.source.value="ltc";else if(F.source.value==="ltc")F.source.value="hosp"}
+ if(t.name==="hospice"&&t.checked){F.nc_wkwt.checked=false}
+ rerender()});
+F.addEventListener("click",e=>{const t=e.target;
+ if(t.dataset.curdel!=null){st.cur.splice(+t.dataset.curdel,1);renderRows();rerender()}
+ if(t.dataset.neudel!=null){st.neu.splice(+t.dataset.neudel,1);renderRows();rerender()}
+ if(t.dataset.wtdel!=null){st.wts.splice(+t.dataset.wtdel,1);renderRows();rerender()}
+ if(t.dataset.sug!=null){const s=$("#sugBox")._sg[+t.dataset.sug];if(s.act.add!=null){st.neu.push({p:String(s.act.add),f:s.act.f});renderRows()}if(s.act.chk){F[s.act.chk].checked=true}render()}
+});
+$("#addCur").onclick=()=>{st.cur.push({p:"0",f:"BID"});renderRows();rerender()};
+$("#addNew").onclick=()=>{st.neu.push({p:"0",f:"BID"});renderRows();rerender()};
+$("#addWt").onclick=()=>{st.wts.push({d:"",w:""});renderRows()};
+$("#out").addEventListener("change",e=>{const t=e.target;
+ if(t.id==="pesCode"){st.pes.code=t.value;st.pes.pinned=true;st.pes.relEd=false;st.pes.aebEd=false;render()}
+ if(t.dataset.done){st.done[t.dataset.done]=t.checked;t.closest(".tk").classList.toggle("done",t.checked);if(st.id){const d=drafts.find(x=>x.id===st.id);if(d){d.st.done={...st.done};lsSet(LS_DRAFTS,drafts);renderList()}}}
+});
+$("#out").addEventListener("input",e=>{const t=e.target;
+ if(t.id==="pesRel"){st.pes.rel=t.value;st.pes.relEd=true;lastOut.i=secI(readForm(),{});$("#o_i").textContent=lastOut.i}
+ if(t.id==="pesAeb"){st.pes.aeb=t.value;st.pes.aebEd=true;lastOut.i=secI(readForm(),{});$("#o_i").textContent=lastOut.i}
+});
+$("#out").addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;const txt=lastOut[b.dataset.copy]||"";
+ try{await navigator.clipboard.writeText(txt);toast("Copied – paste into PCC")}catch(x){const r=document.createRange();r.selectNodeContents($("#o_"+b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Press Ctrl/Cmd+C to copy")}});
+
+/* ================= drafts ================= */
+function snapshot(){return {o:readForm(),st:clone(st)}}
+function saveDraft(){
+ const o=readForm();if(!o.label.trim())return toast("Add a label (e.g. E1) first");
+ if(/\b\d{5,}\b/.test(o.label))return toast("Label looks like an MRN – use facility letter + number (E1)");
+ const snap=snapshot();const now=new Date().toISOString();
+ if(!st.id)st.id=uid();
+ const i=drafts.findIndex(d=>d.id===st.id);const rec={id:st.id,label:o.label.trim(),facility:o.facility,atype:o.atype,adate:o.adate,updated:now,o:snap.o,st:{...snap.st,id:st.id}};
+ if(i>=0)drafts[i]=rec;else drafts.unshift(rec);
+ if(!lsSet(LS_DRAFTS,drafts))return toast("Couldn't save – browser storage is full or blocked");
+ renderList();toast("Draft saved in this browser");
+}
+function loadDraft(id){const d=drafts.find(x=>x.id===id);if(!d)return;st=Object.assign(blankState(),clone(d.st));st.id=d.id;writeForm(d.o);renderRows();render();show("build");scrollTo(0,0)}
+function newResident(){st=blankState();F.reset();writeForm({adate:todayISO(),atype:"adm",source:"hosp",nc_wkwt:true,sex:"F",texture:"R",liquid:"T",teeth:"own",assist:"indep",mobility:"amb",hearing:"WNL",vision:"WNL",edema:"none",facility:lsGet("htsAssess_lastFac")||""});renderRows();render();show("build");scrollTo(0,0)}
+function renderList(){
+ $("#savedCount").textContent=drafts.length;
+ const tn={adm:"Admission",readm:"Readmission",annual:"Annual",sc:"Sig Change"};
+ $("#listBody").innerHTML=drafts.length?`<table><thead><tr><th>Label</th><th>Facility</th><th>Type</th><th>Date</th><th>Orders</th><th></th></tr></thead><tbody>${drafts.map(d=>{let ord="";try{const C=compute2(d);const T=orderItems(d.o,C);const dn=T.filter(t=>d.st.done&&d.st.done[t.k]).length;ord=T.length?`${dn}/${T.length} done`:"none"}catch(e){}const f=S.facilities[+d.facility];return `<tr><td><b>${esc(d.label)}</b></td><td>${esc(f?(f.letter||"")+" "+(f.name||""):"—")}</td><td>${esc(tn[d.atype]||"")}</td><td>${esc(d.adate||"")}</td><td>${esc(ord)}</td><td><button class="btn ghost sm" data-open="${d.id}">Open</button> <button class="btn danger sm" data-del="${d.id}">Delete</button></td></tr>`}).join("")}</tbody></table>`:`<div class="empty">No saved drafts yet.</div>`;
+}
+function compute2(d){const keep=st;st=Object.assign(blankState(),clone(d.st));try{return compute(d.o)}finally{st=keep}}
+$("#listBody").addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o)return loadDraft(o.dataset.open);const d=e.target.closest("[data-del]");if(d){if(d.dataset.armed!=="1"){d.dataset.armed="1";d.textContent="Confirm";setTimeout(()=>{if(d.isConnected){d.dataset.armed="";d.textContent="Delete"}},3000);return}drafts=drafts.filter(x=>x.id!==d.dataset.del);lsSet(LS_DRAFTS,drafts);if(st.id===d.dataset.del)st.id=null;renderList();toast("Deleted")}});
+$("#saveBtn").onclick=saveDraft;
+$("#newBtn").onclick=()=>{const b=$("#newBtn");if(readForm().label&&b.dataset.armed!=="1"){b.dataset.armed="1";b.textContent="Click again – unsaved changes are lost";setTimeout(()=>{b.dataset.armed="";b.textContent="New Resident"},3500);return}b.dataset.armed="";b.textContent="New Resident";newResident()};
+F.facility.addEventListener("change",()=>lsSet("htsAssess_lastFac",F.facility.value));
+
+/* ================= setup ================= */
+function renderSetup(){
+ $("#s_name").value=S.name||"";$("#s_init").value=S.init||"";$("#s_focus").value=S.focus;$("#s_dietw").value=S.dietw;$("#s_pref").value=S.pref;$("#s_pn").value=S.pn;$("#s_bun").value=S.bun;
+ $("#facEdit").innerHTML=S.facilities.map((f,i)=>`<div class="row" data-fi="${i}"><div class="fld xs"><label class="l">Letter</label><input type="text" data-fk="letter" value="${esc(f.letter)}"></div><div class="fld w2"><label class="l">Facility name</label><input type="text" data-fk="name" value="${esc(f.name)}"></div><label class="chip"><input type="checkbox" data-fk="fortified" ${f.fortified?"checked":""}> Fortified foods available</label><button type="button" class="btn danger sm" data-facdel="${i}">×</button></div>`).join("");
+ const types=["ONS","Modular","Nourishment","Fortified","Vitamin"];
+ $("#prodEdit").innerHTML=S.products.map((p,i)=>`<tr data-pi="${i}"><td><input type="text" data-pk="name" value="${esc(p.name)}"></td><td><select data-pk="type">${types.map(t=>opt(t,t,t===p.type)).join("")}</select></td><td><input type="number" data-pk="kcal" value="${esc(p.kcal)}" style="width:80px"></td><td><input type="number" data-pk="pro" value="${esc(p.pro)}" style="width:70px"></td><td><select data-pk="where">${opt("PCC","PCC",p.where==="PCC")}${opt("MT","MT",p.where==="MT")}</select></td><td><label class="hint"><input type="checkbox" data-pk="medpass" ${p.medpass?"checked":""}> Med Pass</label> <button type="button" class="btn danger sm" data-pdel="${i}">×</button></td></tr>`).join("");
+ $("#tfEdit").innerHTML=S.formulas.map((f,i)=>`<tr data-ti="${i}"><td><input type="text" data-tk="name" value="${esc(f.name)}"></td><td><input type="number" step="0.01" data-tk="kpm" value="${esc(f.kpm)}"></td><td><input type="number" step="0.1" data-tk="pro" value="${esc(f.pro)}"></td><td><input type="number" step="0.1" data-tk="fw" value="${esc(f.fw)}"></td><td><button type="button" class="btn danger sm" data-tdel="${i}">×</button></td></tr>`).join("");
+ $("#refEdit").innerHTML=Object.keys(DEF_REFS).map(k=>`<div><label>${esc(REF_LBL[k])}</label><div style="display:flex;gap:4px"><input type="number" step="any" data-rk="${k}" data-ri="0" value="${esc(S.refs[k][0])}"><input type="number" step="any" data-rk="${k}" data-ri="1" value="${esc(S.refs[k][1])}" ${k==="gfr"?"disabled":""}></div></div>`).join("");
+}
+function readSetup(){
+ S.name=$("#s_name").value.trim();S.init=$("#s_init").value.trim();S.focus=$("#s_focus").value;S.dietw=$("#s_dietw").value;S.pref=$("#s_pref").value;S.pn=$("#s_pn").value;S.bun=$("#s_bun").value.trim()||DEF_SET.bun;
+ S.facilities=$$("#facEdit [data-fi]").map(r=>({letter:r.querySelector('[data-fk="letter"]').value.trim(),name:r.querySelector('[data-fk="name"]').value.trim(),fortified:r.querySelector('[data-fk="fortified"]').checked}));
+ S.products=$$("#prodEdit [data-pi]").map(r=>{const g=k=>r.querySelector(`[data-pk="${k}"]`);return {name:g("name").value.trim()||"Unnamed",type:g("type").value,kcal:g("kcal").value===""?"":+g("kcal").value,pro:g("pro").value===""?"":+g("pro").value,where:g("where").value,medpass:g("medpass").checked}});
+ S.formulas=$$("#tfEdit [data-ti]").map(r=>{const g=k=>r.querySelector(`[data-tk="${k}"]`);return {name:g("name").value.trim()||"Formula",kpm:+g("kpm").value||0,pro:+g("pro").value||0,fw:+g("fw").value||0}});
+ $$("#refEdit [data-rk]").forEach(i=>{const k=i.dataset.rk;const v=parseFloat(i.value);if(isFinite(v))S.refs[k][+i.dataset.ri]=v});
+}
+$("#setSave").onclick=()=>{readSetup();lsSet(LS_SET,S);buildDynamic();renderRows();render();renderSetup();toast("Setup saved")};
+$("#setReset").onclick=()=>{const b=$("#setReset");if(b.dataset.armed!=="1"){b.dataset.armed="1";b.textContent="Click again to reset";setTimeout(()=>{b.dataset.armed="";b.textContent="Reset to Intake Form defaults"},3500);return}const keep={name:S.name,init:S.init,facilities:S.facilities};S=Object.assign(clone(DEF_SET),keep);lsSet(LS_SET,S);renderSetup();buildDynamic();render();toast("Defaults restored (your name and facilities kept)")};
+$("#addFac").onclick=()=>{readSetup();S.facilities.push({letter:"",name:"",fortified:true});renderSetup()};
+$("#addProd").onclick=()=>{readSetup();S.products.push({name:"",type:"ONS",kcal:"",pro:"",where:"PCC"});renderSetup()};
+$("#addTf").onclick=()=>{readSetup();S.formulas.push({name:"",kpm:1,pro:40,fw:80});renderSetup()};
+$("#v-setup").addEventListener("click",e=>{const t=e.target;
+ if(t.dataset.facdel!=null){readSetup();S.facilities.splice(+t.dataset.facdel,1);renderSetup()}
+ if(t.dataset.pdel!=null){readSetup();S.products.splice(+t.dataset.pdel,1);renderSetup()}
+ if(t.dataset.tdel!=null){readSetup();S.formulas.splice(+t.dataset.tdel,1);renderSetup()}});
+async function download(fn,data){try{const d=window.claude&&window.claude.use?await window.claude.use("downloads"):null;if(d){await d.save({filename:fn,data});return}}catch(e){if(e&&e.code==="declined")return;}const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+$("#bkOut").onclick=()=>{download("RD_Assessment_Backup_"+todayISO()+".json",JSON.stringify({settings:S,drafts},null,1));toast("Backup downloaded")};
+$("#bkIn").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;let d;try{d=JSON.parse(await f.text())}catch(x){return toast("That file isn't a backup")}
+ if(d.settings){S=Object.assign(clone(DEF_SET),d.settings);lsSet(LS_SET,S)}
+ let n=0;if(Array.isArray(d.drafts)){d.drafts.forEach(r=>{if(!r||!r.id)return;const i=drafts.findIndex(x=>x.id===r.id);if(i>=0)drafts[i]=r;else drafts.push(r);n++});lsSet(LS_DRAFTS,drafts)}
+ buildDynamic();renderSetup();renderList();render();toast("Restored setup"+(n?" and "+n+" drafts":""))};
+
+/* ================= views ================= */
+function show(v){$$(".view").forEach(s=>s.hidden=s.id!=="v-"+v);$$(".nav").forEach(b=>b.classList.toggle("on",b.dataset.view===v));if(v==="setup")renderSetup();if(v==="list")renderList()}
+$$(".nav").forEach(b=>b.onclick=()=>show(b.dataset.view));
+
+/* ================= init ================= */
+buildStatic();buildDynamic();newResident();renderList();
+if(!lsGet(LS_SET))setTimeout(()=>show("help"),0);
+window.__assess={compute,readForm,st:()=>st};
+/* ---- fill the form from structured data (used by the artifact photo reader) ---- */
+function normName(t){return String(t||"").toLowerCase().replace(/[^a-z0-9]/g,"")}
+function matchProduct(name){const n=normName(name);if(!n)return -1;let i=S.products.findIndex(p=>normName(p.name)===n);if(i>=0)return i;
+ i=S.products.findIndex(p=>{const pn=normName(p.name);return pn.startsWith(n)||n.startsWith(pn.slice(0,Math.max(5,pn.length-6)))});if(i>=0)return i;
+ const alias=[[/2cal|twocal|medpass|^mp$/,/twocal/],[/lps|prostat|liquidprotein/,/lps/],[/magiccup|^mc$/,/magiccup/],[/mightyshake|^ms$|houseshake/,/mightyshake/],[/nepro/,/nepro/],[/juven/,/juven/],[/mvi|multivit/,/mvi/],[/renavite|nephrovite/,/renavite/],[/oatmeal|cereal/,/oatmeal/],[/pudding/,/pudding/],[/mash|potato/,/mash/],[/thrive|gelato/,/thrive/]];
+ for(const [a,b] of alias){if(a.test(n)){i=S.products.findIndex(p=>b.test(normName(p.name)));if(i>=0)return i}}return -1}
+function pick(v,allowed,def){v=v==null?"":String(v);return allowed.includes(v)?v:def}
+function applyResident(r){
+ r=r||{};const unk=[];st=blankState();
+ const letter=String(r.label||"").trim().charAt(0).toUpperCase();const fi=S.facilities.findIndex(f=>(f.letter||"").toUpperCase()===letter);
+ const freq=f=>pick(String(f||"").toUpperCase().replace("DAILY","QD"),FREQ,"BID");
+ const o={adate:todayISO(),facility:fi>=0?String(fi):F.facility.value,label:r.label||"",age:r.age==null?"":String(r.age),sex:r.sex==="M"?"M":"F",aao:pick(r.aao,["","4","3","2","1","0"],""),
+  atype:pick(r.atype,["adm","readm","annual","sc"],"adm"),source:pick(r.source,["hosp","direct","ltc"],"hosp"),dx:r.dx||"",pmhx:r.pmhx||"",allergies:r.allergies||"",nkfa:!!r.nkfa,hospice:!!r.hospice,
+  texture:pick(r.texture,["R","CM","GM","P","NPO"],"R"),liquid:pick(r.liquid,["T","NTL","HTL","NPO"],"T"),intake:r.intake==null?"":String(r.intake),fluidr:r.fluidr==null?"":String(r.fluidr),
+  teeth:pick(r.teeth,["own","partial","full","edent"],"own"),assist:pick(r.assist,["indep","setup","supv","mod","max","dep"],"indep"),mobility:pick(r.mobility,["amb","wc","bed"],"amb"),
+  hearing:pick(r.hearing,["WNL","impaired","aids"],"WNL"),vision:pick(r.vision,["WNL","impaired","glasses"],"WNL"),edema:pick(r.edema,["none","BLE","BUE","other"],"none"),
+  sw_cough:!!(r.sw&&r.sw.cough),sw_holding:!!(r.sw&&r.sw.holding),sw_loss:!!(r.sw&&r.sw.loss),sw_pain:!!(r.sw&&r.sw.pain),appetite:pick(r.appetite,["","Good","Fair","Poor","Variable"],""),adaptive:!!(r.adaptive&&r.adaptive.yes),adaptiveType:(r.adaptive&&r.adaptive.type)||"",ivfType:r.ivfType||"",
+  ivf:r.ivf==null?"":String(r.ivf),rx:Array.isArray(r.rx)?r.rx.join("\n"):(r.rx||""),wt:r.wt==null?"":String(r.wt),ht:r.ht==null?"":String(r.ht),ubw:r.ubw||"",mna:r.mna==null?"":String(r.mna),
+  sk_intact:!(r.skin&&(r.skin.pi||r.skin.sx||r.skin.art)),sk_pi:!!(r.skin&&r.skin.pi),sk_sx:!!(r.skin&&r.skin.sx),sk_art:!!(r.skin&&r.skin.art),sk_fx:!!(r.skin&&r.skin.fx),sk_multi:!!(r.skin&&r.skin.multi),
+  pistage:pick(r.skin&&r.skin.pistage,["","1","2","3","4","U","DTI"],""),site:(r.skin&&r.skin.site)||"",labdate:r.labDate||"",labOther:r.labOther||"",
+  newDiet:r.newDiet||"",rdnotes:""};
+ (r.diets||[]).forEach(d=>{const k=String(d).replace(/\s|\//g,"");const hit=DIETS.find(([c])=>c.toLowerCase()===k.toLowerCase());if(hit)o["diet_"+hit[0]]=true;else unk.push("Diet code not recognized: "+d)});
+ LABS.forEach(([k])=>{const v=r.labs&&r.labs[k];o["lab_"+k]=v==null||v===""?"":String(v)});
+ o.nc_wkwt=(o.atype==="adm"||o.atype==="readm")&&!o.hospice;
+ if(r.tf&&r.tf.formula){const ti=S.formulas.findIndex(f=>normName(f.name)===normName(r.tf.formula)||normName(r.tf.formula).startsWith(normName(f.name)));if(ti>=0){o.tf_formula=String(ti)}else unk.push("TF formula not in Setup: "+r.tf.formula);o.tf_rate=r.tf.rate??"";o.tf_hrs=r.tf.hrs??"";o.tf_flush=r.tf.flush??"";o.tf_flushx=r.tf.flushx??""}
+ const other=[...(r.newOther||[])];
+ (r.currentSupplements||[]).forEach(x=>{const i=matchProduct(x.name);if(i>=0)st.cur.push({p:String(i),f:freq(x.freq)});else unk.push("Current supplement not in Setup: "+x.name+" "+(x.freq||""))});
+ (r.newOrders||[]).forEach(x=>{const i=matchProduct(x.name);if(i>=0)st.neu.push({p:String(i),f:freq(x.freq)});else other.push("++ "+x.name+(x.freq?" "+x.freq:""))});
+ o.newOther=other.join("\n");
+ (r.priorWeights||[]).forEach(w=>{if(w&&w.date&&w.wt!=null)st.wts.push({d:String(w.date),w:String(w.wt)})});
+ if(r.wtUTD||!st.wts.length)o.wtUTD=true;
+ {const re=/\bBMI\b\s*[:=]?\s*(\d+(?:\.\d+)?)?/i,m=String(o.labOther).match(re);let cb=r.bmi!=null&&r.bmi!==""?parseFloat(r.bmi):(m&&m[1]?parseFloat(m[1]):NaN);
+  if(m)o.labOther=String(o.labOther).replace(/\bBMI\b\s*[:=]?\s*\d*(?:\.\d+)?\s*[,;]?\s*/ig,"").replace(/^[\s,;]+|[\s,;]+$/g,"");
+  if(!isNaN(cb)){const w=parseFloat(o.wt),h=parseFloat(o.ht);if(w>0&&h>0){const calc=w*703/(h*h);if(Math.abs(calc-cb)>=0.5)unk.push(`BMI on note ${cb} vs calculated ${calc.toFixed(1)} from ht/wt - verify ht/wt`)}else unk.push(`BMI on note ${cb} - ht or wt missing, so BMI could not be calculated; enter ht/wt`)}}
+ writeForm(o);renderRows();render();show("build");scrollTo(0,0);
+ return unk.concat(r.uncertain||[]);
+}
+window.__assessApi={applyResident,products:()=>S.products.map(p=>p.name),facilities:()=>S.facilities};
+})();
+
+</script>
+</body>
+</html>
