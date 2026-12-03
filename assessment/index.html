@@ -307,7 +307,7 @@ html.locked #gate{display:flex}
     <div class="row"><div class="fld w2"><label class="l" for="s_focus">Care plan Focus opener</label><select id="s_focus"><option>Resident is at nutrition risk r/t:</option><option>Resident is at high nutrition risk r/t:</option></select></div>
       <div class="fld w2"><label class="l" for="s_dietw">Diet intervention wording</label><select id="s_dietw"><option value="short">Provide (therapeutic) diet as prescribed</option><option value="full">Full diet order after the colon</option></select></div></div>
     <div class="row"><div class="fld w2"><label class="l" for="s_pref">Honor preferences wording</label><select id="s_pref"><option>Honor food preferences within diet regimen</option><option>Honor food preferences (per MealTracker diet profile)</option></select></div>
-      <div class="fld w2"><label class="l" for="s_pn">Linked progress note style</label><select id="s_pn"><option value="plan">Plan: lines with kcal/PRO</option><option value="short">No plan, just "RD to follow"</option></select></div></div>
+      <div class="fld w2"><label class="l" for="s_pn">Linked progress note style</label><select id="s_pn"><option value="plan">Plan: lines</option><option value="short">No plan, just "RD to follow"</option></select></div></div>
     <div class="row"><div class="fld w2"><label class="l" for="s_bun">Hydration line for high BUN</label><input type="text" id="s_bun"></div></div>
   </div>
   <div class="fac"><h3>Facilities</h3><p class="hint" style="margin-top:0">Letter code used on de-identified notes, and whether fortified foods are available (food first).</p><div id="facEdit"></div><button class="btn ghost sm" id="addFac">+ Add facility</button></div>
@@ -816,7 +816,7 @@ function carePlan(o,C){
 function progressNote(o,C,rec){
  const tn={adm:"Admission",readm:"Readmission",annual:"Annual",sc:"Significant change"}[o.atype]||"Admission";
  const first=`${tn} nutrition assessment complete. Please refer to eval for full details.`;
- if(S.pn==="plan"){const pl=rec.split("\n").filter(Boolean).map(l=>{const m=C.neu.find(r=>l.includes(r.p.name));return m&&perServ(m.p)?`${l} (${perServ(m.p)})`:l});return lines(first,pl.length?"Plan:":"",...pl,"¶","RD to follow and remain available PRN")}
+ if(S.pn==="plan"){const pl=rec.split("\n").filter(Boolean);return lines(first,pl.length?"Plan:":"",...pl,"¶","RD to follow and remain available PRN")}
  return lines(first,"¶","RD to follow and remain available PRN");
 }
 function orderItems(o,C){
