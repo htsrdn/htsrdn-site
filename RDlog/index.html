@@ -13,7 +13,7 @@
 html{color-scheme:light}
 body{margin:0;background:var(--teal);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
 button{font:inherit;cursor:pointer}
-.topbar{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.topbar{position:sticky;top:0;z-index:10;background:#44c7b5;color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .topbar h1{font-size:16px;margin:0 auto 0 0;font-weight:700}
 .nav{background:rgba(255,255,255,.18);color:#fff;border:none;border-radius:6px;padding:8px 12px;font-weight:600;font-size:13px}
 .nav.on{background:#fff;color:var(--blue)}
@@ -149,8 +149,63 @@ td select,td input{font-size:12px;padding:4px 5px;border:1px solid var(--line);b
 .pf th{background:#E1EFFA!important;color:#2E6DA6;width:24%}
 .pf .v{color:#5b2d82;font-weight:600}
 </style>
+<style>
+html.locked body>*:not(#gate){display:none!important}
+#gate{display:none;min-height:100vh;align-items:center;justify-content:center;padding:16px}
+html.locked #gate{display:flex}
+#gate .gbox{background:#fff;border-radius:14px;max-width:420px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.25);overflow:hidden;border:2px solid var(--blue)}
+#gate .ghead{background:var(--blue);color:#fff;padding:18px 22px}
+#gate .ghead small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em}
+#gate .ghead b{display:block;font-size:19px;margin-top:2px}
+#gate .ghead span{display:block;font-size:12px;opacity:.9;margin-top:2px}
+#gate form{padding:20px 22px}
+#gate label{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+#gate input{width:100%;font:16px/1.3 inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#f8fafc;outline:none;color:var(--ink)}
+#gate input:focus{box-shadow:0 0 0 2px var(--teal)}
+#gate .gerr{color:var(--red);font-size:12px;font-weight:700;margin:8px 0 0;min-height:1em}
+#gate button{width:100%;margin-top:12px;background:var(--purple);color:#fff;border:none;border-radius:10px;padding:12px;font-weight:700;font-size:14px}
+#gate button:disabled{opacity:.5}
+#gate .gfoot{text-align:center;font-size:11px;color:var(--muted);font-style:italic;margin:12px 0 0}
+</style>
+<script>
+(function(){var ok=false;try{ok=sessionStorage.getItem("rd_audit_unlocked_v2")==="cb41880ffb158cd3"}catch(e){}if(!ok)document.documentElement.classList.add("locked")})();
+</script>
 </head>
-<body>
+<body><!--TOOLSTRIP--><nav id="toolstrip" aria-label="Switch tool"><style>#toolstrip{display:flex;align-items:center;gap:4px;padding:5px 12px;background:#93c9c2;font:600 12.5px/1.2 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:auto;white-space:nowrap;position:relative;z-index:11}#toolstrip a{color:#7C4FA0;text-decoration:none;padding:5px 11px;border-radius:999px}#toolstrip a:hover{background:rgba(255,255,255,.12);color:#fff}#toolstrip a.on{background:#fff;color:#14284b}#toolstrip .home{margin-right:6px;color:#fff;border-right:1px solid rgba(255,255,255,.25);border-radius:0;padding:5px 12px 5px 2px}@media print{#toolstrip{display:none}}</style><a class="home" href="/">&#8962; HealThySoul</a><a href="/audit/">Audit</a><a href="/assessment/">Assessment</a><a href="/RDlog/" class=on aria-current=page>RD Log</a></nav><!--/TOOLSTRIP-->
+<div id="gate"><div class="gbox">
+  <div class="ghead"><small>HTSRDN · CLINICAL NUTRITION</small><b>RD Communication Form</b><span>Nutrition Plan of Care Update</span></div>
+  <form id="gateForm" autocomplete="off">
+    <label for="gateIn">Communication Tool is Currently Locked</label>
+    <input id="gateIn" type="password" placeholder="Enter Passcode to Proceed" autocomplete="current-password">
+    <p class="gerr" id="gateErr"></p>
+    <button type="submit" id="gateBtn">Click Here to Unlock</button>
+    <p class="gfoot">Authorized Access Only<br>© 2026 HTSRDN</p>
+  </form>
+</div></div>
+<script>
+(function(){
+  "use strict";
+  var SALT="d607ae5769377637c8f6da27a5b44dea",HASH="cb41880ffb158cd396f930078322588d506629434f1be8e9081ad3131ec6d2d2",KEY="rd_audit_unlocked_v2",ATT="rd_audit_gate_attempts";
+  var f=document.getElementById("gateForm"),inp=document.getElementById("gateIn"),err=document.getElementById("gateErr"),btn=document.getElementById("gateBtn");
+  if(document.documentElement.classList.contains("locked"))setTimeout(function(){inp.focus()},50);
+  function readA(){try{var a=JSON.parse(localStorage.getItem(ATT)||"{}");return {count:a.count||0,until:a.until||0}}catch(e){return {count:0,until:0}}}
+  function writeA(a){try{localStorage.setItem(ATT,JSON.stringify(a))}catch(e){}}
+  inp.addEventListener("input",function(){err.textContent=""});
+  f.addEventListener("submit",async function(e){
+    e.preventDefault();if(!inp.value.trim())return;
+    var a=readA();if(a.until>Date.now()){var m=Math.ceil((a.until-Date.now())/60000);err.textContent="Too many attempts. Please wait "+m+" minute"+(m===1?"":"s")+" and try again.";return}
+    btn.disabled=true;btn.textContent="Verifying...";
+    try{
+      var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(SALT+"|"+inp.value));
+      var hex=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0")}).join("");
+      if(hex===HASH){writeA({count:0,until:0});try{sessionStorage.setItem(KEY,HASH.slice(0,16))}catch(x){}inp.value="";document.documentElement.classList.remove("locked");scrollTo(0,0)}
+      else{var c=a.count+1;writeA(c>=5?{count:0,until:Date.now()+15*60000}:{count:c,until:0});err.textContent=c>=5?"Too many attempts. Please wait 15 minutes and try again.":"Incorrect passcode. Please try again."}
+    }catch(x){err.textContent="This browser can't check the passcode. Make sure the address starts with https:// and try again."}
+    btn.disabled=false;btn.textContent="Click Here to Unlock";
+  });
+  window.__htsLock=function(){try{sessionStorage.removeItem(KEY)}catch(e){}document.documentElement.classList.add("locked");inp.value="";err.textContent="";setTimeout(function(){inp.focus()},50)};
+})();
+</script>
 <div class="topbar">
   <h1>RD Communication Form <span style="font-weight:400;font-size:12px;opacity:.8">v1.2</span></h1>
   <button class="nav on" data-view="form">Form</button>
@@ -161,6 +216,8 @@ td select,td input{font-size:12px;padding:4px 5px;border:1px solid var(--line);b
   <button class="nav" data-view="help">Help</button>
   <button class="btn ghost" id="newBtn">New Form</button>
   <button class="btn" id="saveBtn">Save (Send Later)</button>
+  <a class="btn ghost" href="/" style="text-decoration:none;display:inline-flex;align-items:center">Home</a>
+  <button class="btn ghost" type="button" onclick="window.__htsLock&&window.__htsLock()" title="Lock the tool and require the passcode again">Lock</button>
 </div>
 
 <!-- ============ FORM ============ -->
@@ -398,7 +455,7 @@ td select,td input{font-size:12px;padding:4px 5px;border:1px solid var(--line);b
   <header><span id="mTitle">Message to Facility CNM</span><button class="btn ghost sm" id="mClose">Close</button></header>
   <pre id="mText"></pre>
   <div id="mHtml" style="display:none;overflow:auto;flex:1;padding:12px 16px;background:#fff"></div>
-  <footer><button class="btn" id="mCopy">Copy message</button><a class="btn ghost" id="mMail" href="#" style="text-decoration:none">Open in email</a><button class="btn ghost" id="mMark" style="display:none"></button><span class="hint" id="mTo"></span></footer>
+  <footer><button class="btn" id="mEml" style="display:none">Create Outlook draft</button><button class="btn" id="mCopy">Copy message</button><a class="btn ghost" id="mMail" href="#" style="text-decoration:none">Open in email</a><button class="btn ghost" id="mMark" style="display:none"></button><span class="hint" id="mTo"></span></footer>
 </div></div>
 <div id="printArea"></div>
 <div class="toast" id="toast"></div>
@@ -660,13 +717,13 @@ function recsShort(o){
   a.push(...secItems(o,"int"),...secItems(o,"ent"),...secItems(o,"nour"),...secItems(o,"vit"),...secItems(o,"lab"));return a.join("; ");
 }
 let markFn=null;
-let mailHtml="";
+let mailHtml="",mailMeta={to:"",cc:"",subject:""},lastCsv=null;
 function openMail({title,text,to,cc,subject,note,mark,html,body}){
   markFn=mark&&mark.fn||null;$("#mMark").style.display=markFn?"":"none";if(markFn)$("#mMark").textContent=mark.label;
   mailHtml=html||"";
   $("#mTitle").textContent=title;$("#mText").textContent=text;
   $("#mText").style.display=html?"none":"";document.querySelector("#modal .mbox").style.maxWidth=html?"1150px":"";$("#mHtml").style.display=html?"":"none";$("#mHtml").innerHTML=html||"";
-  $("#mCopy").textContent=html?"1. Copy table":"Copy message";$("#mMail").textContent=html?"2. Open in email, then paste":"Open in email";
+  $("#mCopy").textContent="Copy message";$("#mCopy").style.display=html?"none":"";$("#mMail").textContent=html?"Or: open email & paste":"Open in email";$("#mEml").style.display=html&&lastCsv?"":"none";mailMeta={to:to||"",cc:cc||"",subject:subject||""};
   $("#mMail").href="mailto:"+encodeURIComponent(to||"")+"?subject="+encodeURIComponent(subject)+(cc?"&cc="+encodeURIComponent(cc):"")+"&body="+encodeURIComponent(body!=null?body:text);
   $("#mTo").textContent=(to?"To: "+to+(cc?"  cc: "+cc:""):"No facility CNM email on file – add it under Facilities, or type it in your email.")+(note?"  · "+note:"");
   $("#modal").classList.add("show");
@@ -682,9 +739,41 @@ function showSummary(){
   openMail({title:"Message to Facility CNM",text:summarize(o),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:subjectFor(f,o.pccId)});
   if(!String(o.pccId||"").trim())toast("No MRN on this form – add it so the subject line is complete");
 }
+function b64utf8(str){const by=new TextEncoder().encode(str);let bin="";for(let i=0;i<by.length;i+=0x8000)bin+=String.fromCharCode.apply(null,by.subarray(i,i+0x8000));return btoa(bin).replace(/.{1,76}/g,"$&\r\n")}
+function hdr(v){return /^[\x20-\x7e]*$/.test(v)?v:"=?UTF-8?B?"+b64utf8(v).replace(/\r\n/g,"")+"?="}
+function buildEml(){
+  const B="==rdcomm_"+Date.now().toString(36);
+  const clean=v=>String(v||"").replace(/[\r\n]+/g," ").trim();
+  const body='<html><head><meta charset="utf-8"></head><body style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt">'+mailHtml+'</body></html>';
+  const L=["X-Unsent: 1"];
+  if(clean(mailMeta.to))L.push("To: "+clean(mailMeta.to));
+  if(clean(mailMeta.cc))L.push("Cc: "+clean(mailMeta.cc));
+  L.push("Subject: "+hdr(clean(mailMeta.subject)),"MIME-Version: 1.0",'Content-Type: multipart/mixed; boundary="'+B+'"',"",
+    "--"+B,'Content-Type: text/html; charset="utf-8"',"Content-Transfer-Encoding: base64","",b64utf8(body));
+  if(lastCsv)L.push("--"+B,'Content-Type: text/csv; charset="utf-8"; name="'+lastCsv.fn+'"','Content-Disposition: attachment; filename="'+lastCsv.fn+'"',"Content-Transfer-Encoding: base64","",b64utf8(lastCsv.data));
+  L.push("--"+B+"--","");
+  return L.join("\r\n");
+}
+$("#mEml").onclick=async()=>{
+  const fn=(lastCsv?lastCsv.fn.replace(/\.csv$/i,""):"RD_Comm")+"_Email.eml";
+  await saveFile(fn,buildEml(),"Outlook draft");
+  toast("Open the downloaded "+fn+" – Outlook opens it as a draft with the table and CSV ready to send");
+};
 $("#mMark").onclick=()=>{if(markFn)markFn()};
 $("#mClose").onclick=()=>$("#modal").classList.remove("show");
 $("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("show")};
+async function copyTable(){
+  try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([mailHtml],{type:"text/html"}),"text/plain":new Blob([$("#mText").textContent],{type:"text/plain"})})]);return true}catch(e){}
+  try{const r=document.createRange();r.selectNodeContents($("#mHtml"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);const ok=document.execCommand("copy");sel.removeAllRanges();return ok}catch(e){}
+  return false;
+}
+$("#mMail").addEventListener("click",async e=>{
+  if(!mailHtml)return;
+  e.preventDefault();const href=$("#mMail").href;
+  const ok=await copyTable();
+  toast(ok?"Table copied – click into the email body and press Ctrl+V (Cmd+V on Mac)":"Couldn't copy automatically – select the table above, press Ctrl+C, then paste in the email");
+  window.location.href=href;
+});
 $("#mCopy").onclick=async()=>{
   if(mailHtml){
     try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([mailHtml],{type:"text/html"}),"text/plain":new Blob([$("#mText").textContent],{type:"text/plain"})})]);toast("Table copied – open the email and paste (Ctrl/Cmd+V)");return}catch(e){}
@@ -1078,7 +1167,8 @@ $("#csvMail").onclick=()=>{
 const emailCsvNow=async()=>{
   const rows=trackerRows();if(!rows.length)return toast("No forms to send with these filters");
   const fn=csvName();
-  await saveFile(fn,buildCsv(rows),"CSV");
+  const csvData=buildCsv(rows);lastCsv={fn,data:csvData};
+  await saveFile(fn,csvData,"CSV");
   for(const r of rows)await markNurSent(r);renderTracker();renderTodo();
   const f=filterFac&&facById(filterFac);
   const strip=t=>t.replace(/^(\+\+|\+)\s*/,"");
@@ -1090,11 +1180,11 @@ const emailCsvNow=async()=>{
   const H=["Facility","Form Date","Resident","MRN","Room","Reason","RD Notes","Covering RD","Status","Sent Date"];
   const td='style="border:1px solid #9a9a9a;padding:4px 6px;vertical-align:top;font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt"';
   const th='style="border:1px solid #9a9a9a;padding:4px 6px;text-align:left;background:#f2f2f2;color:#000000;position:static;font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt;font-weight:bold"';
-  const cell=(v,i)=>{const t=String(v==null?"":v);if(i!==6)return esc(t).replace(/^\s+|\s+$/g,"");return t.split(/\n/).map(x=>/^\s*\**\s*REC\b/i.test(x)?`<span style="background:#ffff00">${esc(x)}</span>`:esc(x)).join("<br>")};
+  const cell=(v,i)=>{const t=String(v==null?"":v);if(i!==6)return esc(t).replace(/^\s+|\s+$/g,"");return t.split(/\n/).map(x=>/^\s*\**\s*REC\b/i.test(x)?`<span style="background-color:#ffff00;mso-highlight:yellow">${esc(x)}</span>`:esc(x)).join("<br>")};
   const hr=new Date().getHours(),greet=hr<12?"Good Morning,":"Good Afternoon,";
   const intro=`<p style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:11pt;margin:0 0 10px">${greet}<br><br>Please see attached productivity report for work completed on assigned units at ${esc(f&&f.name?f.name:"my facilities")}.<br><br>Recommendations/Findings:</p>`;
   const tbl=`<table style="border-collapse:collapse;border:1px solid #9a9a9a"><thead><tr>${H.map(h=>`<th ${th}>${h}</th>`).join("")}</tr></thead><tbody>${sorted.map(r=>`<tr>${logRow(r).map((v,i)=>`<td ${i===6?td.replace('style="','style="min-width:300px;'):td}>${cell(v,i)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-  openMail({title:"Email CSV log",html:intro+tbl,body:"",text:L.join("\n"),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:fillSubj(settings.subjLog||DEF_SET.subjLog,f,""),mark:rows.some(isOpen)?{label:"Mark "+rows.filter(isOpen).length+" as Sent",fn:async()=>{const now=new Date().toISOString();for(const r of rows.filter(isOpen))await patchRecord(r.id,{status:"Sent",sentAt:now});toast("Marked as Sent");$("#modal").classList.remove("show")}}:null,note:"Attach the CSV that just downloaded ("+fn+") before sending."});
+  openMail({title:"Email CSV log",html:intro+tbl,body:"",text:L.join("\n"),to:f&&f.rdEmail||"",cc:f&&f.cc||"",subject:fillSubj(settings.subjLog||DEF_SET.subjLog,f,""),mark:rows.some(isOpen)?{label:"Mark "+rows.filter(isOpen).length+" as Sent",fn:async()=>{const now=new Date().toISOString();for(const r of rows.filter(isOpen))await patchRecord(r.id,{status:"Sent",sentAt:now});toast("Marked as Sent");$("#modal").classList.remove("show")}}:null,note:"Create Outlook draft = table + CSV already attached. Or open email, paste, and attach "+fn+"."});
 };
 
 /* ---------- to-do ---------- */
