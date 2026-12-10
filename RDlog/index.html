@@ -325,10 +325,7 @@ html.locked #gate{display:flex}
     <label><input type="checkbox" value="New Admission"> New Admission</label>
     <label><input type="checkbox" value="Readmission"> Readmission</label>
     <label><input type="checkbox" value="Diet Change"> Diet Change</label>
-    <label><input type="checkbox" value="Snack/Supplement Change"> Snack/Supplement Change</label>
-    <label><input type="checkbox" value="Room Change"> Room Change to <input type="text" id="dmRoomTo"></label>
-    <label><input type="checkbox" value="Hold Tray"> Hold Tray until <input type="text" id="dmHold"></label>
-    <label><input type="checkbox" value="Discharge"> Discharge</label>
+    <label><input type="checkbox" value="Update Tray Tickets"> Update Tray Tickets</label>
   </div>
   <div class="mrow"><div class="mf"><label>Diet:</label><input type="text" id="dmDiet"></div></div>
   <div class="mrow">
@@ -337,12 +334,12 @@ html.locked #gate{display:flex}
   </div>
   <div class="mrow"><div class="mf"><label style="color:var(--red)">Food Allergies / Intolerances:</label><input type="text" id="dmAll" style="border-bottom-color:var(--red)"></div></div>
   <div class="mbox2"><h4>Snacks / Nourishments (item @ meal or time)</h4><textarea id="dmNour" rows="3"></textarea></div>
-  <div class="mbox2"><h4>Supplements on tray</h4><textarea id="dmSup" rows="2"></textarea></div>
-  <div class="mrow"><div class="mf"><label>Adaptive equipment / assistance:</label><input type="text" id="dmAdapt"></div></div>
+  <div class="mrow"><div class="mf"><label>Adaptive equipment:</label><input type="text" id="dmAdapt"></div></div>
   <div class="mbox2"><h4>Beverage preferences</h4>
     <div class="mrow" style="margin:0"><div class="mf"><label>B:</label><input type="text" id="dmBevB"></div><div class="mf"><label>L:</label><input type="text" id="dmBevL"></div><div class="mf"><label>D:</label><input type="text" id="dmBevD"></div></div></div>
   <div class="mbox2"><h4>Notes to kitchen</h4><textarea id="dmNotes" rows="2"></textarea></div>
   <div class="mrow"><div class="mf"><label>From:</label><input type="text" id="dmFrom"></div></div>
+  <label style="display:inline-flex;gap:6px;align-items:center;margin-top:8px;font-weight:600"><input type="checkbox" id="dmEmailed"> Emailed to FSD <span class="hint" style="font-weight:400">(prints on the memo; checks itself when you click Email)</span></label>
   <div class="row" style="gap:8px;margin-top:10px">
     <button type="button" class="btn" id="dmEmail">Email to Dietary Manager</button>
     <button type="button" class="btn ghost" id="dmPrint">Print</button>
@@ -402,7 +399,7 @@ html.locked #gate{display:flex}
 <li>Click <b>Send Now to Facility</b>. Tick off any PCC or MealTracker orders you've already entered, then click <b>Continue</b>, then <b>Open in email</b>. Or click <b>Save Now (Send Later)</b> to batch it.</li>
 </ol>
 <h3 style="color:var(--blue)">Diet Memo to the kitchen</h3>
-<p>On the Form, click <b>Diet Memo to Kitchen</b>. Diet, texture, liquids, allergies, snacks and supplements fill in from the RD form. Add beverage preferences or notes, then click <b>Email to Dietary Manager</b> or <b>Print</b>. Add each facility's CDM email under <b>Setup</b>.</p>
+<p>On the Form, click <b>Diet Memo to Kitchen</b>. Diet, texture, liquids, allergies and snacks/nourishments fill in from the RD form. Add beverage preferences or notes, then click <b>Email to Dietary Manager</b> or <b>Print</b>. Add each facility's CDM email under <b>Setup</b>.</p>
 <h3 style="color:var(--blue)">3. Close the loop: To-Do tab</h3>
 <p>Every order sorts itself into <b>Enter in PCC</b>, <b>MealTracker</b> or <b>Ask Nursing/Provider</b>. Tick items as you enter them. Nursing and provider requests clear automatically when you send. Anything open 2+ days turns the To-Do tab <span style="color:#b91c1c;font-weight:700">red</span>.</p>
 <h3 style="color:var(--blue)">4. Weekly</h3>
@@ -810,23 +807,21 @@ function memoFromForm(o){
   const clean=x=>x.replace(/\s*\([^)]*(kcal|pro)[^)]*\)/ig,"").trim();
   let nour=notes.filter(x=>MEMO_NOUR_RE.test(x)&&!/^rec\b/i.test(x)&&!/^monitor/i.test(x)).map(clean);
   if(!nour.length)nour=secItems(o,"nour").filter(x=>!/adaptive|assist|cueing/i.test(x));
-  let sup=notes.filter(x=>MEMO_SUP_RE.test(x)&&!/^rec\b/i.test(x)&&!nour.includes(clean(x))).map(clean);
-  if(!sup.length)sup=secItems(o,"int");
   const types=[];if(o.trg_admission)types.push("New Admission");if(o.trg_readmit)types.push("Readmission");
-  if(o.diet_update||o.tex_update||o.liq_update)types.push("Diet Change");if(o.nour_update||o.int_update)types.push("Snack/Supplement Change");
+  if(o.diet_update||o.tex_update||o.liq_update)types.push("Diet Change");if(o.nour_update||o.int_update)types.push("Update Tray Tickets");
   const dl=k=>o[k+"_update"]?picked(o,DIETKEY[k]).join(", "):"";
-  const adapt=[o.nour_adaptive?"Adaptive equipment":"",o.nour_assist?"Feeding assist / cueing":""].filter(Boolean).join("; ");
+  const adapt=o.nour_adaptive?"Adaptive equipment":"";
   return {fac:f&&f.name||"",date:today(),name:(o.name||"").trim(),room:o.room||"",types,diet:dl("diet")||"No change",tex:dl("tex")||"No change",liq:dl("liq")||"No change",
-    all:allergyTxt(o)||"",nour:nour.join("\n"),sup:sup.join("\n"),adapt,from:o.dietitianName||settingsName()};
+    all:allergyTxt(o)||"",nour:nour.join("\n"),adapt,from:o.dietitianName||settingsName()};
 }
 function settingsName(){try{return (typeof settings!=="undefined"&&settings.name)||lsGet("rdComm_me")||""}catch(e){return lsGet("rdComm_me")||""}}
 let memoFacId="";
 function fillMemo(m){
   $("#dmFac").value=m.fac;$("#dmDate").value=m.date;$("#dmName").value=m.name;$("#dmRoom").value=m.room;
   document.querySelectorAll("#dmTypes input[type=checkbox]").forEach(c=>c.checked=m.types.includes(c.value));
-  $("#dmRoomTo").value="";$("#dmHold").value="";
+  $("#dmEmailed").checked=false;
   $("#dmDiet").value=m.diet;$("#dmTex").value=m.tex;$("#dmLiq").value=m.liq;$("#dmAll").value=m.all;
-  $("#dmNour").value=m.nour;$("#dmSup").value=m.sup;$("#dmAdapt").value=m.adapt;
+  $("#dmNour").value=m.nour;$("#dmAdapt").value=m.adapt;
   ["B","L","D"].forEach(k=>$("#dmBev"+k).value="");$("#dmNotes").value="";$("#dmFrom").value=m.from;
 }
 function openMemo(fromForm){
@@ -836,22 +831,22 @@ function openMemo(fromForm){
   const f=facById(o.facilityId);$("#dmHint").textContent=f&&f.cdmEmail?"Will email: "+f.cdmEmail:"No CDM email on file for this facility – add one under Setup/Facilities, or type it in your email.";
 }
 function readMemo(){
-  const types=[...document.querySelectorAll("#dmTypes input[type=checkbox]:checked")].map(c=>c.value==="Room Change"&&$("#dmRoomTo").value?"Room Change to "+$("#dmRoomTo").value:c.value==="Hold Tray"&&$("#dmHold").value?"Hold Tray until "+$("#dmHold").value:c.value);
+  const types=[...document.querySelectorAll("#dmTypes input[type=checkbox]:checked")].map(c=>c.value);
   const g=id=>$(id).value.trim();
   return {fac:g("#dmFac"),date:g("#dmDate"),name:g("#dmName"),room:g("#dmRoom"),types,diet:g("#dmDiet"),tex:g("#dmTex"),liq:g("#dmLiq"),all:g("#dmAll"),
-    nour:g("#dmNour"),sup:g("#dmSup"),adapt:g("#dmAdapt"),bev:{B:g("#dmBevB"),L:g("#dmBevL"),D:g("#dmBevD")},notes:g("#dmNotes"),from:g("#dmFrom")};
+    nour:g("#dmNour"),emailed:$("#dmEmailed").checked,adapt:g("#dmAdapt"),bev:{B:g("#dmBevB"),L:g("#dmBevL"),D:g("#dmBevD")},notes:g("#dmNotes"),from:g("#dmFrom")};
 }
 function memoText(m){
-  const L=["DIET MEMO – "+(m.fac||"Facility"),"",(m.name||"").toUpperCase()+(m.room?"   |  Rm "+m.room:"")+"   |  "+m.date];
+  const L=["DIET MEMO – "+(m.fac||"Facility"),"",[(m.name||"").toUpperCase(),m.room?"Rm "+m.room:"",m.date].filter(Boolean).join(" | ")];
   if(m.types.length)L.push("Notice: "+m.types.join(", "));
-  L.push("");L.push("Diet: "+(m.diet||"—"));L.push("Texture: "+(m.tex||"—"));L.push("Liquids: "+(m.liq||"—"));
+  L.push("");L.push("Diet: "+(m.diet||"No change"));L.push("Texture: "+(m.tex||"No change"));L.push("Liquids: "+(m.liq||"No change"));
   L.push("FOOD ALLERGIES: "+(m.all||"None listed"));
-  const block=(h,t)=>{const x=String(t||"").split(/\n/).map(y=>y.trim()).filter(Boolean);if(x.length){L.push("");L.push(h);x.forEach(y=>L.push("  - "+y))}};
-  block("Snacks / Nourishments:",m.nour);block("Supplements on tray:",m.sup);
-  if(m.adapt){L.push("");L.push("Adaptive equipment / assistance: "+m.adapt)}
+  const x=String(m.nour||"").split(/\n/).map(y=>y.trim()).filter(Boolean);
+  if(x.length){L.push("");L.push("Snacks / Nourishments:");x.forEach(y=>L.push(/^[+\-]/.test(y)?y:"+"+y))}
+  if(m.adapt){L.push("");L.push("Adaptive equipment: "+m.adapt)}
   const bv=["B","L","D"].filter(k=>m.bev[k]).map(k=>k+": "+m.bev[k]);if(bv.length){L.push("");L.push("Beverage preferences – "+bv.join("  |  "))}
   if(m.notes){L.push("");L.push("Notes: "+m.notes)}
-  L.push("");L.push("From: "+(m.from||""));L.push("Please update the tray card / MealTracker. Thank you!");
+  L.push("");L.push("MealTracker has been adjusted.");L.push("Please update any printed tickets.");L.push("");L.push("Thank you!");
   return L.join("\n");
 }
 function memoHTML(m){
@@ -862,9 +857,10 @@ function memoHTML(m){
   <div class="r"><b>Resident:</b><span class="c">${e(m.name)}</span><b>Room:</b><span>${e(m.room)}</span></div>
   ${r("Notice:",m.types.join(", "))}${r("Diet:",m.diet)}<div class="r"><b>Texture:</b><span class="c">${e(m.tex)}</span><b>Liquids:</b><span class="c">${e(m.liq)}</span></div>
   ${r("FOOD ALLERGIES:",m.all||"None listed","al")}
-  <div class="dsec"><b>SNACKS / NOURISHMENTS</b>${e(m.nour)||"&nbsp;"}</div><div class="dsec"><b>SUPPLEMENTS ON TRAY</b>${e(m.sup)||"&nbsp;"}</div>
-  ${r("Adaptive equipment / assist:",m.adapt)}<div class="r"><b>Beverages</b><span class="c">B: ${e(m.bev.B)}</span><span class="c">L: ${e(m.bev.L)}</span><span class="c">D: ${e(m.bev.D)}</span></div>
-  ${r("Notes:",m.notes)}<div class="r" style="border-bottom:none"><b>From:</b><span class="c">${e(m.from)}</span><b>Kitchen rec'd by / date:</b><span class="c">&nbsp;</span></div></div>`;
+  <div class="dsec"><b>SNACKS / NOURISHMENTS</b>${e(m.nour)||"&nbsp;"}</div>
+  ${r("Adaptive equipment:",m.adapt)}<div class="r"><b>Beverages</b><span class="c">B: ${e(m.bev.B)}</span><span class="c">L: ${e(m.bev.L)}</span><span class="c">D: ${e(m.bev.D)}</span></div>
+  ${r("Notes:",m.notes)}<div class="r" style="border-bottom:none"><b>From:</b><span class="c">${e(m.from)}</span><b>Kitchen rec'd by / date:</b><span class="c">&nbsp;</span></div>
+  <div class="r" style="border-bottom:none"><span style="font-size:14px">${m.emailed?"&#9745;":"&#9744;"}</span><b>Emailed to FSD</b></div></div>`;
 }
 function markMemo(){if(editingId)patchRecord(editingId,{memoSentAt:new Date().toISOString()})}
 $("#dmBack").onclick=()=>show("form");
@@ -872,7 +868,9 @@ $("#dmRefill").onclick=()=>openMemo(true);
 $("#dmPrint").onclick=()=>{$("#printArea").innerHTML=memoHTML(readMemo());try{window.print()}catch(e){}markMemo()};
 $("#dmEmail").onclick=()=>{
   const m=readMemo();const f=facById(memoFacId);
-  const subj=(facShort(f)||"Facility")+"*Diet Memo: Rm "+(m.room||"[Rm]")+" - "+(m.types[0]||"Update");
+  const tl=m.types.includes("Update Tray Tickets")&&m.types.length===1?"Tray Ticket Updates":(m.types.filter(t=>t!=="Update Tray Tickets")[0]||"Tray Ticket Updates");
+  const subj=(m.fac||(f&&f.name)||"Facility")+" - Diet Memo: Rm "+(m.room||"[Rm]")+" - "+tl;
+  $("#dmEmailed").checked=true;
   openMail({title:"Diet Memo to Dietary Manager",text:memoText(m),to:f&&f.cdmEmail||"",cc:"",subject:subj});markMemo();
 };
 function doPrint(){
