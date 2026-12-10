@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diet Memo – Kitchen / Dietary Manager</title>
+<meta name="claude:search" content="A one-page diet order and communication memo that a dietitian fills out and sends to the kitchen or dietary manager. Checkboxes cover diet type, texture, liquids, allergies, tray holds, room changes, snacks, nourishments and beverage preferences. It prints as a half-sheet tray-line slip, two to a page, or copies as an email. Similar to a paper diet order and communication slip.">
+<style>
+/* VOICE: practical, clinical slip – matches the RD Communication Form
+   IDEA: the paper Diet Order & Communication slip, made clickable
+   PICTURE: the form itself, one calm column on a white sheet
+   COLOUR/TYPE: teal ground, HTS blue + purple, system sans
+   LAYOUT: sticky top bar, paper sheet, actions at the bottom */
+:root{--blue:#2E6DA6;--blue-bg:#E1EFFA;--purple:#7C4FA0;--purple-bg:#EFE8F9;--teal:#2FB98D;--ink:#111827;--muted:#6b7280;--line:#cbd5e1;--red:#b91c1c;--red-bg:#fee2e2;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--teal);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);overflow-x:clip}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.home{color:#fff;text-decoration:none;font-weight:700;font-size:13px;background:rgba(255,255,255,.18);border-radius:6px;padding:8px 12px}
+.top h1{font-size:16px;margin:0 auto 0 0}
+.btn{background:var(--purple);color:#fff;border:none;border-radius:6px;padding:10px 14px;font-weight:700;font-size:14px;min-height:40px}
+.btn.ghost{background:#fff;color:var(--blue);border:1px solid #5B9BD5}
+.btn.danger{background:#fff;color:var(--red);border:1px solid #fca5a5}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.wrap{max-width:900px;margin:18px auto;padding:0 12px 40px}
+.paper{background:#fff;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:22px clamp(14px,3vw,28px)}
+.ttl{text-align:center;color:var(--blue);font-weight:800;font-size:22px;margin:0}
+.sub{text-align:center;color:var(--purple);font-weight:600;margin:2px 0 16px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:10px}
+.fld{display:flex;align-items:flex-end;gap:6px;flex:1;min-width:150px}
+.fld label,.lbl{font-weight:700;white-space:nowrap}
+input[type=text],select.line,textarea{font-size:16px;color:var(--purple);background:transparent;border:none;border-bottom:1px solid #9ca3af;outline:none;padding:3px 4px;flex:1;width:100%}
+select.line{border-radius:0;color:var(--ink)}
+textarea{border:1px solid #CDBBE8;border-radius:4px;padding:8px;min-height:60px;resize:vertical}
+.sec{border:1px solid #d6e4f0;border-radius:8px;margin:12px 0;overflow:hidden}
+.sech{background:var(--blue-bg);color:var(--blue);font-weight:800;padding:7px 10px;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+.sech .hint{font-weight:400}
+.secb{padding:8px 10px}
+.grid{display:grid;gap:2px 14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cols3{grid-template-columns:1fr!important}.cols3>div{border-right:none!important;border-bottom:1px solid #d6e4f0}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+.ck{display:flex;align-items:flex-start;gap:8px;padding:5px 6px;border-radius:4px;cursor:pointer}
+.ck input{width:18px;height:18px;margin-top:2px;accent-color:var(--blue);flex:none}
+.ck.on{background:var(--blue-bg)}.ck.on>span{font-weight:700;color:var(--blue)}
+.ck.red.on{background:var(--red-bg)}.ck.red.on>span{color:var(--red)}
+.ck .x{display:none;margin-left:4px;font-size:14px!important;padding:0 2px!important}
+.ck.on .x{display:block}
+.ckw{display:flex;flex-direction:column}
+.cols3{display:grid;grid-template-columns:1.3fr 1fr 1fr}
+.cols3>div{border-right:1px solid #d6e4f0}.cols3>div:last-child{border-right:none}
+.colh{background:#f5f9fd;padding:6px 10px;font-weight:800;color:var(--blue)}
+.restr{font-size:13px;background:#fafafa;border-left:3px solid var(--blue);padding:5px 8px;margin:6px 0 0}
+.hint{color:var(--muted);font-size:13px}
+.bev{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:end}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.acts .sp{flex:1}
+details.set{margin-top:16px;background:#fff;border-radius:10px;padding:12px 16px}
+details.set summary{font-weight:800;color:var(--blue);cursor:pointer}
+.facrow{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:8px;margin:6px 0}
+@media(max-width:600px){.facrow{grid-template-columns:1fr}.facrow{border-bottom:1px solid #eee;padding-bottom:8px}}
+.facrow input{border:1px solid var(--line)!important;border-radius:4px;color:var(--ink)!important;padding:7px!important}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:9px 16px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.show{opacity:1}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:40;padding:16px}
+.modal.show{display:flex}
+.mbox{background:#fff;border-radius:10px;max-width:620px;width:100%;max-height:90vh;display:flex;flex-direction:column}
+.mbox header{padding:12px 16px;font-weight:800;color:var(--blue);border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between;align-items:center}
+.mbox pre{margin:0;padding:14px 16px;overflow:auto;white-space:pre-wrap;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;flex:1}
+.mbox footer{padding:10px 16px;border-top:1px solid #e5e7eb;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#printArea{display:none}
+@media print{
+  @page{size:letter;margin:.35in}
+  body{background:#fff}
+  .top,.wrap,.toast,.modal{display:none!important}
+  #printArea{display:block!important}
+}
+</style>
+
+<div class="top">
+  <a class="home" href="https://htsrdn.com/">← HTS Tools</a>
+  <h1>Diet Memo → Kitchen</h1>
+  <button class="btn ghost" id="newBtn">New Memo</button>
+  <button class="btn" id="sendTop">Send to Dietary</button>
+</div>
+
+<div class="wrap">
+<form class="paper" id="f" autocomplete="off" onsubmit="return false">
+  <p class="ttl">Diet Order &amp; Communication</p>
+  <p class="sub">To Kitchen / Dietary Manager</p>
+
+  <div class="row">
+    <div class="fld"><label>Facility:</label><select class="line" name="fac" id="facSel"></select></div>
+    <div class="fld" style="max-width:220px"><label>Date:</label><input type="text" name="date"></div>
+  </div>
+  <div class="row">
+    <div class="fld"><label>Resident:</label><input type="text" name="name"></div>
+    <div class="fld" style="max-width:200px"><label>Room #:</label><input type="text" name="room"></div>
+  </div>
+
+  <div class="sec"><div class="sech">Communication / Change Notice</div>
+    <div class="secb"><div class="grid" id="comBox"></div></div></div>
+
+  <div class="sec"><div class="cols3">
+    <div><div class="colh">Diet Order</div><div class="secb grid g2" id="dietBox"></div></div>
+    <div><div class="colh">Texture</div><div class="secb" id="texBox"></div></div>
+    <div><div class="colh">Liquids</div><div class="secb" id="liqBox"></div></div>
+  </div>
+  <div class="secb" style="padding-top:0"><div class="row" style="margin:6px 0 0"><div class="fld"><label>Other diet:</label><input type="text" name="dietOther"></div></div><div id="restrBox"></div></div></div>
+
+  <div class="row" style="align-items:center">
+    <div class="fld"><label style="color:var(--red)">Food Allergies:</label><input type="text" name="allergies" style="border-bottom-color:var(--red)"></div>
+    <label class="ck red"><input type="checkbox" name="nkfa"><span>NKFA</span></label>
+  </div>
+  <div class="row"><div class="fld"><label>Intolerances / Dislikes:</label><input type="text" name="dislikes"></div></div>
+  <div class="row"><div class="fld"><label>Likes / Preferences:</label><input type="text" name="likes"></div></div>
+
+  <div class="sec"><div class="sech">Tray Items &amp; Nourishments <span class="hint">things the kitchen sends on the tray or cart</span></div>
+    <div class="secb"><div class="grid" id="nourBox"></div>
+      <div class="row" style="margin:8px 0 0"><div class="fld"><label>Start/Change Snack:</label><input type="text" name="snack" placeholder="e.g. PB sandwich + milk at HS"></div></div>
+      <div class="row" style="margin:0"><div class="fld"><label>Start/Change Supplement:</label><input type="text" name="supp" placeholder="e.g. Mighty Shake 4oz with L &amp; D"></div></div>
+    </div></div>
+
+  <div class="sec"><div class="sech">Beverage Preferences</div>
+    <div class="secb bev">
+      <label class="lbl" for="bB">Breakfast</label><input type="text" id="bB" name="bevB">
+      <label class="lbl" for="bL">Lunch</label><input type="text" id="bL" name="bevL">
+      <label class="lbl" for="bS">Supper</label><input type="text" id="bS" name="bevS">
+    </div></div>
+
+  <div style="margin:12px 0"><div class="lbl" style="margin-bottom:4px">Notes to Dietary:</div>
+    <textarea name="notes" rows="3"></textarea></div>
+
+  <div class="row">
+    <div class="fld"><label>From:</label><input type="text" name="from"></div>
+    <div class="fld" style="max-width:200px"><label>Title:</label><input type="text" name="title" list="titles"></div>
+    <datalist id="titles"><option>RDN/LDN</option><option>Consultant RD</option><option>DTR</option><option>CDM</option><option>Nursing</option><option>SLP</option></datalist>
+  </div>
+
+  <div class="acts">
+    <button type="button" class="btn" data-act="send">Send to Dietary</button>
+    <button type="button" class="btn ghost" data-act="copy">Copy memo</button>
+    <button type="button" class="btn ghost" data-act="print">Print slip</button>
+    <button type="button" class="btn ghost" data-act="dl">Download printable</button>
+    <span class="sp"></span>
+    <button type="button" class="btn danger" data-act="clear" id="clearBtn">Clear</button>
+  </div>
+  <p class="hint" style="margin:8px 0 0">Prints as a half-sheet slip, two to a page (one for the kitchen, one for the file). Only checked items and filled lines show on the slip.</p>
+</form>
+
+<details class="set" id="setBox">
+  <summary>Dietary Manager contacts</summary>
+  <p class="hint">Used to fill the “To” line when you send. Saved in this browser only.</p>
+  <div id="facEdit"></div>
+  <button class="btn" id="facSave" type="button">Save contacts</button>
+</details>
+</div>
+
+<div class="modal" id="modal"><div class="mbox">
+  <header><span>Memo to Dietary</span><button class="btn ghost" id="mClose" type="button">Close</button></header>
+  <pre id="mText"></pre>
+  <footer><button class="btn" id="mCopy" type="button">Copy memo</button><a class="btn ghost" id="mMail" href="#" style="text-decoration:none;display:inline-flex;align-items:center">Open in email</a><span class="hint" id="mTo"></span></footer>
+</div></div>
+<div id="printArea"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const COM=[["c_dietChange","Diet Change"],["c_new","New Admission"],["c_readmit","Readmission"],["c_discharge","Discharge"],["c_hospital","Hospital – Hold Tray"],["c_resume","Resume Tray"],["c_hold","Hold Tray Until","time / date"],["c_loa","Leave of Absence Until","date / time"],["c_room","Room Change to","new room"],["c_dining","Dining Room Change to","where"],["c_table","Change to Table","table #"],["c_trayRoom","Tray to Room"]];
+const DIET=[["d_regular","Regular"],["d_ccho","CCHO"],["d_nas","NAS"],["d_heart","Heart-Healthy"],["d_renal","Renal/Dialysis"],["d_renalND","Renal/Non-Dialysis"],["d_veg","Vegetarian"],["d_full","Full Liquids"],["d_clear","Clear Liquids"],["d_npo","NPO","red"]];
+const TEX=[["Regular"],["Mechanical Chopped"],["Mechanical Ground"],["Pureed"],["NPO"]];
+const LIQ=[["Thin"],["Nectar Thick"],["Honey Thick"],["Pudding Thick"],["NPO"]];
+const NOUR=[["n_fortCereal","Fortified Cereal"],["n_fortMash","Fortified Mash"],["n_fortPudding","Fortified Pudding"],["n_mighty","Mighty Shake"],["n_mightyRS","Mighty Shake RS"],["n_large","Large Portions"],["n_dblPro","Double Protein"],["n_noSalt","No Salt Packet"],["n_finger","Finger Foods"],["n_hs","HS Snack"],["n_assist","Feeding Assist / Cueing"],["n_adaptive","Adaptive Equipment","which"]];
+const RESTR={d_ccho:["CCHO","No regular sugar, regular soda or syrups – send diet alternatives."],d_nas:["NAS","No salt packet on tray. Limit high-sodium foods."],d_heart:["Heart-Healthy","Low saturated fat, low sodium choices."],d_renal:["Renal/Dialysis","No bananas, oranges, potatoes or tomatoes. No salt packet."],d_renalND:["Renal/Non-Dialysis","Controlled protein, potassium, phosphorus and sodium."]};
+const BUILTIN=[{name:"The Pearl",dm:"",email:""},{name:"The Savoy",dm:"",email:""},{name:"Legacy",dm:"",email:""},{name:"The Encore at Boca Raton",dm:"",email:""},{name:"",dm:"",email:""},{name:"",dm:"",email:""},{name:"",dm:"",email:""}];
+const LS_FAC="dietMemo_fac_v1",LS_ME="dietMemo_me_v1",LS_DRAFT="dietMemo_draft_v1";
+const $=s=>document.querySelector(s),f=$("#f");
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lsGet=k=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const today=()=>new Date().toLocaleDateString("en-US");
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400)}
+let facs=lsGet(LS_FAC)||BUILTIN;
+
+/* build */
+const ck=(n,l,extra,cls,type,val)=>`<div class="ckw"><label class="ck${cls?" "+cls:""}"><input type="${type||"checkbox"}" name="${n}"${val?` value="${esc(val)}"`:""}><span>${esc(l)}</span></label>${extra?`<input type="text" class="x" name="${n}_t" placeholder="${esc(extra)}">`:""}</div>`;
+$("#comBox").innerHTML=COM.map(([n,l,x])=>ck(n,l,x)).join("");
+$("#dietBox").innerHTML=DIET.map(([n,l,c])=>ck(n,l,"",c)).join("");
+$("#texBox").innerHTML=TEX.map(([l])=>ck("tex",l,"",l==="NPO"?"red":"","radio",l)).join("");
+$("#liqBox").innerHTML=LIQ.map(([l])=>ck("liq",l,"",l==="NPO"?"red":"","radio",l)).join("");
+$("#nourBox").innerHTML=NOUR.map(([n,l,x])=>ck(n,l,x)).join("");
+function renderFacs(){
+  const cur=$("#facSel").value;
+  $("#facSel").innerHTML=`<option value="">— select —</option>`+facs.map((x,i)=>x.name?`<option value="${i}">${esc(x.name)}</option>`:"").join("");
+  $("#facSel").value=cur;
+  $("#facEdit").innerHTML=facs.map((x,i)=>`<div class="facrow"><input type="text" data-i="${i}" data-k="name" placeholder="Facility name" value="${esc(x.name)}"><input type="text" data-i="${i}" data-k="dm" placeholder="Dietary Manager" value="${esc(x.dm)}"><input type="text" data-i="${i}" data-k="email" placeholder="email" value="${esc(x.email)}"></div>`).join("");
+}
+renderFacs();
+
+/* read / fill */
+function read(){const o={};f.querySelectorAll("input,select,textarea").forEach(el=>{if(!el.name)return;if(el.type==="checkbox")o[el.name]=el.checked;else if(el.type==="radio"){if(el.checked)o[el.name]=el.value;else if(!(el.name in o))o[el.name]=""}else o[el.name]=el.value});return o}
+function fill(o){f.querySelectorAll("input,select,textarea").forEach(el=>{if(!el.name)return;const v=o[el.name];if(el.type==="checkbox")el.checked=!!v;else if(el.type==="radio")el.checked=v===el.value;else el.value=v==null?"":v});refresh()}
+function defaults(){const me=lsGet(LS_ME)||{};return {date:today(),from:me.from||"",title:me.title||"",fac:me.fac||""}}
+function refresh(){
+  f.querySelectorAll(".ck").forEach(l=>l.classList.toggle("on",l.querySelector("input").checked));
+  const o=read();
+  const a=f.allergies;a.disabled=o.nkfa;if(o.nkfa)a.value="";a.placeholder=o.nkfa?"No known food allergies":"";
+  $("#restrBox").innerHTML=Object.keys(RESTR).filter(k=>o[k]).map(k=>`<div class="restr"><b>${RESTR[k][0]}:</b> ${RESTR[k][1]}</div>`).join("");
+}
+f.addEventListener("change",e=>{
+  const n=e.target.name;
+  if(n==="d_npo"&&e.target.checked){DIET.forEach(([k])=>{if(k!=="d_npo")f[k].checked=false});f.querySelector('[name=tex][value=NPO]').checked=true;f.querySelector('[name=liq][value=NPO]').checked=true}
+  if(/^d_/.test(n)&&n!=="d_npo"&&e.target.checked)f.d_npo.checked=false;
+  if(["from","title","fac"].includes(n)){const o=read();lsSet(LS_ME,{from:o.from,title:o.title,fac:o.fac})}
+  refresh();lsSet(LS_DRAFT,read());
+});
+f.addEventListener("input",()=>lsSet(LS_DRAFT,read()));
+
+/* memo text */
+const withT=(o,n,l)=>l+(o[n+"_t"]?" "+o[n+"_t"]:"");
+function parts(o){
+  return {
+    com:COM.filter(([n])=>o[n]).map(([n,l])=>withT(o,n,l)),
+    diet:DIET.filter(([n])=>o[n]).map(([n,l])=>l).concat(o.dietOther?[o.dietOther]:[]),
+    restr:Object.keys(RESTR).filter(k=>o[k]).map(k=>RESTR[k][0]+": "+RESTR[k][1]),
+    nour:NOUR.filter(([n])=>o[n]).map(([n,l])=>withT(o,n,l)),
+    bev:[["Breakfast",o.bevB],["Lunch",o.bevL],["Supper",o.bevS]].filter(x=>x[1])
+  };
+}
+function facOf(o){return o.fac!==""?facs[+o.fac]:null}
+function memoText(o){
+  const p=parts(o),F=facOf(o),L=[];
+  L.push("DIET ORDER & COMMUNICATION – "+(F?F.name:"Facility"));
+  L.push("Date: "+o.date);
+  L.push("Resident: "+(o.name||"")+(o.room?"   Room: "+o.room:""));
+  if(p.com.length)L.push("Notice: "+p.com.join("; "));
+  L.push("");
+  if(p.diet.length)L.push("Diet: "+p.diet.join(", "));
+  if(o.tex)L.push("Texture: "+o.tex);
+  if(o.liq)L.push("Liquids: "+o.liq);
+  p.restr.forEach(r=>L.push("  • "+r));
+  L.push("Food allergies: "+(o.nkfa?"NKFA":(o.allergies||"—")));
+  if(o.dislikes)L.push("Intolerances/Dislikes: "+o.dislikes);
+  if(o.likes)L.push("Likes: "+o.likes);
+  if(p.nour.length||o.snack||o.supp){L.push("");L.push("Tray items / nourishments:");p.nour.forEach(x=>L.push("  - "+x));if(o.snack)L.push("  - Snack: "+o.snack);if(o.supp)L.push("  - Supplement: "+o.supp)}
+  if(p.bev.length){L.push("");L.push("Beverages: "+p.bev.map(b=>b[0]+": "+b[1]).join(" | "))}
+  if(o.notes.trim()){L.push("");L.push("Notes: "+o.notes.trim())}
+  L.push("");L.push("From: "+[o.from,o.title].filter(Boolean).join(", "));
+  return L.join("\n");
+}
+function check(o){if(o.fac==="")return "Pick a facility first";if(!o.name.trim())return "Add the resident's name";return ""}
+
+/* send / copy */
+function openSend(){
+  const o=read(),err=check(o);if(err)return toast(err);
+  const F=facOf(o),txt=memoText(o);
+  const subj=(F?F.name.replace(/^the\s+/i,""):"")+" – Diet Memo"+(o.room?" – Rm "+o.room:"");
+  $("#mText").textContent=txt;
+  $("#mMail").href="mailto:"+encodeURIComponent(F&&F.email||"")+"?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(txt);
+  $("#mTo").textContent=F&&F.email?"To: "+(F.dm?F.dm+" – ":"")+F.email:"No Dietary Manager email saved – add it under Dietary Manager contacts, or type it in your email.";
+  $("#modal").classList.add("show");
+}
+async function copyText(t){try{await navigator.clipboard.writeText(t);toast("Copied – paste into email or Teams")}catch(e){const r=document.createRange();r.selectNodeContents($("#mText"));const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Press Ctrl/Cmd+C to copy")}}
+$("#mCopy").onclick=()=>copyText($("#mText").textContent);
+$("#mClose").onclick=()=>$("#modal").classList.remove("show");
+$("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("show")};
+
+/* print slip */
+const SLIPCSS=`.slip{font:12px/1.35 -apple-system,"Segoe UI",Arial,sans-serif;color:#111;border:1.5px solid #111;padding:10px 12px;height:4.9in;overflow:hidden;break-inside:avoid}
+.slip+.slip{margin-top:.25in;position:relative}.slip+.slip::before{content:"✂ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -";position:absolute;top:-.2in;left:0;font-size:10px;color:#888}
+.slip h2{margin:0;text-align:center;font-size:15px;letter-spacing:.02em}.slip .s{text-align:center;margin:0 0 6px;font-size:11px;color:#444}
+.slip table{width:100%;border-collapse:collapse}.slip td{border:1px solid #999;padding:3px 6px;vertical-align:top}.slip td.k{width:23%;font-weight:700;background:#f2f2f2}
+.slip .v{font-weight:600}.slip .al{color:#b91c1c;font-weight:800}.slip .cp{font-size:10px;color:#666;text-align:right;margin-top:3px}`;
+function slip(o,copy){
+  const p=parts(o),F=facOf(o);
+  const r=(k,v,cls)=>v?`<tr><td class="k">${k}</td><td class="v${cls?" "+cls:""}">${esc(v).replace(/\n/g,"<br>")}</td></tr>`:"";
+  const tray=p.nour.concat(o.snack?["Snack: "+o.snack]:[]).concat(o.supp?["Supplement: "+o.supp]:[]).join("\n");
+  return `<div class="slip"><h2>DIET ORDER &amp; COMMUNICATION</h2><p class="s">${esc(F?F.name:"")} · To Kitchen / Dietary Manager</p><table>
+  ${r("Resident",[o.name,o.room&&"Room "+o.room].filter(Boolean).join("   ·   "))}${r("Date",o.date)}${r("Notice",p.com.join("; "))}
+  ${r("Diet",p.diet.join(", "))}${r("Texture",o.tex)}${r("Liquids",o.liq)}${r("Diet notes",p.restr.join("\n"))}
+  ${r("Food allergies",o.nkfa?"NKFA":(o.allergies||"—"),o.nkfa?"":"al")}${r("Dislikes",o.dislikes)}${r("Likes",o.likes)}
+  ${r("Tray items",tray)}${r("Beverages",p.bev.map(b=>b[0]+": "+b[1]).join("   ·   "))}${r("Notes",o.notes.trim())}
+  ${r("From",[o.from,o.title].filter(Boolean).join(", "))}</table><div class="cp">${copy}</div></div>`;
+}
+function slipPage(o){return `<style>${SLIPCSS}</style>`+slip(o,"Kitchen copy")+slip(o,"File copy")}
+function doPrint(){const o=read(),err=check(o);if(err)return toast(err);$("#printArea").innerHTML=slipPage(o);try{window.print()}catch(e){}setTimeout(()=>toast("If no print dialog opened, use “Download printable”"),600)}
+async function download(){
+  const o=read(),err=check(o);if(err)return toast(err);
+  const html=`<!DOCTYPE html><html><head><meta charset="utf-8"><title>Diet Memo – ${esc(o.name)}</title><style>@page{size:letter;margin:.35in}body{margin:.35in}</style></head><body>${slipPage(o)}<script>window.onload=()=>window.print()<\/script></body></html>`;
+  const fn="Diet_Memo_"+(o.name||"resident").replace(/\W+/g,"_")+".html";
+  try{const d=await window.claude?.use?.("downloads");if(d){await d.save({filename:fn,data:html});return toast("Printable copy saved")}}catch(e){if(e&&e.code)return toast("Download cancelled")}
+  try{if(!window.claude){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([html],{type:"text/html"}));a.download=fn;document.body.appendChild(a);a.click();a.remove();return toast("Printable copy downloaded")}}catch(e){}
+  toast("Downloads aren't available here – use Copy memo or Print");
+}
+
+/* clear / new */
+function armed(b,label,orig){if(b.dataset.a==="1"){b.dataset.a="";b.textContent=orig;return true}b.dataset.a="1";b.textContent=label;clearTimeout(b._t);b._t=setTimeout(()=>{b.dataset.a="";b.textContent=orig},3500);return false}
+function reset(){const keep=$("#facSel").value;f.reset();fill({...defaults(),...(keep?{fac:keep}:{})});lsSet(LS_DRAFT,null);scrollTo(0,0)}
+f.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;
+  ({send:openSend,copy:()=>{const o=read(),err=check(o);if(err)return toast(err);$("#mText").textContent=memoText(o);copyText(memoText(o))},print:doPrint,dl:download,
+    clear:()=>{if(armed($("#clearBtn"),"Click again to clear","Clear")){reset();toast("Cleared")}}})[b.dataset.act]()});
+$("#sendTop").onclick=openSend;
+$("#newBtn").onclick=()=>{const b=$("#newBtn");if(read().name&&!armed(b,"Discard? Click again","New Memo"))return;reset();toast("Ready for the next resident")};
+$("#facSave").onclick=()=>{document.querySelectorAll("#facEdit input").forEach(i=>facs[+i.dataset.i][i.dataset.k]=i.value.trim());lsSet(LS_FAC,facs);renderFacs();toast("Contacts saved")};
+
+/* start */
+const draft=lsGet(LS_DRAFT);
+fill(draft&&draft.name?draft:defaults());
+if(draft&&draft.name)toast("Unsent memo restored");
+}
+</script>
+</body>
+</html>
