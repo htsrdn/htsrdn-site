@@ -406,7 +406,7 @@ html.locked #gate{display:flex}
 <ul>
 <li><b>Tracker</b> → click the facility card → <b>This week</b> → <b>Email CSV</b>. The CSV downloads and a table of your recommendations appears (REC lines highlighted). Click <b>Copy table</b>, then <b>Open in email</b>, paste with Ctrl/Cmd+V, attach the CSV and send.</li>
 <li>For your productivity log: use <b>Copy for Productivity Log</b>, then paste into your log.</li>
-<li><b>Setup → Download backup</b>, and save it to work OneDrive. This is your safety net if the browser is cleared or you switch computers. To move to a new computer, open the file there and use <b>Restore backup</b> or <b>Paste backup text</b>.</li>
+<li><b>Auto-backup:</b> click <b>Create backup file</b> in the yellow bar at the top once and save it in your work OneDrive (e.g. FCNM folder). Every Save/Send then updates that file automatically. If your browser clears its data, click <b>Open my backup file</b> and pick it, and your forms come back. Chrome/Edge ask once per visit: click <b>Reconnect backup file</b>.</li><li><b>Setup → Download backup</b> still works as an extra copy. To move to a new computer, open the file there and use <b>Restore backup</b> or <b>Paste backup text</b>.</li>
 </ul>
 <h3 style="color:var(--blue)">Good to know</h3>
 <ul>
@@ -496,7 +496,7 @@ function blankFacilities(){return Array.from({length:NFAC},(_,i)=>({id:"f"+(i+1)
 function facById(id){return facilities.find(f=>f.id===id)}
 function facName(id){const f=facById(id);return f&&f.name?f.name:(id?"(unnamed)":"—")}
 function lsGet(k){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}}
-function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}if(typeof autoBk==="function"&&(k===LS_REC||k===LS_FAC||k==="rdCommSettings_v1"))autoBk()}
 
 /* ---------- build form ---------- */
 function ck(name,label,variant){return `<label class="ck${variant?" v-"+variant:""}"><input type="checkbox" name="${name}"><span>${esc(label)}</span></label>`}
@@ -1267,6 +1267,44 @@ function offerLocalMove(){
   $("#moveLocal").onclick=async()=>{const n=await importBackup({records:extra});try{localStorage.setItem(LS_REC+"_moved",JSON.stringify(loc));localStorage.removeItem(LS_REC)}catch(e){}b.style.display="none";toast("Moved "+n+" form"+(n===1?"":"s")+" to the shared tracker")};
 }
 
+/* ---------- auto-backup file (OneDrive) ---------- */
+const FB_OK=!!(window.showSaveFilePicker&&window.showOpenFilePicker&&window.indexedDB);
+let fbH=null,fbPend=null,fbT=null,fbLast=0,fbErr="";
+function fbDb(){return new Promise((res,rej)=>{const q=indexedDB.open("rdCommFB",1);q.onupgradeneeded=()=>q.result.createObjectStore("h");q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)})}
+async function fbStore(h){try{const d=await fbDb();await new Promise(r=>{const t=d.transaction("h","readwrite");t.objectStore("h").put(h,"file");t.oncomplete=r;t.onerror=r})}catch(e){}}
+async function fbGet(){try{const d=await fbDb();return await new Promise(r=>{const g=d.transaction("h").objectStore("h").get("file");g.onsuccess=()=>r(g.result||null);g.onerror=()=>r(null)})}catch(e){return null}}
+function fbStamp(r){const v=r&&(r.updatedAt||r.sentAt||r.createdAt);return typeof v==="number"?v:(Date.parse(v)||0)}
+function autoBk(){if(!fbH)return;clearTimeout(fbT);fbT=setTimeout(fbWrite,500)}
+async function fbWrite(){if(!fbH)return;try{const w=await fbH.createWritable();await w.write(JSON.stringify({facilities,records,settings:(typeof settings!=="undefined"?settings:undefined),savedAt:new Date().toISOString()},null,1));await w.close();fbLast=Date.now();fbErr=""}catch(e){fbPend=fbH;fbH=null;fbErr="Auto-backup paused."}fbUI()}
+async function fbRead(h){let d;try{const t=await(await h.getFile()).text();if(!t.trim())return 0;d=JSON.parse(t)}catch(e){return -1}
+  if(Array.isArray(d))d={records:d};
+  if(!lsGet(LS_FAC)&&Array.isArray(d.facilities)&&d.facilities.some(f=>f.name))facilities=mergeFac(d.facilities);
+  const hasSet=typeof settings!=="undefined"&&typeof LS_SET!=="undefined";
+  if(hasSet&&!lsGet(LS_SET)&&d.settings&&typeof d.settings==="object")settings={...DEF_SET,...d.settings};
+  let n=0;(d.records||[]).forEach(r=>{if(!r||!r.id)return;r.pccId=cleanMrn(r.pccId);const i=records.findIndex(x=>x.id===r.id);if(i<0){records.push(r);n++}else if(fbStamp(r)>fbStamp(records[i]))records[i]=r});
+  try{localStorage.setItem(LS_REC,JSON.stringify(records));localStorage.setItem(LS_FAC,JSON.stringify(facilities));if(hasSet)localStorage.setItem(LS_SET,JSON.stringify(settings))}catch(e){}
+  renderFacSelect();refreshFac();renderTracker();if(!$("#v-setup").hidden)renderSetup();return n}
+async function fbUse(h){const n=await fbRead(h);if(n<0){toast("That file isn't a tracker backup – pick another or create a new one");return}
+  fbH=h;fbPend=null;await fbStore(h);await fbWrite();if(fbH)toast("Auto-backup on"+(n?" – loaded "+n+" form"+(n===1?"":"s")+" from the file":""))}
+const FB_TYPES=[{description:"RD tracker backup",accept:{"application/json":[".json"]}}];
+async function fbCreate(){try{const h=await showSaveFilePicker({suggestedName:"RD_Comm_Tracker_Backup.json",types:FB_TYPES});await fbUse(h)}catch(e){}}
+async function fbOpen(){try{const [h]=await showOpenFilePicker({types:FB_TYPES});if(await h.requestPermission({mode:"readwrite"})!=="granted")return toast("Click Allow/Save changes so it can keep the file updated");await fbUse(h)}catch(e){}}
+async function fbReconnect(){const h=fbPend;if(!h)return fbOpen();try{if(await h.requestPermission({mode:"readwrite"})==="granted")await fbUse(h);else toast("Click Allow so it can keep the backup file updated")}catch(e){fbOpen()}}
+function fbUI(){const b=$("#storeBanner");if(db)return;b.style.display="block";
+  if(!FB_OK){b.style.background="";b.style.color="";b.textContent="Your forms are saved in this browser only, and the browser may clear them. Use Setup → Download backup often and keep it on your work OneDrive (auto-backup needs Chrome or Edge).";return}
+  if(fbH){b.style.background="#e6f4ea";b.style.color="#1e4620";
+    b.innerHTML=`&#10003; <b>Auto-backup on</b> → ${esc(fbH.name)}${fbLast?" · saved "+new Date(fbLast).toLocaleTimeString([], {hour:"numeric",minute:"2-digit"}):""} &nbsp;<a href="#" id="fbChg">Change file</a>`;
+    $("#fbChg").onclick=e=>{e.preventDefault();fbCreate()};return}
+  b.style.background="#fff3cd";b.style.color="#664d03";
+  if(fbPend){b.innerHTML=`<b>${fbErr||"Auto-backup is paused."}</b> Click to reconnect <b>${esc(fbPend.name)}</b> (your browser asks once per visit). <button class="btn sm" id="fbRe">Reconnect backup file</button> <a href="#" id="fbOp">Use a different file</a>`;
+    $("#fbRe").onclick=fbReconnect;$("#fbOp").onclick=e=>{e.preventDefault();fbOpen()};return}
+  b.innerHTML=`<b>Your forms are saved only in this browser, which may clear them.</b> Turn on auto-backup to a file in your OneDrive (e.g. FCNM folder): <button class="btn sm" id="fbNew">Create backup file</button> <button class="btn sm ghost" id="fbOld">Open my backup file</button>`;
+  $("#fbNew").onclick=fbCreate;$("#fbOld").onclick=fbOpen}
+async function fbInit(){if(!FB_OK)return fbUI();const h=await fbGet();
+  if(h){let p="prompt";try{p=await h.queryPermission({mode:"readwrite"})}catch(e){}
+    if(p==="granted"){await fbUse(h);if(fbH)return}else fbPend=h}
+  fbUI()}
+
 /* ---------- init ---------- */
 build();
 const lf=lsGet(LS_FAC);facilities=mergeFac(Array.isArray(lf)?lf:BUILTIN_FAC);
@@ -1278,7 +1316,7 @@ if(!facilities.some(f=>f.name)){setTimeout(()=>{show("help")},0)}
 (async()=>{
   const banner=$("#storeBanner");
   let cap=null;try{cap=window.claude&&window.claude.use?await window.claude.use("db"):null}catch(e){cap=null}
-  if(!cap){banner.textContent="Your forms are saved in this browser on this computer only. Use Setup → Download backup every week and keep it on your work OneDrive.";banner.style.display="block";return}
+  if(!cap){fbInit();return}
   db=cap;
   try{userCap=await window.claude.use("user");canEdit=userCap?!!(await userCap.canEdit()):false;const w=userCap?await userCap.can("data.write"):null;if(w===false)canWrite=false}catch(e){}
   if(!canWrite){banner.textContent="You have view-only access. Ask the form's owner for Contributor access to save or respond.";banner.style.display="block"}
